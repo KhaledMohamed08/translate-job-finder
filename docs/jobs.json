@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:01:31Z",
+ "updated": "2026-11-29T14:03:51Z",
  "sources": {
   "Remotive": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 37
+   "count": 36
   },
   "RemoteOK": {
    "ok": true,
@@ -23,19 +23,11 @@
   },
   "ReliefWeb": {
    "ok": true,
-   "count": 1154
-  },
-  "Google Jobs": {
-   "ok": true,
-   "count": 17
+   "count": 1147
   },
   "Green Climate Fund": {
    "ok": true,
    "count": 3
-  },
-  "CLEAR Global": {
-   "ok": true,
-   "count": 17
   },
   "Translation agencies": {
    "ok": true,
@@ -43,23 +35,31 @@
   },
   "UN Careers": {
    "ok": true,
-   "count": 444
+   "count": 451
   },
   "UNESCO": {
    "ok": true,
    "count": 0
   },
-  "UNHCR, WFP, IMF, Welocalize": {
+  "CLEAR Global": {
    "ok": true,
    "count": 17
   },
-  "UNDP": {
+  "UNHCR, WFP, IMF, Welocalize": {
    "ok": true,
-   "count": 11
+   "count": 18
+  },
+  "Google Jobs": {
+   "ok": true,
+   "count": 16
   },
   "ICRC": {
    "ok": true,
    "count": 10
+  },
+  "UNDP": {
+   "ok": true,
+   "count": 11
   },
   "Himalayas": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 126
+   "count": 124
   }
  },
  "jobs": [
@@ -102,324 +102,194 @@
    "first_seen": "2026-11-19T14:16:15Z"
   },
   {
-   "id": "translatoreceuropeancommission",
-   "title": "Translator",
-   "org": "EC - European Commission",
-   "source": "Impactpool",
-   "feed": "Impactpool",
-   "url": "https://www.impactpool.org/jobs/1249211",
-   "location": "Remote | Luxembourg",
-   "remote": true,
-   "egypt": false,
-   "intl": true,
-   "deadline": "2026-12-04T00:00:00Z",
-   "posted": null,
-   "score": 95,
-   "reasons": [
-    "Translation / language role",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "English → Hungarian",
-    "years": 2,
-    "contract": "Consultancy"
-   },
-   "apply_email": "sandor.kovacs@ec.europa.eu",
-   "snippet": "Translator EC - European Commission Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks German, Hungarian, English, French First degree (Bachelor level) or higher Application deadline: December 04, 2026 (6 days) Apply Summary by Impactpool The European Commission is seeking a Translator for its Hungarian Unit in Luxembourg. The role involves translating and revisin",
-   "details": "Translator EC - European Commission Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks German, Hungarian, English, French First degree (Bachelor level) or higher Application deadline: December 04, 2026 (6 days) Apply Summary by Impactpool The European Commission is seeking a Translator for its Hungarian Unit in Luxembourg. The role involves translating and revising legislative and specialized texts, contributing to terminological work, and obtaining EU security clearance for confidential documents. Candidates should possess a university degree or equivalent professional experience, along with at least two years of relevant work experience. Proficiency in Hungarian and English is required, with additional knowledge of French or German considered an asset. Candidate Requirements: University degree or equivalent professional training At least 2 years of professional experience Very good knowledge of Hungarian and English Good knowledge of French or German (asset) Experience in translation from English into Hungarian (asset) VACANCY NOTICE FOR A CONTRACT AGENT SELECTION Job title Translator Reference EC/2026/DGT/531501 Application deadline 04/12/2026 - 12.00 (noon, Brussels time) Directorate-General (full name) Directorate-General for Translation (DGT) Unit Unit HU-2 - Hungarian-language unit 2 Place of assignment Luxembourg Domain* Languages Contract type and Function Group Contract Agent 3b FG IV About us We are a unit in the DGT C3 Language Department for Hungarian and Slovenian. The Hungarian Language Community consists of two units based in Luxembourg, with a few colleagues based in Brussels and Budapest. Our mission is to provide the European Commission with high-quality translation and other language services in H",
-   "first_seen": "2026-11-27T14:52:35Z"
-  },
-  {
-   "id": "englishtokoreantranslatorcontractremotetranseasternsolution",
-   "title": "English to Korean Translator – Contract (Remote)",
-   "org": "Trans-Eastern Solutions Inc",
+   "id": "remotearabictranslatoreditorparttimelinqglobalgroup",
+   "title": "Remote Arabic Translator & Editor (Part-Time)",
+   "org": "LinQ Global Group",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://www.indeed.com/viewjob?jk=b1ee5381f572add7",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-04T00:00:00Z",
-   "score": 95,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Korean"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "English → Korean",
-    "contract": "Contract"
-   },
-   "apply_email": "",
-   "snippet": "Job Summary As a , remote English to Korean Translator, you’ll turn written and spoken content into clear, accurate Korean while preserving the meaning, tone, and context of the English source. You’ll work across general and specialized materials, and use translation tools to support consistent, polished work. This is a paid contract position. Duties • Translate English documents and content into natural, context-app",
-   "details": "Job Summary As a , remote English to Korean Translator, you’ll turn written and spoken content into clear, accurate Korean while preserving the meaning, tone, and context of the English source. You’ll work across general and specialized materials, and use translation tools to support consistent, polished work. This is a paid contract position. Duties • Translate English documents and content into natural, context-appropriate Polish; support interpretation and transcription tasks as needed. • Proofread and edit translations for accuracy, readability, terminology, and consistency. • Use SDL Trados Studio and related workflows to manage translation files and maintain terminology. • Communicate clearly about project requirements, questions, and revisions while protecting confidential information. • Your impact: Accurate translations help Korean-speaking audiences understand important information and access content in their language. Experience • Strong English skills and professional Polish proficiency; bilingual or multilingual ability is essential. • Background in translation, linguistics, or foreign language study, with demonstrated writing and communication skills. • Translation experience or knowledge of Energy and billing system terminology is an advantage; transcription experience are also welcome. • Demonstrate professional ethics, attention to detail, and the ability to work independently in a remote, part-time contract role. • Visit our site https://trans-eastern.com/join-our-team Benefits: • Flexible schedule Work Location: Remote",
-   "first_seen": "2026-11-28T14:01:31Z"
-  },
-  {
-   "id": "remoteenglishtokoreanpatenttranslatorweloglobal",
-   "title": "Remote English-to-Korean Patent Translator",
-   "org": "Welo Global",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-english-to-korean-patent-translator--united-states--eca92ff2a6322eeafcaeb6e023b15059f",
+   "url": "https://www.jobleads.com/us/job/remote-arabic-translator-editor-part-time--springdale--e1039da465b200e17a688905862ce592e",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
    "posted": "2026-11-24T00:00:00Z",
-   "score": 95,
+   "score": 90,
    "reasons": [
     "Translation / language role",
     "Check country eligibility",
     "Remote / home-based"
    ],
    "langs": [
-    "Korean"
+    "Arabic"
    ],
    "role": true,
    "facts": {
-    "pair": "English → Korean",
-    "years": 2,
-    "contract": "Full-time"
+    "contract": "Part-time"
    },
    "apply_email": "",
-   "snippet": "Welocalize is seeking experienced translators for English into Korean patent translation projects. This freelance remote role offers steady volumes and long-term collaboration with a global production team across multiple domains including chemistry, biology, computer science, and engineering. Ideal candidates have at least 2 years of patent translation/editing experience, strong CAT tool skills (Trados, XTM) and the",
-   "details": "Welocalize is seeking experienced translators for English into Korean patent translation projects. This freelance remote role offers steady volumes and long-term collaboration with a global production team across multiple domains including chemistry, biology, computer science, and engineering. Ideal candidates have at least 2 years of patent translation/editing experience, strong CAT tool skills (Trados, XTM) and the ability to deliver in K-Editor formats.",
-   "first_seen": "2026-11-13T12:57:40Z"
+   "snippet": "LinQ Global Group is seeking a part-time Arabic Translator/Interpreter for remote, project-based work. The role focuses on translating, reviewing, proofreading, and editing written content with occasional interpretation via phone or video. The position emphasizes accuracy, cultural sensitivity, and confidentiality. The ideal candidate will be fluent in Arabic and English, have strong translation skills, and be able t",
+   "details": "LinQ Global Group is seeking a part-time Arabic Translator/Interpreter for remote, project-based work. The role focuses on translating, reviewing, proofreading, and editing written content with occasional interpretation via phone or video. The position emphasizes accuracy, cultural sensitivity, and confidentiality. The ideal candidate will be fluent in Arabic and English, have strong translation skills, and be able to work independently in a remote setting while meeting deadlines across multiple Qualifications • Fluency in Arabic and English (written and verbal). • Strong written communication and translation skills. • Ability to pass a translation/interpreter assessment with 90%+. Responsibilities • Translate written materials between English and Arabic. • Review, proofread, and edit translated documents for accuracy and consistency. • Participate in voice-recording projects as needed. • Provide limited phone or video interpretation support. • Maintain confidentiality of sensitive information. • Manage multiple projects and deadlines independently in a remote environment.",
+   "first_seen": "2026-11-05T04:58:44Z"
   },
   {
-   "id": "freelancekoreanenglishtranslatorinvestmentbankingtransperfect",
-   "title": "Freelance Korean <> English Translator - Investment Banking",
-   "org": "TransPerfect",
+   "id": "legalarabictranslatorremotelssyorktownsystems",
+   "title": "Legal Arabic Translator Remote, LSS",
+   "org": "Yorktown Systems",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://dailyremote.com/remote-job/freelance-korean-english-translator-investment-banking-5851000",
+   "url": "https://us.trabajo.org/job-972-99eabaa0100a852996d0b31249a03b90",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": "2026-11-02T00:00:00Z",
-   "score": 95,
-   "reasons": [
-    "Translation / language role",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Korean"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "Korean ↔ English",
-    "years": 2,
-    "contract": "Freelance"
-   },
-   "apply_email": "",
-   "snippet": "Position Summary: • Linguists are key players at TransPerfect. Your particular language skills and subject matter expertise will allow you to create and finalize the end product before it goes to the client. Under the guidance of your manager and in collaboration with Project Managers, you’ll be responsible for handling documents pertaining to a variety of clients in the Investment Banking sectors. TransPerfect offer",
-   "details": "Position Summary: • Linguists are key players at TransPerfect. Your particular language skills and subject matter expertise will allow you to create and finalize the end product before it goes to the client. Under the guidance of your manager and in collaboration with Project Managers, you’ll be responsible for handling documents pertaining to a variety of clients in the Investment Banking sectors. TransPerfect offers the possibility to work remotely anywhere in the world. • In order to meet the translation needs of our international clients, we are currently looking to expand our database of freelance linguists who translate from Korean to English and vice versa for the following material: • Investment Banking - Market Commentary • Qualifications, Skills & Experience: • Excellent written and verbal communication skills in Korean and English. • Specialized in any of the field above. • Acute attention to detail, spelling and grammar. • Ability to maintain professionalism in all situations, especially under tight deadlines. • Asian time zone preferred. • IMPORTANT NOTE: • Applicants will be asked to sign a confidentiality agreement and complete free Translation, and MTPE tests respectively to evaluate their skills. • In case this skillset matches your profile, please apply directly in this job post with a latest CV attached. In your CV, please include below: • a) your relevant Translation and MTPE experience; • b) your proposed best Translation per word rate and MTPE hourly rate in USD. Only applicants who meet the above criteria will be contacted. By applying, I confirm I have read and accept TransPerfect's Privacy Policy: https://www.transperfect.com/about/data-privacy-recruiting Candidates MUST also fulfil any ONE of the following requirements: • A Degree in Translatio",
-   "first_seen": "2026-11-13T12:57:40Z"
-  },
-  {
-   "id": "remotekoreanenglishlifesciencestranslatorfreelanceulatus",
-   "title": "Remote Korean–English Life Sciences Translator (Freelance)",
-   "org": "Ulatus",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-korean-english-life-sciences-translator-freelance--newark--e7b3869018b4839f87e87f061d074fc0f",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-24T00:00:00Z",
-   "score": 95,
+   "posted": "2026-11-21T00:00:00Z",
+   "score": 90,
    "reasons": [
     "Translation / language role",
     "Check country eligibility",
     "Remote / home-based"
    ],
    "langs": [
-    "Korean"
+    "Arabic"
    ],
    "role": true,
    "facts": {
-    "pair": "Korean ↔ English",
-    "contract": "Freelance"
-   },
-   "apply_email": "",
-   "snippet": "Ulatus is seeking talented translators for Korean to English and English to Korean life sciences translations. The role focuses on faithful rendering of manuscripts, clinical information, drug trials, safety reporting, and related documents from academic and life sciences sources. Applicants should have a recognized translation qualification or substantial translation experience, native level Korean or English, and t",
-   "details": "Ulatus is seeking talented translators for Korean to English and English to Korean life sciences translations. The role focuses on faithful rendering of manuscripts, clinical information, drug trials, safety reporting, and related documents from academic and life sciences sources. Applicants should have a recognized translation qualification or substantial translation experience, native level Korean or English, and the ability to work from home with flexible hours.",
-   "first_seen": "2026-11-25T15:26:01Z"
-  },
-  {
-   "id": "remotekoreanenglishacademictranslatorcactuscommunications",
-   "title": "Remote Korean-English Academic Translator",
-   "org": "Cactus Communications Pvt. Ltd.",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://us.trabajo.org/job-5381-cdec90f98de9701dac9db40f2166cc55",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-23T00:00:00Z",
-   "score": 95,
-   "reasons": [
-    "Translation / language role",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Korean"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "Korean ↔ English",
     "contract": "Full-time"
    },
    "apply_email": "",
-   "snippet": "Editage, the flagship brand of CACTUS, is seeking researchers and editors who can provide detailed assessments of manuscripts similar to journal peer reviews. This remote role offers flexibility to telecommute from anywhere and allows outside work with deadlines met. Applicants may hold a translation-related degree or equivalent, or have substantial translation experience. The role includes access to industry resourc",
-   "details": "Editage, the flagship brand of CACTUS, is seeking researchers and editors who can provide detailed assessments of manuscripts similar to journal peer reviews. This remote role offers flexibility to telecommute from anywhere and allows outside work with deadlines met. Applicants may hold a translation-related degree or equivalent, or have substantial translation experience. The role includes access to industry resources and learning materials. J-18808-Ljbffr",
-   "first_seen": "2026-11-25T15:26:01Z"
+   "snippet": "A government services organization is seeking a qualified Translator to support the Department of Justice with Translation, Interpretation, and Linguistic Support Services. The role entails translating diverse legal and business documents while maintaining confidentiality and accuracy. Candidates must be fluent in English and a foreign language, have relevant experience, and possess expertise in specialized terminolo",
+   "details": "A government services organization is seeking a qualified Translator to support the Department of Justice with Translation, Interpretation, and Linguistic Support Services. The role entails translating diverse legal and business documents while maintaining confidentiality and accuracy. Candidates must be fluent in English and a foreign language, have relevant experience, and possess expertise in specialized terminology. The job is part-time and may require travel., J-18808-Ljbffr",
+   "first_seen": "2026-11-29T14:03:51Z"
   },
   {
-   "id": "medicaltranslatorkoreanenglishtransperfect",
-   "title": "Medical Translator (Korean-English)",
-   "org": "TransPerfect",
+   "id": "arabictranslatorseocopywriterfortimetrackingjibblegroup",
+   "title": "Arabic Translator & SEO Copywriter for Time-Tracking",
+   "org": "Jibble Group",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://www.tealhq.com/job/medical-translator_7ea1a93afb103fd9de7bbb1522f7e2442653b",
+   "url": "https://www.jobleads.com/us/job/arabic-translator-seo-copywriter-for-time-tracking--united-states--e751523cb7de9ae42a37dd04abdd40603",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": "2026-11-19T00:00:00Z",
-   "score": 95,
+   "posted": "2026-11-29T00:00:00Z",
+   "score": 90,
    "reasons": [
     "Translation / language role",
     "Check country eligibility",
     "Remote / home-based"
    ],
    "langs": [
-    "Korean"
+    "Arabic"
    ],
    "role": true,
    "facts": {
-    "pair": "Korean ↔ English",
+    "pair": "English → Arabic",
     "contract": "Full-time"
    },
    "apply_email": "",
-   "snippet": "About the position We are looking for a Korean-English Linguistic QA Specialist to support a Medical Safety project within the pharmaceutical industry. The role involves reviewing and improving machine-translated (MT) pharmacovigilance (PV) case reports, ensuring linguistic accuracy, consistency, and appropriate medical terminology. The position is remote, based in the KST time zone, and involves Korean-to-English wo",
-   "details": "About the position We are looking for a Korean-English Linguistic QA Specialist to support a Medical Safety project within the pharmaceutical industry. The role involves reviewing and improving machine-translated (MT) pharmacovigilance (PV) case reports, ensuring linguistic accuracy, consistency, and appropriate medical terminology. The position is remote, based in the KST time zone, and involves Korean-to-English work. Responsibilities • Review and perform quality assurance of machine-translated Korean-to-English medical case reports. • Edit and improve translations to ensure accuracy, clarity, and consistency. • Ensure correct use of medical and pharmaceutical terminology. • Perform case management activities using the client's designated platform. • Follow established quality guidelines, workflows, and productivity requirements. • Manage daily workloads while meeting quality and turnaround time expectations. Requirements • Native or near-native Korean proficiency and excellent English skills. • Previous experience in medical translation, linguistic QA, or MT post-editing. • Knowledge of pharmacovigilance (PV), medical terminology, or pharmaceutical documentation. • Strong attention to detail and ability to work with structured case reports. • Ability to work remotely within APAC business hours. Nice-to-haves • Experience with case management systems.",
-   "first_seen": "2026-11-22T13:13:03Z"
+   "snippet": "Jibble Group seeks a bilingual content translator and writer to translate articles about time-tracking from English to Arabic, reflecting our brand voice. This role blends creative writing with precise localization to engage Arabic-speaking audiences. You will construct the right SEO strategy, optimize content to meet standards, and produce error-free pieces that fit our style guidelines while generating website traf",
+   "details": "Jibble Group seeks a bilingual content translator and writer to translate articles about time-tracking from English to Arabic, reflecting our brand voice. This role blends creative writing with precise localization to engage Arabic-speaking audiences. You will construct the right SEO strategy, optimize content to meet standards, and produce error-free pieces that fit our style guidelines while generating website traffic and leads for our products.",
+   "first_seen": "2026-11-29T14:03:51Z"
   },
   {
-   "id": "medicinetranslatorkoreanenglishremoteflexibleulatus",
-   "title": "Medicine Translator: Korean–English (Remote & Flexible)",
-   "org": "Ulatus",
+   "id": "interpreterarabicparttimenewdutechsystemsinc",
+   "title": "Interpreter - Arabic - part-time NEW",
+   "org": "Dutech Systems, inc",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/medicine-translator-korean-english-remote-flexible--newark--e1b654a7bcb40e30eae2a34df5696d9e3",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-24T00:00:00Z",
-   "score": 95,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Korean"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "Korean ↔ English",
-    "years": 2,
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Ulatus is seeking qualified medical translators for Korean-English and English-Korean translation projects. You will work on clinical studies, medical procedures, and equipment information, drawing on subject matter expertise and precise language skills. Applicants should be native in Korean or English, have a translation qualification or demonstrable translation experience, and be comfortable handling sensitive medi",
-   "details": "Ulatus is seeking qualified medical translators for Korean-English and English-Korean translation projects. You will work on clinical studies, medical procedures, and equipment information, drawing on subject matter expertise and precise language skills. Applicants should be native in Korean or English, have a translation qualification or demonstrable translation experience, and be comfortable handling sensitive medical content from home. Qualifications • Recognized graduate qualification in translation from an institution of higher education. • Recognized graduate qualification in any other field from an institution of higher education with two years of full time experience in translation. • Five years of full time professional experience in translation.",
-   "first_seen": "2026-11-28T14:01:31Z"
-  },
-  {
-   "id": "freelancekoreanenglishtranslatorfinanceibtransperfect",
-   "title": "Freelance Korean–English Translator (Finance/IB)",
-   "org": "TransPerfect",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/freelance-korean-english-translator-finance-ib--united-states--efd1bdc25e13fd1a51ea3f6508cadad8b",
+   "url": "https://us.trabajo.org/job-5632-a5dfd18f32afd4565d06bc5073218cf9",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
    "posted": "2026-11-22T00:00:00Z",
-   "score": 95,
+   "score": 90,
    "reasons": [
     "Translation / language role",
     "Check country eligibility",
     "Remote / home-based"
    ],
    "langs": [
-    "Korean"
+    "Arabic"
    ],
    "role": true,
    "facts": {
-    "pair": "Korean ↔ English",
-    "contract": "Freelance"
+    "years": 1,
+    "contract": "Part-time"
    },
    "apply_email": "",
-   "snippet": "TransPerfect is a global language services company seeking freelance linguists to translate and localize high-quality content for clients in the United States. The role involves handling investment banking materials and finalizing products under the guidance of project managers and a supervising manager. Candidates must demonstrate excellent Korean and English communication, specialized knowledge in investment bankin",
-   "details": "TransPerfect is a global language services company seeking freelance linguists to translate and localize high-quality content for clients in the United States. The role involves handling investment banking materials and finalizing products under the guidance of project managers and a supervising manager. Candidates must demonstrate excellent Korean and English communication, specialized knowledge in investment banking or related fields, and meticulous attention to spelling and grammar.",
-   "first_seen": "2026-11-04T12:53:22Z"
+   "snippet": "We are seeking a qualified Arabic Interpreter and Translator for a part-time, fully remote, project-based position. The selected candidate will translate written content between English and Arabic, review and edit translations, and occasionally provide spoken interpretation as needed. Weekly hours are flexible and will depend on project availability, workload, and business needs. This position does not guarantee a mi",
+   "details": "We are seeking a qualified Arabic Interpreter and Translator for a part-time, fully remote, project-based position. The selected candidate will translate written content between English and Arabic, review and edit translations, and occasionally provide spoken interpretation as needed. Weekly hours are flexible and will depend on project availability, workload, and business needs. This position does not guarantee a minimum number of weekly hours. Key Responsibilities Translate written documents and materials between English and Arabic. Review, proofread, and edit translated content for accuracy, grammar, clarity, and consistency. Accurately convey the original meaning, tone, and intent across languages. Provide occasional phone, video, or spoken interpretation as requested. Support translation projects related to employment, training, orientation, meetings, human resources, health services, and other operational activities. Complete voice recordings and other language-related assignments as required. Maintain strict confidentiality when handling sensitive information. Manage multiple assignments and meet project deadlines. Communicate proactively with team members to clarify project requirements. Required Qualifications Must be proficient in Arabic and English, particularly written translation. Must pass the interpreter/translation assessment with an average total score of 90% or higher. Strong written communication skills in both English and Arabic. Strong verbal communication skills in English and Arabic for occasional interpretation assignments. Excellent attention to detail and organizational skills. Ability to work independently in a fully remote environment. Reliable internet connection and basic computer and typing skills. Ability to maintain confidentiality and h",
+   "first_seen": "2026-11-26T14:56:19Z"
   },
   {
-   "id": "freelancekoreanenglishtranslatorinvestmentbankingtransperfectgaming",
-   "title": "Freelance Korean <> English Translator - Investment Banking",
-   "org": "TransPerfect Gaming",
+   "id": "interpreterarabicparttimenewdutechsystems",
+   "title": "Interpreter – Arabic - part-time NEW",
+   "org": "Dutech Systems",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://jobgether.com/offer/6ae874735f4c309bcf5d5af4-freelance-korean-english-translator---investment-banking",
+   "url": "https://www.jobleads.com/us/job/interpreter-arabic-part-time-new--springdale--eab70bd036a9b12eff63c6f056cc25a15",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": "2026-11-02T00:00:00Z",
-   "score": 95,
+   "posted": "2026-11-23T00:00:00Z",
+   "score": 90,
    "reasons": [
     "Translation / language role",
+    "Check country eligibility",
     "Remote / home-based"
    ],
    "langs": [
-    "Korean"
+    "Arabic"
    ],
    "role": true,
    "facts": {
-    "pair": "Korean ↔ English",
-    "contract": "Freelance"
+    "years": 1,
+    "contract": "Part-time"
    },
    "apply_email": "",
-   "snippet": "This a Full Remote job, the offer is available from: Anywhere, Asia, United States, East Asia, APAC, South Korea, New York (USA), Texas (USA) Position Summary: • Linguists are key players at TransPerfect. Your particular language skills and subject matter expertise will allow you to create and finalize the end product before it goes to the client. Under the guidance of your manager and in collaboration with Project M",
-   "details": "This a Full Remote job, the offer is available from: Anywhere, Asia, United States, East Asia, APAC, South Korea, New York (USA), Texas (USA) Position Summary: • Linguists are key players at TransPerfect. Your particular language skills and subject matter expertise will allow you to create and finalize the end product before it goes to the client. Under the guidance of your manager and in collaboration with Project Managers, you’ll be responsible for handling documents pertaining to a variety of clients in the Investment Banking sectors. TransPerfect offers the possibility to work remotely anywhere in the world. • In order to meet the translation needs of our international clients, we are currently looking to expand our database of freelance linguists who translate from Korean to English and vice versa for the following material: • Investment Banking - Market Commentary • Qualifications, Skills & Experience: • Excellent written and verbal communication skills in Korean and English. • Specialized in any of the field above. • Acute attention to detail, spelling and grammar. • Ability to maintain professionalism in all situations, especially under tight deadlines. • Asian time zone preferred. • IMPORTANT NOTE: • Applicants will be asked to sign a confidentiality agreement and complete free Translation, and MTPE tests respectively to evaluate their skills. • In case this skillset matches your profile, please apply directly in this job post with a latest CV attached. In your CV, please include below: • a) your relevant Translation and MTPE experience; • b) your proposed best Translation per word rate and MTPE hourly rate in USD. Only applicants who meet the above criteria will be contacted. By applying, I confirm I have read and accept TransPerfect's Privacy Policy: https://",
-   "first_seen": "2026-11-04T12:53:22Z"
+   "snippet": "We are seeking a qualified Arabic Interpreter and Translator for a part-time, fully remote, project-based position. The selected candidate will translate written content between English and Arabic, review and edit translations, and occasionally provide spoken interpretation as needed. Weekly hours are flexible and will depend on project availability, workload, and business needs. This position does not guarantee a mi",
+   "details": "We are seeking a qualified Arabic Interpreter and Translator for a part-time, fully remote, project-based position. The selected candidate will translate written content between English and Arabic, review and edit translations, and occasionally provide spoken interpretation as needed. Weekly hours are flexible and will depend on project availability, workload, and business needs. This position does not guarantee a minimum number of weekly hours. Key Responsibilities • Translate written documents and materials between English and Arabic. • Review, proofread, and edit translated content for accuracy, grammar, clarity, and consistency. • Accurately convey the original meaning, tone, and intent across languages. • Provide occasional phone, video, or spoken interpretation as requested. • Support translation projects related to employment, training, orientation, meetings, human resources, health services, and other operational activities. • Complete voice recordings and other language-related assignments as required. • Maintain strict confidentiality when handling sensitive information. • Manage multiple assignments and meet project deadlines. • Communicate proactively with team members to clarify project requirements. Required Qualifications • Must be proficient in Arabic and English, particularly written translation. • Must pass the interpreter/translation assessment with an average total score of 90% or higher. • Strong written communication skills in both English and Arabic. • Strong verbal communication skills in English and Arabic for occasional interpretation assignments. • Excellent attention to detail and organizational skills. • Ability to work independently in a fully remote environment. • Reliable internet connection and basic computer and typing skills. • Ability",
+   "first_seen": "2026-11-23T15:49:58Z"
+  },
+  {
+   "id": "consultantprogrammepolicydeskofficer",
+   "title": "Consultant Programme Policy (Desk Officer)",
+   "org": "WFP",
+   "source": "WFP",
+   "feed": "UNHCR, WFP, IMF, Welocalize",
+   "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Cairo-Egypt-Republic-of/Consultant-Programme-Policy--Desk-Officer-_JR128865",
+   "location": "Cairo, Egypt, Republic of",
+   "remote": false,
+   "egypt": true,
+   "intl": true,
+   "deadline": "2026-12-07T00:00:00Z",
+   "posted": null,
+   "score": 77,
+   "reasons": [
+    "Mentions translation",
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic",
+    "French"
+   ],
+   "role": false,
+   "facts": {
+    "years": 3,
+    "contract": "Consultancy"
+   },
+   "apply_email": "global.hrerecruitment@wfp.org",
+   "snippet": "DEADLINE FOR APPLICATIONS 6 December 2026-23:59-GMT+02:00 Eastern European Standard Time (Cairo) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orien",
+   "details": "DEADLINE FOR APPLICATIONS 6 December 2026-23:59-GMT+02:00 Eastern European Standard Time (Cairo) WFP celebrates and embraces diversity. It is committed to the principle of equal employment opportunity for all its employees and encourages qualified candidates to apply irrespective of race, colour, national origin, ethnic or social background, genetic information, gender, gender identity and/or expression, sexual orientation, religion or belief, HIV status or disability. ABOUT WFP The World Food Programme is the world’s largest humanitarian organization saving lives in emergencies and using food assistance to build a pathway to peace, stability and prosperity, for people recovering from conflict, disasters and the impact of extreme weather shocks. At WFP, people are at the heart of everything we do and the vision of the future WFP workforce is one of diverse, committed, skilled, and high performing teams, selected on merit, operating in a healthy and inclusive work environment, living WFP's values (Integrity, Collaboration, Commitment, Humanity, and Inclusion) and working with partners to save and change the lives of those WFP serves. To learn more about WFP, visit our website: https://www.wfp.org and follow us on social media to keep up with our latest news: YouTube , LinkedIn , Instagram , Facebook , Twitter , TikTok . WHY JOIN WFP? WFP is a 2020 Nobel Peace Prize Laureate. WFP offers a highly inclusive, diverse, and multicultural working environment. WFP invests in the personal & professional development of its employees through a range of training, accreditation, coaching, mentorship, and other programs as well as through internal mobility opportunities. A career path in WFP provides an exciting opportunity to work across the various country, regional and global offic",
+   "first_seen": "2026-11-29T14:03:51Z"
   },
   {
    "id": "translationandlocalizationprojectmanagementspecialistfuturegroup",
@@ -569,8 +439,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "SGB Multimedia Consultant UNODC - United Nations Office on Drugs and Crime Remote | Vienna CON level Speaks English, French Advanced degree (Masters level) or higher Application deadline: December 04, 2026 (6 days) Apply Summary by Impactpool The SGB Multimedia Consultant will design and produce high-quality multimedia content to promote the work of the Commission on Narcotic Drugs and the Commission on Crime Prevent",
-   "details": "SGB Multimedia Consultant UNODC - United Nations Office on Drugs and Crime Remote | Vienna CON level Speaks English, French Advanced degree (Masters level) or higher Application deadline: December 04, 2026 (6 days) Apply Summary by Impactpool The SGB Multimedia Consultant will design and produce high-quality multimedia content to promote the work of the Commission on Narcotic Drugs and the Commission on Crime Prevention and Criminal Justice. The role involves supporting communication plans, capturing and editing photo and video content, and managing social media accounts. Additionally, the consultant will maintain websites, coordinate event setups, and ensure branding guidelines are applied. This position requires strong communication skills and experience in multimedia production. Candidate Requirements: Advanced university degree in communications, graphic design, or related field Minimum 2 years of relevant professional experience Strong communication skills in a multicultural context Experience in multimedia production (audio, video, graphics) Fluency in English (oral and written) Good interpersonal skills and initiative Result of Service - Designed and produced high-quality multimedia content to promote the work of the Commission on Narcotic Drugs (CND), the Commission on Crime Prevention and Criminal Justice (CCPCJ) and the Crime Congress, including graphic design products, videos, banners, and other promotional materials; - Supported the implementation of communication plans for CND and CCPCJ and Congress follow-up, ensured alignment with overall outreach strategies and visibility objectives; - Captured, edited, and produced photo and video content at events, including coverage of key meetings and messages from senior officials; - Developed and posted approved co",
+   "snippet": "SGB Multimedia Consultant UNODC - United Nations Office on Drugs and Crime Remote | Vienna CON level Speaks English, French Advanced degree (Masters level) or higher Application deadline: December 04, 2026 (5 days) Apply Summary by Impactpool The SGB Multimedia Consultant will design and produce high-quality multimedia content to promote the work of the Commission on Narcotic Drugs and the Commission on Crime Prevent",
+   "details": "SGB Multimedia Consultant UNODC - United Nations Office on Drugs and Crime Remote | Vienna CON level Speaks English, French Advanced degree (Masters level) or higher Application deadline: December 04, 2026 (5 days) Apply Summary by Impactpool The SGB Multimedia Consultant will design and produce high-quality multimedia content to promote the work of the Commission on Narcotic Drugs and the Commission on Crime Prevention and Criminal Justice. The role involves supporting communication plans, capturing and editing photo and video content, and managing social media accounts. Additionally, the consultant will maintain websites, coordinate event setups, and ensure branding guidelines are applied. This position requires strong communication skills and experience in multimedia production. Candidate Requirements: Advanced university degree in communications, graphic design, or related field Minimum 2 years of relevant professional experience Strong communication skills in a multicultural context Experience in multimedia production (audio, video, graphics) Fluency in English (oral and written) Good interpersonal skills and initiative Result of Service - Designed and produced high-quality multimedia content to promote the work of the Commission on Narcotic Drugs (CND), the Commission on Crime Prevention and Criminal Justice (CCPCJ) and the Crime Congress, including graphic design products, videos, banners, and other promotional materials; - Supported the implementation of communication plans for CND and CCPCJ and Congress follow-up, ensured alignment with overall outreach strategies and visibility objectives; - Captured, edited, and produced photo and video content at events, including coverage of key meetings and messages from senior officials; - Developed and posted approved co",
    "first_seen": "2026-11-26T14:56:19Z"
   },
   {
@@ -599,8 +469,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (18 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role invo",
-   "details": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (18 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role involves producing creative content for social media, managing daily posts, and collaborating with various teams to ensure consistent messaging. The ideal candidate will participate in covering institutional projects and events on digital platforms. The position offers a multicultural environment and flexible working conditions. Candidate Requirements: EU national Post-secondary education (3 years) Thorough knowledge of one EU language Satisfactory knowledge of another EU language Diploma in communication (desirable) Experience in audiovisual production (desirable) Experience in legal or EU institutions (desirable) Skills in creative writing Experience in social media communication The essentials Location : Luxembourg Deadline : 16/12/2026 Grade : FG IV Contract type : Contract Agent The Court’s mission The Court of Justice of the European Union (CJEU) lies at the heart of European justice. As the judicial authority of the Union, it works in close collaboration with national jurisdictions of the Member States to ensure the consistent interpretation and application of the EU Treaties and law. As an employer, the CJEU strives for excellence and values multilingualism, inclusiveness, diversity, and collaboration. Who will be your team? The Communications Directorate, within the Directorate-General for Information, is responsible for the internal and external commun",
+   "snippet": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (17 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role invo",
+   "details": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (17 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role involves producing creative content for social media, managing daily posts, and collaborating with various teams to ensure consistent messaging. The ideal candidate will participate in covering institutional projects and events on digital platforms. The position offers a multicultural environment and flexible working conditions. Candidate Requirements: EU national Post-secondary education (3 years) Thorough knowledge of one EU language Satisfactory knowledge of another EU language Diploma in communication (desirable) Experience in audiovisual production (desirable) Experience in legal or EU institutions (desirable) Skills in creative writing Experience in social media communication The essentials Location : Luxembourg Deadline : 16/12/2026 Grade : FG IV Contract type : Contract Agent The Court’s mission The Court of Justice of the European Union (CJEU) lies at the heart of European justice. As the judicial authority of the Union, it works in close collaboration with national jurisdictions of the Member States to ensure the consistent interpretation and application of the EU Treaties and law. As an employer, the CJEU strives for excellence and values multilingualism, inclusiveness, diversity, and collaboration. Who will be your team? The Communications Directorate, within the Directorate-General for Information, is responsible for the internal and external commun",
    "first_seen": "2026-11-19T14:16:15Z"
   },
   {
@@ -629,8 +499,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "Technical Editor UNESCAP - United Nations Economic and Social Commission for Asia and the Pacific Remote | Bangkok CON level Speaks English First degree (Bachelor level) or higher Application deadline: December 03, 2026 (5 days) Apply Summary by Impactpool The Technical Editor will be responsible for editing and refining the Asia-Pacific Disaster Report 2027, ensuring it meets United Nations editorial standards. This",
-   "details": "Technical Editor UNESCAP - United Nations Economic and Social Commission for Asia and the Pacific Remote | Bangkok CON level Speaks English First degree (Bachelor level) or higher Application deadline: December 03, 2026 (5 days) Apply Summary by Impactpool The Technical Editor will be responsible for editing and refining the Asia-Pacific Disaster Report 2027, ensuring it meets United Nations editorial standards. This role involves reviewing and harmonizing draft chapters, enhancing clarity and policy relevance, and providing editorial advice. The consultant will work closely with the Report Coordinator and the drafting team to produce a publication-ready manuscript. The position requires a strong background in technical editing and experience with international publications. Candidate Requirements: First-level university degree in relevant field Minimum 15 years of experience in technical editing Experience editing flagship reports or policy publications Prior experience with United Nations publications is desirable Experience in disaster risk reduction or related fields is an advantage Fluency in English Result of Service A fully edited, publication-ready manuscript of the Asia-Pacific Disaster Report 2027, including an executive summary, foreword, annexes and associated outreach products, consistent with United Nations editorial standards. Work Location Remotely Expected duration 6 months Duties and Responsibilities Background The Asia-Pacific Disaster Report (APDR) is a biennial flagship publication of the Information and Communications Technology and Disaster Risk Reduction Division of the United Nations Economic and Social Commission for Asia and the Pacific. The Report aims to deepen understanding of disaster risk and its implications for sustainable development i",
+   "snippet": "Technical Editor UNESCAP - United Nations Economic and Social Commission for Asia and the Pacific Remote | Bangkok CON level Speaks English First degree (Bachelor level) or higher Application deadline: December 03, 2026 Closing soon Apply Summary by Impactpool The Technical Editor will be responsible for editing and refining the Asia-Pacific Disaster Report 2027, ensuring it meets United Nations editorial standards. ",
+   "details": "Technical Editor UNESCAP - United Nations Economic and Social Commission for Asia and the Pacific Remote | Bangkok CON level Speaks English First degree (Bachelor level) or higher Application deadline: December 03, 2026 Closing soon Apply Summary by Impactpool The Technical Editor will be responsible for editing and refining the Asia-Pacific Disaster Report 2027, ensuring it meets United Nations editorial standards. This role involves reviewing and harmonizing draft chapters, enhancing clarity and policy relevance, and providing editorial advice. The consultant will work closely with the Report Coordinator and the drafting team to produce a publication-ready manuscript. The position requires a strong background in technical editing and experience with international publications. Candidate Requirements: First-level university degree in relevant field Minimum 15 years of experience in technical editing Experience editing flagship reports or policy publications Prior experience with United Nations publications is desirable Experience in disaster risk reduction or related fields is an advantage Fluency in English Result of Service A fully edited, publication-ready manuscript of the Asia-Pacific Disaster Report 2027, including an executive summary, foreword, annexes and associated outreach products, consistent with United Nations editorial standards. Work Location Remotely Expected duration 6 months Duties and Responsibilities Background The Asia-Pacific Disaster Report (APDR) is a biennial flagship publication of the Information and Communications Technology and Disaster Risk Reduction Division of the United Nations Economic and Social Commission for Asia and the Pacific. The Report aims to deepen understanding of disaster risk and its implications for sustainable developme",
    "first_seen": "2026-11-26T14:56:19Z"
   },
   {
@@ -889,14 +759,17 @@
   "translatoreceuropeancommission": "2026-11-27T14:52:35Z",
   "remotelanguageinterpreterenglishfrenchnepaligujaratigryphonhytechservice": "2026-11-27T14:52:35Z",
   "englishtokoreantranslatorcontractremotetranseasternsolution": "2026-11-28T14:01:31Z",
-  "medicinetranslatorkoreanenglishremoteflexibleulatus": "2026-11-28T14:01:31Z"
+  "medicinetranslatorkoreanenglishremoteflexibleulatus": "2026-11-28T14:01:31Z",
+  "legalarabictranslatorremotelssyorktownsystems": "2026-11-29T14:03:51Z",
+  "arabictranslatorseocopywriterfortimetrackingjibblegroup": "2026-11-29T14:03:51Z",
+  "consultantprogrammepolicydeskofficer": "2026-11-29T14:03:51Z"
  },
  "jsearch": {
   "month": "2026-11",
-  "used": 82,
-  "last_day": "2026-11-28"
+  "used": 85,
+  "last_day": "2026-11-29"
  },
- "quote_index": 25,
+ "quote_index": 26,
  "links": {
   "un-exams": {
    "state": "ok",
@@ -1001,15 +874,15 @@
   "RemoteOK": 0,
   "Company boards": 0,
   "ReliefWeb": 0,
-  "Google Jobs": 0,
   "Green Climate Fund": 0,
-  "CLEAR Global": 0,
   "Translation agencies": 0,
   "UN Careers": 0,
   "UNESCO": 0,
+  "CLEAR Global": 0,
   "UNHCR, WFP, IMF, Welocalize": 0,
-  "UNDP": 0,
+  "Google Jobs": 0,
   "ICRC": 0,
+  "UNDP": 0,
   "Himalayas": 0,
   "Impactpool": 0
  }
