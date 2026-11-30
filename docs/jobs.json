@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-29T14:03:51Z",
+ "updated": "2026-11-30T16:45:00Z",
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 16
-  },
-  "Jobicy": {
-   "ok": true,
-   "count": 100
+   "count": 15
   },
   "Working Nomads": {
    "ok": true,
    "count": 36
+  },
+  "Jobicy": {
+   "ok": true,
+   "count": 100
   },
   "RemoteOK": {
    "ok": true,
@@ -19,39 +19,39 @@
   },
   "Company boards": {
    "ok": true,
-   "count": 198
+   "count": 194
+  },
+  "Translation agencies": {
+   "ok": true,
+   "count": 184
   },
   "ReliefWeb": {
    "ok": true,
-   "count": 1147
+   "count": 1181
   },
   "Green Climate Fund": {
    "ok": true,
    "count": 3
   },
-  "Translation agencies": {
+  "Google Jobs": {
    "ok": true,
-   "count": 190
+   "count": 18
   },
   "UN Careers": {
    "ok": true,
-   "count": 451
+   "count": 466
   },
   "UNESCO": {
    "ok": true,
    "count": 0
   },
+  "UNHCR, WFP, IMF, Welocalize": {
+   "ok": true,
+   "count": 12
+  },
   "CLEAR Global": {
    "ok": true,
    "count": 17
-  },
-  "UNHCR, WFP, IMF, Welocalize": {
-   "ok": true,
-   "count": 18
-  },
-  "Google Jobs": {
-   "ok": true,
-   "count": 16
   },
   "ICRC": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 124
+   "count": 122
   }
  },
  "jobs": [
@@ -102,18 +102,47 @@
    "first_seen": "2026-11-19T14:16:15Z"
   },
   {
-   "id": "remotearabictranslatoreditorparttimelinqglobalgroup",
-   "title": "Remote Arabic Translator & Editor (Part-Time)",
-   "org": "LinQ Global Group",
+   "id": "projectsceptrummultilingualaicodingevaluationspecialistkoreanweloglobal",
+   "title": "Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean",
+   "org": "Welo Global",
+   "source": "Jobicy",
+   "feed": "Jobicy",
+   "url": "https://jobicy.com/jobs/164948-project-sceptrum-multilingual-ai-coding-evaluation-specialist-korean",
+   "location": "South Korea",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-11-30T11:02:07Z",
+   "score": 95,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "Korean"
+   ],
+   "role": true,
+   "facts": {},
+   "apply_email": "",
+   "snippet": "Join a short, paid project that tests whether AI coding agents work as well on instructions written in the target language as they do in English. Your language skills and technical background decide where you fit. About the project Welo Data is helping evaluate how well AI coding agents perform when the instructions they receive are written in languages other than English. Agents are given a real software engineering",
+   "details": "Join a short, paid project that tests whether AI coding agents work as well on instructions written in the target language as they do in English. Your language skills and technical background decide where you fit. About the project Welo Data is helping evaluate how well AI coding agents perform when the instructions they receive are written in languages other than English. Agents are given a real software engineering task in a code repository, and automated tests check whether they solved it. The code, repositories and tests stay exactly as they are. Only the human-written instructions change language, so the quality of every instruction directly affects the result. About the roles There are two roles on this project. We place you in one of them based on your experience & skillsets. Translator: translate English software engineering task briefs into the target language. You keep every requirement, constraint and success condition, and you leave commands, file paths, API names, code and test conditions exactly as written in English. This role suits people with a stronger technical background, and translation experience is a plus. Reviewer: compare each translation with the English source, check that nothing is missing, added or changed in meaning, correct errors, and log each correction by error type. This role suits people with strong translation, editing or review experience and enough technical familiarity to read code context. Who we are looking for Native or near-native writing in the target language, and strong reading ability in English. Either professional experience in translation, editing, review or technical writing, or a software background combined with excellent writing in the target language Comfort reading technical text. Coding experience is a strong plu",
+   "first_seen": "2026-11-30T16:45:00Z"
+  },
+  {
+   "id": "remoteenglishtofrenchdocumenttranslationspecialist42pagesteraworkcomlimited",
+   "title": "Remote English-to-French Document Translation Specialist (42 Pages)",
+   "org": "TERAWORK.COM LIMITED",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-arabic-translator-editor-part-time--springdale--e1039da465b200e17a688905862ce592e",
+   "url": "https://www.monster.com/job-openings/remote-english-to-french-document-translation-specialist-42-pages--df22603b-46c9-4626-ac3a-8a7687e5b6fa",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": "2026-11-24T00:00:00Z",
+   "posted": "2026-11-11T00:00:00Z",
    "score": 90,
    "reasons": [
     "Translation / language role",
@@ -121,87 +150,25 @@
     "Remote / home-based"
    ],
    "langs": [
-    "Arabic"
+    "French"
    ],
    "role": true,
    "facts": {
-    "contract": "Part-time"
+    "pair": "English → French",
+    "contract": "Contract"
    },
    "apply_email": "",
-   "snippet": "LinQ Global Group is seeking a part-time Arabic Translator/Interpreter for remote, project-based work. The role focuses on translating, reviewing, proofreading, and editing written content with occasional interpretation via phone or video. The position emphasizes accuracy, cultural sensitivity, and confidentiality. The ideal candidate will be fluent in Arabic and English, have strong translation skills, and be able t",
-   "details": "LinQ Global Group is seeking a part-time Arabic Translator/Interpreter for remote, project-based work. The role focuses on translating, reviewing, proofreading, and editing written content with occasional interpretation via phone or video. The position emphasizes accuracy, cultural sensitivity, and confidentiality. The ideal candidate will be fluent in Arabic and English, have strong translation skills, and be able to work independently in a remote setting while meeting deadlines across multiple Qualifications • Fluency in Arabic and English (written and verbal). • Strong written communication and translation skills. • Ability to pass a translation/interpreter assessment with 90%+. Responsibilities • Translate written materials between English and Arabic. • Review, proofread, and edit translated documents for accuracy and consistency. • Participate in voice-recording projects as needed. • Provide limited phone or video interpretation support. • Maintain confidentiality of sensitive information. • Manage multiple projects and deadlines independently in a remote environment.",
-   "first_seen": "2026-11-05T04:58:44Z"
+   "snippet": "PROJECT OVERVIEWWe are hiring a qualified English-to-French translator for a remote document translation project.PROJECT REQUIREMENTS:- Document Length: 42 pages.- Source Language: English.- Target Language: French.- Work Arrangement: Remote.- Project Type: Document Translation.- Final Format: PDF.- Budget: $1,500 USD.- Deadline: 10 hours, subject to agreement.JOB RESPONSIBILITIES:1. Translate all 42 pages from Engli",
+   "details": "PROJECT OVERVIEWWe are hiring a qualified English-to-French translator for a remote document translation project.PROJECT REQUIREMENTS:- Document Length: 42 pages.- Source Language: English.- Target Language: French.- Work Arrangement: Remote.- Project Type: Document Translation.- Final Format: PDF.- Budget: $1,500 USD.- Deadline: 10 hours, subject to agreement.JOB RESPONSIBILITIES:1. Translate all 42 pages from English into French.2. Maintain the original meaning and context.3. Use proper French grammar and spelling.4. Preserve the original document structure.5. Proofread the translated document.6. Submit the completed work in PDF format.IDEAL APPLICANT:Applicants should have excellent English and French language skills, strong writing abilities, and attention to detail.Please apply only if you can meet the project requirements and agreed deadline. Remote Skills: Adobe Acrobat, Budgeting, Detail Oriented, English Language, French Language, Proofreading, Time Management, Translation Services, Writing Skills TERAWORK.COM LIMITED",
+   "first_seen": "2026-11-21T13:20:39Z"
   },
   {
-   "id": "legalarabictranslatorremotelssyorktownsystems",
-   "title": "Legal Arabic Translator Remote, LSS",
-   "org": "Yorktown Systems",
+   "id": "frenchinterpretercontactlinksolutions",
+   "title": "French Interpreter",
+   "org": "ContactLink Solutions LLC",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://us.trabajo.org/job-972-99eabaa0100a852996d0b31249a03b90",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-21T00:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Arabic"
-   ],
-   "role": true,
-   "facts": {
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "A government services organization is seeking a qualified Translator to support the Department of Justice with Translation, Interpretation, and Linguistic Support Services. The role entails translating diverse legal and business documents while maintaining confidentiality and accuracy. Candidates must be fluent in English and a foreign language, have relevant experience, and possess expertise in specialized terminolo",
-   "details": "A government services organization is seeking a qualified Translator to support the Department of Justice with Translation, Interpretation, and Linguistic Support Services. The role entails translating diverse legal and business documents while maintaining confidentiality and accuracy. Candidates must be fluent in English and a foreign language, have relevant experience, and possess expertise in specialized terminology. The job is part-time and may require travel., J-18808-Ljbffr",
-   "first_seen": "2026-11-29T14:03:51Z"
-  },
-  {
-   "id": "arabictranslatorseocopywriterfortimetrackingjibblegroup",
-   "title": "Arabic Translator & SEO Copywriter for Time-Tracking",
-   "org": "Jibble Group",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/arabic-translator-seo-copywriter-for-time-tracking--united-states--e751523cb7de9ae42a37dd04abdd40603",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-29T00:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Arabic"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "English → Arabic",
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Jibble Group seeks a bilingual content translator and writer to translate articles about time-tracking from English to Arabic, reflecting our brand voice. This role blends creative writing with precise localization to engage Arabic-speaking audiences. You will construct the right SEO strategy, optimize content to meet standards, and produce error-free pieces that fit our style guidelines while generating website traf",
-   "details": "Jibble Group seeks a bilingual content translator and writer to translate articles about time-tracking from English to Arabic, reflecting our brand voice. This role blends creative writing with precise localization to engage Arabic-speaking audiences. You will construct the right SEO strategy, optimize content to meet standards, and produce error-free pieces that fit our style guidelines while generating website traffic and leads for our products.",
-   "first_seen": "2026-11-29T14:03:51Z"
-  },
-  {
-   "id": "interpreterarabicparttimenewdutechsystemsinc",
-   "title": "Interpreter - Arabic - part-time NEW",
-   "org": "Dutech Systems, inc",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://us.trabajo.org/job-5632-a5dfd18f32afd4565d06bc5073218cf9",
+   "url": "https://www.remoterocketship.com/us/company/contactlinksolutions/jobs/french-interpreter-united-states-remote/",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
@@ -215,31 +182,31 @@
     "Remote / home-based"
    ],
    "langs": [
-    "Arabic"
+    "French"
    ],
    "role": true,
    "facts": {
-    "years": 1,
-    "contract": "Part-time"
+    "years": 3,
+    "contract": "Contract"
    },
    "apply_email": "",
-   "snippet": "We are seeking a qualified Arabic Interpreter and Translator for a part-time, fully remote, project-based position. The selected candidate will translate written content between English and Arabic, review and edit translations, and occasionally provide spoken interpretation as needed. Weekly hours are flexible and will depend on project availability, workload, and business needs. This position does not guarantee a mi",
-   "details": "We are seeking a qualified Arabic Interpreter and Translator for a part-time, fully remote, project-based position. The selected candidate will translate written content between English and Arabic, review and edit translations, and occasionally provide spoken interpretation as needed. Weekly hours are flexible and will depend on project availability, workload, and business needs. This position does not guarantee a minimum number of weekly hours. Key Responsibilities Translate written documents and materials between English and Arabic. Review, proofread, and edit translated content for accuracy, grammar, clarity, and consistency. Accurately convey the original meaning, tone, and intent across languages. Provide occasional phone, video, or spoken interpretation as requested. Support translation projects related to employment, training, orientation, meetings, human resources, health services, and other operational activities. Complete voice recordings and other language-related assignments as required. Maintain strict confidentiality when handling sensitive information. Manage multiple assignments and meet project deadlines. Communicate proactively with team members to clarify project requirements. Required Qualifications Must be proficient in Arabic and English, particularly written translation. Must pass the interpreter/translation assessment with an average total score of 90% or higher. Strong written communication skills in both English and Arabic. Strong verbal communication skills in English and Arabic for occasional interpretation assignments. Excellent attention to detail and organizational skills. Ability to work independently in a fully remote environment. Reliable internet connection and basic computer and typing skills. Ability to maintain confidentiality and h",
-   "first_seen": "2026-11-26T14:56:19Z"
+   "snippet": "Job Description: • Facilitate communication between French and English speakers • Process information quickly and accurately in a professional manner • Ensure a quiet and secure environment • Answer calls professionally, acting according to the interpreter’s code of conduct • Be familiar with industry-specific vocabulary, especially healthcare and medical terminology • Participate in internal professional training • ",
+   "details": "Job Description: • Facilitate communication between French and English speakers • Process information quickly and accurately in a professional manner • Ensure a quiet and secure environment • Answer calls professionally, acting according to the interpreter’s code of conduct • Be familiar with industry-specific vocabulary, especially healthcare and medical terminology • Participate in internal professional training • Communicate and report to your team leader Requirements: • Fluency in English and French • Based in US • Minimum 3 year of interpretation experience • Excellent listening, retention, and note-taking skills to maintain a high level of accuracy • Ability to render correct concepts and meanings according to established interpretation protocols, avoiding omissions or additions • Ability to explain certain cultural concepts to avoid miscommunication, with permission or at the request of the client • 90% English proficiency • Steady wired internet connection • USB wired headset • Windows 10 or Mac • Based on your location, language testing and background check may be required Benefits: • Fully remote — work from your home office • Full-time contractor position • Immediate availability to start after onboarding • Monthly payments • Participate in internal professional training",
+   "first_seen": "2026-11-03T23:20:55Z"
   },
   {
-   "id": "interpreterarabicparttimenewdutechsystems",
-   "title": "Interpreter – Arabic - part-time NEW",
-   "org": "Dutech Systems",
+   "id": "frenchenglishinterpretercontactlinksolutions",
+   "title": "French – English Interpreter",
+   "org": "ContactLink Solutions LLC",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/interpreter-arabic-part-time-new--springdale--eab70bd036a9b12eff63c6f056cc25a15",
+   "url": "https://www.remoterocketship.com/us/company/contactlinksolutions/jobs/french-english-interpreter-united-states-remote-3/",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": "2026-11-23T00:00:00Z",
+   "posted": "2026-11-22T00:00:00Z",
    "score": 90,
    "reasons": [
     "Translation / language role",
@@ -247,17 +214,80 @@
     "Remote / home-based"
    ],
    "langs": [
-    "Arabic"
+    "French"
    ],
    "role": true,
    "facts": {
-    "years": 1,
-    "contract": "Part-time"
+    "pair": "French ↔ English",
+    "years": 2,
+    "contract": "Contract"
    },
    "apply_email": "",
-   "snippet": "We are seeking a qualified Arabic Interpreter and Translator for a part-time, fully remote, project-based position. The selected candidate will translate written content between English and Arabic, review and edit translations, and occasionally provide spoken interpretation as needed. Weekly hours are flexible and will depend on project availability, workload, and business needs. This position does not guarantee a mi",
-   "details": "We are seeking a qualified Arabic Interpreter and Translator for a part-time, fully remote, project-based position. The selected candidate will translate written content between English and Arabic, review and edit translations, and occasionally provide spoken interpretation as needed. Weekly hours are flexible and will depend on project availability, workload, and business needs. This position does not guarantee a minimum number of weekly hours. Key Responsibilities • Translate written documents and materials between English and Arabic. • Review, proofread, and edit translated content for accuracy, grammar, clarity, and consistency. • Accurately convey the original meaning, tone, and intent across languages. • Provide occasional phone, video, or spoken interpretation as requested. • Support translation projects related to employment, training, orientation, meetings, human resources, health services, and other operational activities. • Complete voice recordings and other language-related assignments as required. • Maintain strict confidentiality when handling sensitive information. • Manage multiple assignments and meet project deadlines. • Communicate proactively with team members to clarify project requirements. Required Qualifications • Must be proficient in Arabic and English, particularly written translation. • Must pass the interpreter/translation assessment with an average total score of 90% or higher. • Strong written communication skills in both English and Arabic. • Strong verbal communication skills in English and Arabic for occasional interpretation assignments. • Excellent attention to detail and organizational skills. • Ability to work independently in a fully remote environment. • Reliable internet connection and basic computer and typing skills. • Ability",
-   "first_seen": "2026-11-23T15:49:58Z"
+   "snippet": "Job Description: • Facilitate vital communication between French and English speakers, primarily within healthcare and medical sectors. • Process information quickly and accurately while maintaining a professional environment. • Handle interpretation calls professionally following the interpreter’s code of conduct. • Master industry-specific healthcare/medical vocabulary through provided training. • Collaborate close",
+   "details": "Job Description: • Facilitate vital communication between French and English speakers, primarily within healthcare and medical sectors. • Process information quickly and accurately while maintaining a professional environment. • Handle interpretation calls professionally following the interpreter’s code of conduct. • Master industry-specific healthcare/medical vocabulary through provided training. • Collaborate closely with the Team Leader and participate in ongoing quality sessions. Requirements: • Near-native fluency in both English (90%+) and French. • Minimum 2 years of interpretation experience preferred (but we value linguistic talent and potential!). • Excellent listening, retention, and note-taking abilities to ensure 100% accuracy without omissions or additions. • Ability to explain cultural concepts to prevent miscommunication when necessary. • Steady wired internet connection. • USB wired headset. • PC/Laptop with Windows 10 or Mac. • A quiet, secure, and distraction-free workspace. • Language testing and background checks may be required based on location. Benefits: • Fully Remote: Work from the comfort of your home office. • Specialized Training: We provide internal professional training to certify you as a Medical Interpreter. • Stability: Full-time contractor position with immediate availability. • Professional Growth: Monthly payments and a supportive team environment with dedicated Team Leaders.",
+   "first_seen": "2026-11-24T15:41:14Z"
+  },
+  {
+   "id": "belgianswissfrenchlinguistremotecontractconfidential",
+   "title": "Belgian & Swiss French Linguist (Remote Contract)",
+   "org": "confidential",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/belgian-swiss-french-linguist-remote-contract--united-states--edeccb0e3c716f8055d6a68d99e6dc227",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-11-21T00:00:00Z",
+   "score": 90,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Confidential is seeking a French Language Expert for a remote contractor role focused on Belgian and Swiss French. You will analyze multi-speaker audio, tag metadata, and edit ASR transcripts using regionally correct spelling and conventions. Ideal candidates have fluent proficiency in Belgian or Swiss French and a background in linguistics, transcription, editing, translation, journalism, or related fields. Strong a",
+   "details": "Confidential is seeking a French Language Expert for a remote contractor role focused on Belgian and Swiss French. You will analyze multi-speaker audio, tag metadata, and edit ASR transcripts using regionally correct spelling and conventions. Ideal candidates have fluent proficiency in Belgian or Swiss French and a background in linguistics, transcription, editing, translation, journalism, or related fields. Strong attention to detail and clear communication are essential.",
+   "first_seen": "2026-11-30T16:45:00Z"
+  },
+  {
+   "id": "frenchcanadiantranslatoritmarketingfreelancelocaleyes",
+   "title": "French Canadian Translator (IT/Marketing) - Freelance",
+   "org": "LocalEyes",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/french-canadian-translator-it-marketing-freelance--united-states--ede076bcc83656bf8c17ca739a1ffb778",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-11-26T00:00:00Z",
+   "score": 90,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "LocalEyes seeks a native French Canadian translator to deliver localization services in Marketing and IT, producing precise, culturally appropriate translations for international audiences. You will conduct linguistic review and QA, manage terminology through TMs, glossaries and style guides, and ensure high-quality deliverables under tight deadlines, while collaborating with US teams.",
+   "details": "LocalEyes seeks a native French Canadian translator to deliver localization services in Marketing and IT, producing precise, culturally appropriate translations for international audiences. You will conduct linguistic review and QA, manage terminology through TMs, glossaries and style guides, and ensure high-quality deliverables under tight deadlines, while collaborating with US teams.",
+   "first_seen": "2026-11-09T13:44:56Z"
   },
   {
    "id": "consultantprogrammepolicydeskofficer",
@@ -292,6 +322,105 @@
    "first_seen": "2026-11-29T14:03:51Z"
   },
   {
+   "id": "remoteinterpreterenglishfrenchtofulaniflexiblehourstonguepoint",
+   "title": "Remote Interpreter: English/French to Fulani | Flexible Hours",
+   "org": "Tonguepoint",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/remote-interpreter-english-french-to-fulani-flexible-hours--new-york--ec4bdf11954aa3c4b9f712cacc426e845",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-11-26T00:00:00Z",
+   "score": 70,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Needs Fulani",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "French → Fulani",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Tonguepoint is hiring freelance remote interpreters for English, French, and Fulani. You will deliver real-time interpretation via OPI and VRI, with training provided. This is a 100% remote, independent contractor role with flexible hours to fit your schedule. We welcome beginners and offer onboarding, ongoing training, and opportunities to refer others. A quiet home workspace with reliable internet and a headset is ",
+   "details": "Tonguepoint is hiring freelance remote interpreters for English, French, and Fulani. You will deliver real-time interpretation via OPI and VRI, with training provided. This is a 100% remote, independent contractor role with flexible hours to fit your schedule. We welcome beginners and offer onboarding, ongoing training, and opportunities to refer others. A quiet home workspace with reliable internet and a headset is required. Qualifications • Native or near-native fluency in English, French, and Fulani. • Strong active listening, cultural sensitivity, and emotional resilience. • Beginners welcome; prior interpreting experience is a plus. • A quiet, distraction-free home workspace with a reliable internet connection. Responsibilities • Provide accurate real-time interpretation (English+Fulani and French+Fulani). • Support OPI and VRI interpretations in healthcare, legal, and other high-stakes settings. • Maintain confidentiality, neutrality, and professionalism. • Manage your own schedule and log in reliably for calls.",
+   "first_seen": "2026-11-30T16:45:00Z"
+  },
+  {
+   "id": "remotemultilingualinterpreterenglishfrenchtovietnamesetonguepoint",
+   "title": "Remote Multilingual Interpreter:English/French to Vietnamese",
+   "org": "Tonguepoint",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/remote-multilingual-interpreter-english-french-to-vietnamese--san-jose--e3d08cf863ecd713f1ed2ed3b570ae686",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-11-23T00:00:00Z",
+   "score": 70,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Needs Vietnamese",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "French → Vietnamese",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Tonguepoint is seeking freelance remote interpreters for English+French/Vietnamese. This is a 100% remote, freelance/independent contractor role with a flexible schedule. We provide comprehensive onboarding and ongoing professional training, plus a referral program that pays bonuses for successful onboarding of qualified speakers. Responsibilities include real-time consecutive interpretation over phone or video, main",
+   "details": "Tonguepoint is seeking freelance remote interpreters for English+French/Vietnamese. This is a 100% remote, freelance/independent contractor role with a flexible schedule. We provide comprehensive onboarding and ongoing professional training, plus a referral program that pays bonuses for successful onboarding of qualified speakers. Responsibilities include real-time consecutive interpretation over phone or video, maintaining confidentiality, and ensuring clear communication in high-stakes Qualifications • Language: Native or near-native fluency in English, French, and Vietnamese. • Skills: Strong active listening, cultural sensitivity, and emotional resilience. • Experience: Beginners welcome; prior interpreting experience is a plus. • Workspace: A quiet, distraction-free home environment. • Tech Setup: Dedicated computer, high-speed internet (wired preferred for VRI), and a noise-canceling USB headset. Responsibilities • Provide accurate, real-time consecutive interpretation (English+Vietnamese and French+Vietnamese). • Facilitate clear communication in high-stakes settings (e.g., healthcare, legal). • Maintain strict confidentiality, neutrality, and professionalism. • Manage your own schedule and log in reliably to handle calls.",
+   "first_seen": "2026-11-30T16:45:00Z"
+  },
+  {
+   "id": "remotelanguageinterpreterenglishfrenchnepaligujaratigryphonhytechservice",
+   "title": "Remote Language Interpreter (English↔French/Nepali/Gujarati)",
+   "org": "Gryphon Hytech Services",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/remote-language-interpreter-english-french-nepali-gujarati--united-states--e2abd33766840a37da14b41f43a1ced91",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-11-25T00:00:00Z",
+   "score": 70,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Needs Nepali",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "English ↔ French",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Gryphon Hytech Services is seeking a Language Interpreter (International Language) to work from home. The role involves handling live interpretation calls for US clients and translating conversations between English and selected international languages. Shifts are rotational, including night shifts, with five working days and two rotational offs. Candidates should have a high school degree and be fluent in English pl",
+   "details": "Gryphon Hytech Services is seeking a Language Interpreter (International Language) to work from home. The role involves handling live interpretation calls for US clients and translating conversations between English and selected international languages. Shifts are rotational, including night shifts, with five working days and two rotational offs. Candidates should have a high school degree and be fluent in English plus at least one international language (French, Nepali, Gujarati).",
+   "first_seen": "2026-11-27T14:52:35Z"
+  },
+  {
    "id": "translationandlocalizationprojectmanagementspecialistfuturegroup",
    "title": "Translation and Localization Project Management Specialist",
    "org": "Future Group",
@@ -320,6 +449,35 @@
    "snippet": "About the Role We are seeking a detail-oriented Project Management Officer to support our translation and localization operations. This role will coordinate projects across internal teams and external suppliers, ensuring timely delivery, quality, and cost control for multilingual content and localization initiatives. The successful candidate will be organized, communicative, and familiar with translation workflows, C",
    "details": "About the Role We are seeking a detail-oriented Project Management Officer to support our translation and localization operations. This role will coordinate projects across internal teams and external suppliers, ensuring timely delivery, quality, and cost control for multilingual content and localization initiatives. The successful candidate will be organized, communicative, and familiar with translation workflows, CAT tools, and vendor management. Key Responsibilities: Project Coordination & Delivery Manage end-to-end translation and localization projects from intake to delivery, tracking schedules, milestones and deliverables Vendor & Supplier Management Onboard, evaluate and coordinate freelance linguists and translation agencies Negotiate rates, manage purchase orders and monitor vendor performance against SLAs Quality Assurance Implement QA checks and post-editing guidelines to ensure linguistic and functional quality Co-ordinate linguistic reviews, in-country testing and bug tracking with product and QA teams Qualifications & Requirements: 2–3 years of experience as a Localization Project Manager or in a similar role University graduate (Bachelors degree or equivalent) For male candidates: completion of military service or official exemption (if applicable) Proven experience in the translation and localization industry Strong understanding of: Localization workflows MTPE processes QA/QC practices CAT tools and TMS platforms Ability to manage multiple projects simultaneously under tight deadlines Excellent English communication skills (written and spoken) Strong organizational and problem-solving skills Comfortable working full-time in the US time zone Based in Egypt with a reliable internet connection and remote-work setup Proactive, detail-oriented and comfortabl",
    "first_seen": "2026-11-04T12:53:22Z"
+  },
+  {
+   "id": "futuregrouptranslationservicesmarketinginternshipfuturegrouplanguages",
+   "title": "تدريب التسويق من مجموعة فيوتشر لخدمات الترجمة Future Group Translation Services Marketing internship",
+   "org": "مجموعة فيوتشر لحلول اللغة Future Group Language Solutions",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://egyincs.com/opportunities/future-group-translation-services-marketing-internship/",
+   "location": "الجيزة، قسم العمرانية, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "deadline": null,
+   "posted": null,
+   "score": 65,
+   "reasons": [
+    "Translation / language role",
+    "Based in Egypt",
+    "Internships are usually for students"
+   ],
+   "langs": [],
+   "role": true,
+   "facts": {
+    "contract": "Internship"
+   },
+   "apply_email": "",
+   "snippet": "انضم إلى فريقنا: متدرب تسويق كن جزءًا من Yaddly ، إحدى الشركات التابعة لمجموعة Future Group، المتخصصة في التسويق منذ إنشائها في عام 1994، لقد كرسنا جهودنا لفتح آفاق جديدة وتقديم حلول مناسبة عبر القارات. مع توسعنا في الخدمات، يسعدنا أن نعلن عن فتح باب التدريب الداخلي في مجال التسويق . يوفر هذا المنصب فرصة عملية للتعمق في العمليات التسويقية لشركة معترف بها عالميًا وإحداث تأثير ملموس. نظرة عامة على التدريب: باعتبارك متد",
+   "details": "انضم إلى فريقنا: متدرب تسويق كن جزءًا من Yaddly ، إحدى الشركات التابعة لمجموعة Future Group، المتخصصة في التسويق منذ إنشائها في عام 1994، لقد كرسنا جهودنا لفتح آفاق جديدة وتقديم حلول مناسبة عبر القارات. مع توسعنا في الخدمات، يسعدنا أن نعلن عن فتح باب التدريب الداخلي في مجال التسويق . يوفر هذا المنصب فرصة عملية للتعمق في العمليات التسويقية لشركة معترف بها عالميًا وإحداث تأثير ملموس. نظرة عامة على التدريب: باعتبارك متدربًا في مجال التسويق، ستتاح لك الفرصة لاكتساب خبرة عملية والمساهمة في مبادرات التسويق المختلفة داخل مؤسستنا. بتوجيه من فريق التسويق، ستساعد في تنفيذ الحملات التسويقية وإجراء أبحاث السوق وتحليل البيانات ودعم الأنشطة التسويقية اليومية. تم تصميم هذا التدريب لتوفير عرض قيم لمجال التسويق وتطوير المهارات الأساسية لمهنة تسويق ناجحة. المسؤوليات الرئيسية لشركة Yaddly: المساعدة في تطوير وتنفيذ الحملات التسويقية عبر القنوات المختلفة، بما في ذلك التسويق الرقمي ووسائل التواصل الاجتماعي والبريد الإلكتروني والتسويق التقليدي. إجراء أبحاث السوق لتحديد اتجاهات الصناعة والتحليل التنافسي ورؤى العملاء. تعاون مع فريق التسويق لإنشاء محتوى لضمانات التسويق، مثل الكتيبات والعروض التقديمية ومنشورات المدونات ومحتوى الوسائط الاجتماعية. دعم تخطيط وتنسيق الأحداث التسويقية، مثل المعارض التجارية أو المؤتمرات أو الندوات عبر الإنترنت أو إطلاق المنتجات. المساعدة في تحليل بيانات ومقاييس التسويق لتقييم أداء الحملة وتقديم توصيات للتحسين. مراقبة منصات التواصل الاجتماعي والتفاعل معها لبناء الوعي بالعلامة التجارية والتفاعل مع الجمهور المستهدف. المشاركة في جلسات العصف الذهني والمساهمة بأفكار إبداعية للحملات والمبادرات التسويقية. المساعدة في الحفاظ على قاعدة بيانات التسويق وتحديث معلومات العملاء وضمان دقة البيانات. التعاون مع فرق متعددة الوظائف، مثل المبيعات وتطوير المنتجات، لضمان المواءمة والتواصل الفعال للمبادرات التسويقية. متطلبات التدريب: تسعى حاليًا للحصول على شهادة في التسويق أو إدارة الأعمال أو",
+   "first_seen": "2026-11-25T15:26:01Z"
   },
   {
    "id": "englishlanguagelegaltranslators",
@@ -353,6 +511,37 @@
    "first_seen": "2026-11-03T22:17:21Z"
   },
   {
+   "id": "youngmotherpsychosocialprogrammaternalhealthandlactationconsultancy",
+   "title": "Young Mother Psychosocial Program | Maternal Health and Lactation Consultancy",
+   "org": "St. Andrew’s Refugee Services",
+   "source": "ReliefWeb",
+   "feed": "ReliefWeb",
+   "url": "https://reliefweb.int/node/4240464",
+   "location": "Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": true,
+   "deadline": "2026-12-07T00:00:00Z",
+   "posted": "2026-11-30T09:10:40Z",
+   "score": 62,
+   "reasons": [
+    "Mentions translation",
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": false,
+   "facts": {
+    "years": 2,
+    "contract": "Consultancy"
+   },
+   "apply_email": "",
+   "snippet": "**Saint Andrew’s Refugee Services, Cairo** **Call for Applications: Young Mother Psychosocial Program | Maternal Health and Lactation Consultancy** Founded in 1979, StARS is a refugee service provider in central Cairo that works to enhance the quality of life for refugees and vulnerable migrants through five broad program areas: education, psychosocial, legal, community outreach and unaccompanied youth and children s",
+   "details": "**Saint Andrew’s Refugee Services, Cairo** **Call for Applications: Young Mother Psychosocial Program | Maternal Health and Lactation Consultancy** Founded in 1979, StARS is a refugee service provider in central Cairo that works to enhance the quality of life for refugees and vulnerable migrants through five broad program areas: education, psychosocial, legal, community outreach and unaccompanied youth and children support services. We provide high-quality services meeting the unaddressed needs of refugees, and we provide a safe and inclusive space for displaced people to come together as a community. We work for refugees, with refugees, to make rights recognition a reality. **StARS’ Mission:** Driven by a commitment to solidarity and human dignity, StARS works both as displaced people and for displaced people to support the resilience and leadership of individuals and communities in their pursuit of an enhanced quality of life. **StARS’ Vision:** StARS envisions a future where displaced people and the societies they join stand in solidarity, recognizing the strength and leadership of refugees. In this world, the displaced thrive with dignity, claiming their rights and enriching our shared human experience. **Standard of Professional Conduct:** StARS and all its staff must adhere to the values and principles outlined in StARS’ Code of Conduct, Child Safeguarding Policy, and PSEAH policy. **Commitment to Gender, Equality, Diversity, and Inclusion:** StARS is committed to creating a diverse, inclusive, respectful, and safe work environment where all persons are treated fairly, with dignity and respect. StARS expressly prohibits and will not tolerate discrimination, harassment, retaliation, or bullying in any work setting. We aim to increase the representation of women, pe",
+   "first_seen": "2026-11-30T16:45:00Z"
+  },
+  {
    "id": "volunteerlegalcaseworkerihaverights",
    "title": "Volunteer legal caseworker",
    "org": "I Have Rights",
@@ -381,6 +570,32 @@
    "snippet": "Job tittle: Case Worker Location: Vathy, Samos, Greece (all applicants must be eligible to reside in Greece) Position type: Full-Time Minimum period: 4 months, preferred: 6 months Salary: Unpaid (Our organization relies on volunteers. However, if your financial situation would prevent you from applying, we can discuss this in the interview and find solutions, e.g. application to ERASMUS grants. We strongly encourage ",
    "details": "Job tittle: Case Worker Location: Vathy, Samos, Greece (all applicants must be eligible to reside in Greece) Position type: Full-Time Minimum period: 4 months, preferred: 6 months Salary: Unpaid (Our organization relies on volunteers. However, if your financial situation would prevent you from applying, we can discuss this in the interview and find solutions, e.g. application to ERASMUS grants. We strongly encourage all applications.) **Project Description** I Have Rights provides legal information to asylum seekers on the island of Samos, prepares applicants for their asylum interviews, holds legal information workshops, appeals procedures for rejected applicants and accompanies applicants to interviews. As a political organisation, I Have Rights speaks out about the situation on Samos and actively advocates for policy and practice reforms that are responsible for human rights violations in both Samos and Europe. The organisation on Samos consists of a project coordinator, a Greek lawyer, two to three volunteer case workers and one volunteer responsible for communications and advocacy. The remote team consists of the board and various volunteers of the Task Forces. The organisation aims towards flat hierarchies; the structures are still evolving, and we would like to welcome you to play an active role in shaping the project. I Have Rights is committed to safeguarding the well-being of everyone we work with. Team members are expected to uphold our policies, including our Code of Conduct, and adhere to the 'do no harm' principle in all their actions. You can find our policies [here](https://ihaverights.eu/about-us/#_vision-purpose-values). Detailed information on the project can be found at: Role & Responsibilities [www.ihaverights.eu](https://ihaverights.eu/) **Role & R",
    "first_seen": "2026-11-20T13:56:15Z"
+  },
+  {
+   "id": "localizationsupportspecialistfuturegrouplanguages",
+   "title": "Localization Support Specialist",
+   "org": "Future Group Language Solutions",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://eg.linkedin.com/jobs/view/localization-support-specialist-at-future-group-language-solutions-4495610613",
+   "location": "القاهرة",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "deadline": null,
+   "posted": null,
+   "score": 60,
+   "reasons": [
+    "Translation / language role",
+    "Based in Egypt"
+   ],
+   "langs": [],
+   "role": true,
+   "facts": {},
+   "apply_email": "",
+   "snippet": "Job Summary We are looking for an energetic entry-level candidate to join our technical team. You will receive hands-on training to handle file preparations, fix technical issues, and support project managers with day-to-day localization tasks. Key Responsibilities Provide prompt technical support and guidance to project managers, translators, vendors, and clients via email or calls. Analyze incoming project files to",
+   "details": "Job Summary We are looking for an energetic entry-level candidate to join our technical team. You will receive hands-on training to handle file preparations, fix technical issues, and support project managers with day-to-day localization tasks. Key Responsibilities Provide prompt technical support and guidance to project managers, translators, vendors, and clients via email or calls. Analyze incoming project files to help project managers estimate scope, effort, and technical requirements for project quotes. Prepare software, web applications, and structured files for smooth processing in translation tools. Extract, clean, and format source text using VBA macros and simple scripts to automate repetitive tasks. Troubleshoot and fix technical file errors, broken tags, and formatting bugs during and post-translation. Perform technical quality checks on final localized deliverables and manage translation assets. Write clear technical guides for translators and document solutions for common file issues. Job Requirements Experience: 0 – 1 year Bachelor's degree in Computer Science or a related technical field. Proven experience or solid hands-on knowledge of Microsoft Office Macros (VBA) is a must. Basic knowledge of structured file formats like HTML, XML, or JSON. Understanding of basic programming concepts and scripting (such as Python or PowerShell) is a plus. General awareness of Content Management Systems (CMS) is a plus. Good written and spoken English skills. Strong problem-solving mindset, high attention to detail, and a quick ability to learn new tools. Ability to multitask, manage time effectively, and work well within a team. Why Join Us? • Gain practical experience in localization engineering and technical automation. • Receive hands-on training and guidance from ",
+   "first_seen": "2026-11-30T16:45:00Z"
   },
   {
    "id": "communicationsandbrandingconsultancyunarmedcivilianprotectionucpacademy",
@@ -439,8 +654,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "SGB Multimedia Consultant UNODC - United Nations Office on Drugs and Crime Remote | Vienna CON level Speaks English, French Advanced degree (Masters level) or higher Application deadline: December 04, 2026 (5 days) Apply Summary by Impactpool The SGB Multimedia Consultant will design and produce high-quality multimedia content to promote the work of the Commission on Narcotic Drugs and the Commission on Crime Prevent",
-   "details": "SGB Multimedia Consultant UNODC - United Nations Office on Drugs and Crime Remote | Vienna CON level Speaks English, French Advanced degree (Masters level) or higher Application deadline: December 04, 2026 (5 days) Apply Summary by Impactpool The SGB Multimedia Consultant will design and produce high-quality multimedia content to promote the work of the Commission on Narcotic Drugs and the Commission on Crime Prevention and Criminal Justice. The role involves supporting communication plans, capturing and editing photo and video content, and managing social media accounts. Additionally, the consultant will maintain websites, coordinate event setups, and ensure branding guidelines are applied. This position requires strong communication skills and experience in multimedia production. Candidate Requirements: Advanced university degree in communications, graphic design, or related field Minimum 2 years of relevant professional experience Strong communication skills in a multicultural context Experience in multimedia production (audio, video, graphics) Fluency in English (oral and written) Good interpersonal skills and initiative Result of Service - Designed and produced high-quality multimedia content to promote the work of the Commission on Narcotic Drugs (CND), the Commission on Crime Prevention and Criminal Justice (CCPCJ) and the Crime Congress, including graphic design products, videos, banners, and other promotional materials; - Supported the implementation of communication plans for CND and CCPCJ and Congress follow-up, ensured alignment with overall outreach strategies and visibility objectives; - Captured, edited, and produced photo and video content at events, including coverage of key meetings and messages from senior officials; - Developed and posted approved co",
+   "snippet": "SGB Multimedia Consultant UNODC - United Nations Office on Drugs and Crime Remote | Vienna CON level Speaks English, French Advanced degree (Masters level) or higher Application deadline: December 04, 2026 Closing soon Apply Summary by Impactpool The SGB Multimedia Consultant will design and produce high-quality multimedia content to promote the work of the Commission on Narcotic Drugs and the Commission on Crime Pre",
+   "details": "SGB Multimedia Consultant UNODC - United Nations Office on Drugs and Crime Remote | Vienna CON level Speaks English, French Advanced degree (Masters level) or higher Application deadline: December 04, 2026 Closing soon Apply Summary by Impactpool The SGB Multimedia Consultant will design and produce high-quality multimedia content to promote the work of the Commission on Narcotic Drugs and the Commission on Crime Prevention and Criminal Justice. The role involves supporting communication plans, capturing and editing photo and video content, and managing social media accounts. Additionally, the consultant will maintain websites, coordinate event setups, and ensure branding guidelines are applied. This position requires strong communication skills and experience in multimedia production. Candidate Requirements: Advanced university degree in communications, graphic design, or related field Minimum 2 years of relevant professional experience Strong communication skills in a multicultural context Experience in multimedia production (audio, video, graphics) Fluency in English (oral and written) Good interpersonal skills and initiative Result of Service - Designed and produced high-quality multimedia content to promote the work of the Commission on Narcotic Drugs (CND), the Commission on Crime Prevention and Criminal Justice (CCPCJ) and the Crime Congress, including graphic design products, videos, banners, and other promotional materials; - Supported the implementation of communication plans for CND and CCPCJ and Congress follow-up, ensured alignment with overall outreach strategies and visibility objectives; - Captured, edited, and produced photo and video content at events, including coverage of key meetings and messages from senior officials; - Developed and posted approve",
    "first_seen": "2026-11-26T14:56:19Z"
   },
   {
@@ -469,8 +684,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (17 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role invo",
-   "details": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (17 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role involves producing creative content for social media, managing daily posts, and collaborating with various teams to ensure consistent messaging. The ideal candidate will participate in covering institutional projects and events on digital platforms. The position offers a multicultural environment and flexible working conditions. Candidate Requirements: EU national Post-secondary education (3 years) Thorough knowledge of one EU language Satisfactory knowledge of another EU language Diploma in communication (desirable) Experience in audiovisual production (desirable) Experience in legal or EU institutions (desirable) Skills in creative writing Experience in social media communication The essentials Location : Luxembourg Deadline : 16/12/2026 Grade : FG IV Contract type : Contract Agent The Court’s mission The Court of Justice of the European Union (CJEU) lies at the heart of European justice. As the judicial authority of the Union, it works in close collaboration with national jurisdictions of the Member States to ensure the consistent interpretation and application of the EU Treaties and law. As an employer, the CJEU strives for excellence and values multilingualism, inclusiveness, diversity, and collaboration. Who will be your team? The Communications Directorate, within the Directorate-General for Information, is responsible for the internal and external commun",
+   "snippet": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (16 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role invo",
+   "details": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (16 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role involves producing creative content for social media, managing daily posts, and collaborating with various teams to ensure consistent messaging. The ideal candidate will participate in covering institutional projects and events on digital platforms. The position offers a multicultural environment and flexible working conditions. Candidate Requirements: EU national Post-secondary education (3 years) Thorough knowledge of one EU language Satisfactory knowledge of another EU language Diploma in communication (desirable) Experience in audiovisual production (desirable) Experience in legal or EU institutions (desirable) Skills in creative writing Experience in social media communication The essentials Location : Luxembourg Deadline : 16/12/2026 Grade : FG IV Contract type : Contract Agent The Court’s mission The Court of Justice of the European Union (CJEU) lies at the heart of European justice. As the judicial authority of the Union, it works in close collaboration with national jurisdictions of the Member States to ensure the consistent interpretation and application of the EU Treaties and law. As an employer, the CJEU strives for excellence and values multilingualism, inclusiveness, diversity, and collaboration. Who will be your team? The Communications Directorate, within the Directorate-General for Information, is responsible for the internal and external commun",
    "first_seen": "2026-11-19T14:16:15Z"
   },
   {
@@ -762,14 +977,20 @@
   "medicinetranslatorkoreanenglishremoteflexibleulatus": "2026-11-28T14:01:31Z",
   "legalarabictranslatorremotelssyorktownsystems": "2026-11-29T14:03:51Z",
   "arabictranslatorseocopywriterfortimetrackingjibblegroup": "2026-11-29T14:03:51Z",
-  "consultantprogrammepolicydeskofficer": "2026-11-29T14:03:51Z"
+  "consultantprogrammepolicydeskofficer": "2026-11-29T14:03:51Z",
+  "projectsceptrummultilingualaicodingevaluationspecialistkoreanweloglobal": "2026-11-30T16:45:00Z",
+  "belgianswissfrenchlinguistremotecontractconfidential": "2026-11-30T16:45:00Z",
+  "remoteinterpreterenglishfrenchtofulaniflexiblehourstonguepoint": "2026-11-30T16:45:00Z",
+  "remotemultilingualinterpreterenglishfrenchtovietnamesetonguepoint": "2026-11-30T16:45:00Z",
+  "youngmotherpsychosocialprogrammaternalhealthandlactationconsultancy": "2026-11-30T16:45:00Z",
+  "localizationsupportspecialistfuturegrouplanguages": "2026-11-30T16:45:00Z"
  },
  "jsearch": {
   "month": "2026-11",
-  "used": 85,
-  "last_day": "2026-11-29"
+  "used": 88,
+  "last_day": "2026-11-30"
  },
- "quote_index": 26,
+ "quote_index": 27,
  "links": {
   "un-exams": {
    "state": "ok",
@@ -869,18 +1090,18 @@
  },
  "health": {
   "Remotive": 0,
-  "Jobicy": 0,
   "Working Nomads": 0,
+  "Jobicy": 0,
   "RemoteOK": 0,
   "Company boards": 0,
+  "Translation agencies": 0,
   "ReliefWeb": 0,
   "Green Climate Fund": 0,
-  "Translation agencies": 0,
+  "Google Jobs": 0,
   "UN Careers": 0,
   "UNESCO": 0,
-  "CLEAR Global": 0,
   "UNHCR, WFP, IMF, Welocalize": 0,
-  "Google Jobs": 0,
+  "CLEAR Global": 0,
   "ICRC": 0,
   "UNDP": 0,
   "Himalayas": 0,
