@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:17:09Z",
+ "updated": "2026-12-07T16:49:44Z",
  "sources": {
   "Remotive": {
    "ok": true,
@@ -9,17 +9,17 @@
    "ok": true,
    "count": 100
   },
-  "Working Nomads": {
+  "Company boards": {
    "ok": true,
-   "count": 37
+   "count": 180
   },
   "RemoteOK": {
    "ok": true,
-   "count": 99
+   "count": 100
   },
-  "Company boards": {
+  "Working Nomads": {
    "ok": true,
-   "count": 185
+   "count": 37
   },
   "Translation agencies": {
    "ok": true,
@@ -27,15 +27,15 @@
   },
   "ReliefWeb": {
    "ok": true,
-   "count": 913
+   "count": 964
   },
   "Google Jobs": {
    "ok": true,
-   "count": 12
+   "count": 11
   },
   "Green Climate Fund": {
    "ok": true,
-   "count": 5
+   "count": 6
   },
   "UN Careers": {
    "ok": true,
@@ -67,231 +67,167 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 136
+   "count": 138
   }
  },
  "jobs": [
   {
-   "id": "remoteenglishtofrenchdocumenttranslationspecialist42pagesteraworkcomlimited",
-   "title": "Remote English-to-French Document Translation Specialist (42 Pages)",
-   "org": "TERAWORK.COM LIMITED",
+   "id": "remotekoreanenglishlifesciencestranslatorfreelanceulatus",
+   "title": "Remote Korean–English Life Sciences Translator (Freelance)",
+   "org": "Ulatus",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://www.monster.com/job-openings/remote-english-to-french-document-translation-specialist-42-pages--df22603b-46c9-4626-ac3a-8a7687e5b6fa",
+   "url": "https://www.jobleads.com/us/job/remote-korean-english-life-sciences-translator-freelance--newark--e7b3869018b4839f87e87f061d074fc0f",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": null,
-   "score": 90,
+   "posted": "2026-12-02T00:00:00Z",
+   "score": 95,
    "reasons": [
     "Translation / language role",
     "Check country eligibility",
     "Remote / home-based"
    ],
    "langs": [
-    "French"
+    "Korean"
    ],
    "role": true,
    "facts": {
-    "pair": "English → French"
-   },
-   "apply_email": "",
-   "snippet": "PROJECT OVERVIEWWe are hiring a qualified English-to-French translator for a remote document translation project.PROJECT REQUIREMENTS:- Document Length: 42 pages.- Source Language: English.- Target Language: French.- Work Arrangement: Remote.- Project Type: Document Translation.- Final Format: PDF.- Budget: $1,500 USD.- Deadline: 10 hours, subject to agreement.JOB RESPONSIBILITIES:1. Translate all 42 pages from Engli",
-   "details": "PROJECT OVERVIEWWe are hiring a qualified English-to-French translator for a remote document translation project.PROJECT REQUIREMENTS:- Document Length: 42 pages.- Source Language: English.- Target Language: French.- Work Arrangement: Remote.- Project Type: Document Translation.- Final Format: PDF.- Budget: $1,500 USD.- Deadline: 10 hours, subject to agreement.JOB RESPONSIBILITIES:1. Translate all 42 pages from English into French.2. Maintain the original meaning and context.3. Use proper French grammar and spelling.4. Preserve the original document structure.5. Proofread the translated document.6. Submit the completed work in PDF format.IDEAL APPLICANT:Applicants should have excellent English and French language skills, strong writing abilities, and attention to detail.Please apply only if you can meet the project requirements and agreed deadline. Remote Skills: Adobe Acrobat, Budgeting, Detail Oriented, English Language, French Language, Proofreading, Time Management, Translation Services, Writing Skills TERAWORK.COM LIMITED",
-   "first_seen": "2026-11-21T13:20:39Z"
-  },
-  {
-   "id": "remotefrenchmedicalinterpreterperminutepayoneworldglobalservic",
-   "title": "Remote French Medical Interpreter - Per Minute Pay",
-   "org": "One World Global Services",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-french-medical-interpreter-per-minute-pay--new-england--e401c6ed1f9f9178e0c33e193946a619d",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": null,
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "years": 1,
-    "contract": "Part-time"
-   },
-   "apply_email": "",
-   "snippet": "Wishalicious is hiring experienced French interpreters for a fully remote role with a clear schedule. Offers either full-time or part-time positions and confirms monthly payments, with options for per-minute or fixed-rate compensation. Immediate onboarding is available. You will handle professional calls, especially in healthcare contexts, and adhere to interpreter conduct. English proficiency at native/bilingual lev",
-   "details": "Wishalicious is hiring experienced French interpreters for a fully remote role with a clear schedule. Offers either full-time or part-time positions and confirms monthly payments, with options for per-minute or fixed-rate compensation. Immediate onboarding is available. You will handle professional calls, especially in healthcare contexts, and adhere to interpreter conduct. English proficiency at native/bilingual level and at least 1 year of interpreting experience are preferred.",
-   "first_seen": "2026-11-18T13:47:13Z"
-  },
-  {
-   "id": "remotefrenchenglishinterpretermakeeveryvoiceheardkonnectcx",
-   "title": "Remote French-English Interpreter | Make Every Voice Heard",
-   "org": "KonnectCX",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-french-english-interpreter-make-every-voice-heard--united-states--e4bdb0751cee629ba4500b6b1222a81dd",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": null,
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "French ↔ English"
-   },
-   "apply_email": "",
-   "snippet": "KonnectCX is seeking a French to English Video-Remote Interpreter to support clients remotely from the United States. The role involves providing accurate and culturally appropriate interpretation over video or phone, covering medical, legal, and customer service contexts. Applicants must be fluent in English and French, with reliable hardware and internet. Confidentiality and professional conduct are expected across",
-   "details": "KonnectCX is seeking a French to English Video-Remote Interpreter to support clients remotely from the United States. The role involves providing accurate and culturally appropriate interpretation over video or phone, covering medical, legal, and customer service contexts. Applicants must be fluent in English and French, with reliable hardware and internet. Confidentiality and professional conduct are expected across all sessions, with careful documentation as required.",
-   "first_seen": "2026-12-06T14:17:09Z"
-  },
-  {
-   "id": "remotefrenchenglishinterpretermakeeveryconversationcountmagik",
-   "title": "Remote French-English Interpreter | Make Every Conversation Count",
-   "org": "Magi-K",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-french-english-interpreter-make-every-conversation-count--united-states--e9aa629b2ca05e1976806a4c6613fe81e",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": null,
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "French ↔ English",
+    "pair": "Korean ↔ English",
     "contract": "Freelance"
    },
    "apply_email": "",
-   "snippet": "Magi-K is hiring French–English Over-the-Phone Interpreters for a freelance contract. In this role, you will provide consecutive, bidirectional interpretation, helping people communicate clearly and accurately during important conversations. The position is 100% remote and includes monthly payment in USD, fast onboarding, and the opportunity to join a supportive, growing international team.",
-   "details": "Magi-K is hiring French–English Over-the-Phone Interpreters for a freelance contract. In this role, you will provide consecutive, bidirectional interpretation, helping people communicate clearly and accurately during important conversations. The position is 100% remote and includes monthly payment in USD, fast onboarding, and the opportunity to join a supportive, growing international team.",
-   "first_seen": "2026-12-06T14:17:09Z"
+   "snippet": "Ulatus is seeking talented translators for Korean to English and English to Korean life sciences translations. The role focuses on faithful rendering of manuscripts, clinical information, drug trials, safety reporting, and related documents from academic and life sciences sources. Applicants should have a recognized translation qualification or substantial translation experience, native level Korean or English, and t",
+   "details": "Ulatus is seeking talented translators for Korean to English and English to Korean life sciences translations. The role focuses on faithful rendering of manuscripts, clinical information, drug trials, safety reporting, and related documents from academic and life sciences sources. Applicants should have a recognized translation qualification or substantial translation experience, native level Korean or English, and the ability to work from home with flexible hours.",
+   "first_seen": "2026-11-25T15:26:01Z"
   },
   {
-   "id": "frenchcanadiantranslatoraquent",
-   "title": "French-Canadian Translator",
-   "org": "Aquent",
+   "id": "remotekoreanenglishmedicalinterpreterfulltimecontactlinksolutions",
+   "title": "Remote Korean-English Medical Interpreter - Full-Time",
+   "org": "ContactLink Solutions",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://www.virtualvocations.com/job/french-canadian-translator-3365159-i.html",
+   "url": "https://www.jobleads.com/us/job/remote-korean-english-medical-interpreter-full-time--united-states--eca066c6f9a175b8eae4381a9166e6f18",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": null,
-   "score": 90,
+   "posted": "2026-12-02T00:00:00Z",
+   "score": 95,
    "reasons": [
     "Translation / language role",
     "Check country eligibility",
     "Remote / home-based"
    ],
    "langs": [
-    "French"
+    "Korean"
    ],
    "role": true,
    "facts": {
-    "years": 2,
-    "contract": "Contract"
+    "pair": "Korean ↔ English",
+    "contract": "Full-time"
    },
    "apply_email": "",
-   "snippet": "Excited about the future of translation technology, the temporary French-Canadian Translator and Content Editor will work remotely to review and refine AI-generated French product content, ensuring it resonates with Canadian consumers and supports the evolution of ecommerce translation capabilities. Key responsibilities • Review, edit, and refine AI-generated French translations of ecommerce product descriptions and ",
-   "details": "Excited about the future of translation technology, the temporary French-Canadian Translator and Content Editor will work remotely to review and refine AI-generated French product content, ensuring it resonates with Canadian consumers and supports the evolution of ecommerce translation capabilities. Key responsibilities • Review, edit, and refine AI-generated French translations of ecommerce product descriptions and other digital content • Ensure translations accurately preserve the meaning, context, tone, and intent of the original English content • Collaborate with translation, product management, and technical teams within an Agile environment to improve translation quality and efficiency Required qualifications • 2+ years of professional English-to-French translation experience involving consumer-facing content • Post-secondary education and/or certification in translation • Excellent French-Canadian writing, editing, proofreading, and localization skills • Familiarity with machine translation and AI-generated content review • Understanding of ecommerce content and SEO best practices",
-   "first_seen": "2026-12-03T04:48:30Z"
+   "snippet": "ContactLink Solutions is seeking bilingual English/Korean interpreters for a fully remote role. You will support communication between English and Korean speakers, prioritizing accuracy in a quiet, secure home office environment. Training will be provided and adherence to professional interpretation standards is essential. The role requires strong listening, note-taking, and the ability to explain cultural concepts t",
+   "details": "ContactLink Solutions is seeking bilingual English/Korean interpreters for a fully remote role. You will support communication between English and Korean speakers, prioritizing accuracy in a quiet, secure home office environment. Training will be provided and adherence to professional interpretation standards is essential. The role requires strong listening, note-taking, and the ability to explain cultural concepts to avoid miscommunication. Qualifications • Fluency in English and Korean. • Minimum 6 months of interpretation experience preferred. • Excellent listening, retention and note taking skills. • Ability to convey concepts per interpretation protocol without omissions or additions. • Ability to explain cultural concepts to avoid miscommunication. Responsibilities • Answer calls professionally, following interpreter's code of conduct. • Be aware of vocabulary specific to healthcare and medical fields. • Participate in internal professional training. • Communicate and report to team leader; background checks may be required.",
+   "first_seen": "2026-12-07T16:49:44Z"
   },
   {
-   "id": "belgianswissfrenchlinguistremotecontractconfidential",
-   "title": "Belgian & Swiss French Linguist (Remote Contract)",
-   "org": "confidential",
+   "id": "koreanenglishacademictranslatoreditorremotecactuscommunications",
+   "title": "Korean-English Academic Translator & Editor (Remote)",
+   "org": "Cactus Communications Pvt. Ltd.",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/belgian-swiss-french-linguist-remote-contract--united-states--edeccb0e3c716f8055d6a68d99e6dc227",
+   "url": "https://jooble.org/jdp/6984338669562551247",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": null,
-   "score": 90,
+   "posted": "2026-12-01T00:00:00Z",
+   "score": 95,
    "reasons": [
     "Translation / language role",
-    "Check country eligibility",
     "Remote / home-based"
    ],
    "langs": [
-    "French"
+    "Korean"
    ],
    "role": true,
    "facts": {
-    "contract": "Contract"
+    "pair": "Korean ↔ English"
    },
    "apply_email": "",
-   "snippet": "Confidential is seeking a French Language Expert for a remote contractor role focused on Belgian and Swiss French. You will analyze multi-speaker audio, tag metadata, and edit ASR transcripts using regionally correct spelling and conventions. Ideal candidates have fluent proficiency in Belgian or Swiss French and a background in linguistics, transcription, editing, translation, journalism, or related fields. Strong a",
-   "details": "Confidential is seeking a French Language Expert for a remote contractor role focused on Belgian and Swiss French. You will analyze multi-speaker audio, tag metadata, and edit ASR transcripts using regionally correct spelling and conventions. Ideal candidates have fluent proficiency in Belgian or Swiss French and a background in linguistics, transcription, editing, translation, journalism, or related fields. Strong attention to detail and clear communication are essential.",
-   "first_seen": "2026-11-30T16:45:00Z"
+   "snippet": "CACTUS Editage is seeking researchers and editors to provide detailed assessments of manuscripts, similar to journal peer reviews. This remote, flexible role offers the chance to work from anywhere while maintaining your own hours and contributing to a global publication ecosystem. You will research terminology, convey source text meaning accurately, and produce polished English manuscripts for international research",
+   "details": "CACTUS Editage is seeking researchers and editors to provide detailed assessments of manuscripts, similar to journal peer reviews. This remote, flexible role offers the chance to work from anywhere while maintaining your own hours and contributing to a global publication ecosystem. You will research terminology, convey source text meaning accurately, and produce polished English manuscripts for international researchers. #J-18808-Ljbffr Cactus Communications Pvt. Ltd.",
+   "first_seen": "2026-12-04T05:50:22Z"
   },
   {
-   "id": "remotefreelanceinterpreterenglishfrenchtofulanitonguepoint",
-   "title": "Remote Freelance Interpreter: English/French to Fulani",
-   "org": "Tonguepoint",
+   "id": "koreanenglishmedicalqatranslatorremotepvtransperfect",
+   "title": "Korean-English Medical QA Translator (Remote PV)",
+   "org": "TransPerfect",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://jooble.org/jdp/138611263768503962",
+   "url": "https://www.jobleads.com/us/job/korean-english-medical-qa-translator-remote-pv--united-states--e92de24764407023ac990c36a0f206d15",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": null,
-   "score": 70,
+   "posted": "2026-12-01T00:00:00Z",
+   "score": 95,
    "reasons": [
     "Translation / language role",
     "Check country eligibility",
-    "Needs Fulani",
     "Remote / home-based"
    ],
    "langs": [
-    "French"
+    "Korean"
    ],
    "role": true,
    "facts": {
-    "pair": "French → Fulani",
+    "pair": "Korean ↔ English"
+   },
+   "apply_email": "",
+   "snippet": "TransPerfect Translations International is seeking a Korean-English Linguistic QA Specialist to support a Medical Safety project in the pharmaceutical industry. The role involves reviewing and improving MT-generated PV case reports to ensure linguistic accuracy, proper medical terminology, and consistent terminology across documents. You will manage daily workloads, adhere to quality guidelines, and work remotely dur",
+   "details": "TransPerfect Translations International is seeking a Korean-English Linguistic QA Specialist to support a Medical Safety project in the pharmaceutical industry. The role involves reviewing and improving MT-generated PV case reports to ensure linguistic accuracy, proper medical terminology, and consistent terminology across documents. You will manage daily workloads, adhere to quality guidelines, and work remotely during APAC business hours, leveraging your expertise in medical translation and QA",
+   "first_seen": "2026-12-07T16:49:44Z"
+  },
+  {
+   "id": "remoteenglishkoreanlegaltranslatoreditorgloballanguagestrate",
+   "title": "Remote English-Korean Legal Translator & Editor",
+   "org": "Global Language Strategies",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.learn4good.com/jobs/online_remote/language_and_multilingual/5682339108/e/",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-01T00:00:00Z",
+   "score": 95,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "Korean"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "English ↔ Korean",
+    "years": 3,
     "contract": "Freelance"
    },
    "apply_email": "",
-   "snippet": "Tonguepoint is urgently hiring freelance remote interpreters fluent in English, French, and Fulani to provide OPI and VRI. Remote, flexible schedule, no prior experience required as training is provided. You will manage your own calls, work from a quiet home setup, and earn competitive per-minute rates with onboarding and ongoing training. A referral program offers bonuses for onboarding referrals. #J-18808-Ljbffr To",
-   "details": "Tonguepoint is urgently hiring freelance remote interpreters fluent in English, French, and Fulani to provide OPI and VRI. Remote, flexible schedule, no prior experience required as training is provided. You will manage your own calls, work from a quiet home setup, and earn competitive per-minute rates with onboarding and ongoing training. A referral program offers bonuses for onboarding referrals. #J-18808-Ljbffr Tonguepoint",
-   "first_seen": "2026-11-18T13:47:13Z"
+   "snippet": "Global Language Strategies is seeking a qualified freelance linguist to provide English-to-Korean legal translation and/or editing services. This is an ongoing, as-needed contract opportunity for experienced professionals with strong legal terminology skills, excellent written accuracy, and the ability to deliver high-quality work remotely. Candidates should have at least three years of professional legal translation",
+   "details": "Global Language Strategies is seeking a qualified freelance linguist to provide English-to-Korean legal translation and/or editing services. This is an ongoing, as-needed contract opportunity for experienced professionals with strong legal terminology skills, excellent written accuracy, and the ability to deliver high-quality work remotely. Candidates should have at least three years of professional legal translation/editing experience, native-level Korean and English writing, and familiarity Consider building your career as a Remote English-Korean Legal Translator & Editor at Global Language Strategies. We invite applications for the Remote English-Korean Legal Translator & Editor position located in United States. The following position is for a Remote English-Korean Legal Translator & Editor with Global Language Strategies. Our team is growing, and we are hiring a Remote English-Korean Legal Translator & Editor in United States. This Part Time position is for the Remote English-Korean Legal Translator & Editor role at Global Language Strategies.",
+   "first_seen": "2026-12-04T05:50:22Z"
   },
   {
    "id": "translationandlocalizationprojectmanagementspecialistfuturegroup",
@@ -355,37 +291,6 @@
    "first_seen": "2026-11-03T22:17:21Z"
   },
   {
-   "id": "youngmotherpsychosocialprogrammaternalhealthandlactationconsultancy",
-   "title": "Young Mother Psychosocial Program | Maternal Health and Lactation Consultancy",
-   "org": "St. Andrew’s Refugee Services",
-   "source": "ReliefWeb",
-   "feed": "ReliefWeb",
-   "url": "https://reliefweb.int/node/4240464",
-   "location": "Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": true,
-   "deadline": "2026-12-07T00:00:00Z",
-   "posted": "2026-11-30T09:10:40Z",
-   "score": 62,
-   "reasons": [
-    "Mentions translation",
-    "Based in Egypt"
-   ],
-   "langs": [
-    "Arabic"
-   ],
-   "role": false,
-   "facts": {
-    "years": 2,
-    "contract": "Consultancy"
-   },
-   "apply_email": "",
-   "snippet": "**Saint Andrew’s Refugee Services, Cairo** **Call for Applications: Young Mother Psychosocial Program | Maternal Health and Lactation Consultancy** Founded in 1979, StARS is a refugee service provider in central Cairo that works to enhance the quality of life for refugees and vulnerable migrants through five broad program areas: education, psychosocial, legal, community outreach and unaccompanied youth and children s",
-   "details": "**Saint Andrew’s Refugee Services, Cairo** **Call for Applications: Young Mother Psychosocial Program | Maternal Health and Lactation Consultancy** Founded in 1979, StARS is a refugee service provider in central Cairo that works to enhance the quality of life for refugees and vulnerable migrants through five broad program areas: education, psychosocial, legal, community outreach and unaccompanied youth and children support services. We provide high-quality services meeting the unaddressed needs of refugees, and we provide a safe and inclusive space for displaced people to come together as a community. We work for refugees, with refugees, to make rights recognition a reality. **StARS’ Mission:** Driven by a commitment to solidarity and human dignity, StARS works both as displaced people and for displaced people to support the resilience and leadership of individuals and communities in their pursuit of an enhanced quality of life. **StARS’ Vision:** StARS envisions a future where displaced people and the societies they join stand in solidarity, recognizing the strength and leadership of refugees. In this world, the displaced thrive with dignity, claiming their rights and enriching our shared human experience. **Standard of Professional Conduct:** StARS and all its staff must adhere to the values and principles outlined in StARS’ Code of Conduct, Child Safeguarding Policy, and PSEAH policy. **Commitment to Gender, Equality, Diversity, and Inclusion:** StARS is committed to creating a diverse, inclusive, respectful, and safe work environment where all persons are treated fairly, with dignity and respect. StARS expressly prohibits and will not tolerate discrimination, harassment, retaliation, or bullying in any work setting. We aim to increase the representation of women, pe",
-   "first_seen": "2026-11-30T16:45:00Z"
-  },
-  {
    "id": "nationalprojectcoordinatornoa",
    "title": "National Project Coordinator - NOA",
    "org": "ILO - International Labour Organization",
@@ -411,8 +316,8 @@
     "years": 2
    },
    "apply_email": "ilojobs@ilo.org",
-   "snippet": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (27 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles ",
-   "details": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (27 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles and rights at work in Egypt's cotton and tomato supply chains. This role involves close collaboration with various stakeholders, including government entities, employers, and workers' organizations. The coordinator will be responsible for project planning, monitoring, and reporting, ensuring that project outputs are delivered on time and within budget. The position requires strong analytical skills and the ability to communicate effectively in both Arabic and English. Candidate Requirements: First level university degree in relevant field At least 2 years of project management experience Experience with ILO or UN system preferred Knowledge of corporate social responsibility and human rights Excellent Arabic and good English skills Strong analytical and communication skills Proficient in Microsoft Office applications National Project Coordinator - NOA Grade: NOA Vacancy no.: CAIRO/DC/NO/2026/06 Publication date: 4 December 2026 Application dea dline (midnight Cairo local time): 2 January 2027 Job ID: 13965 Department: RO-Africa Organization Unit: DWT/CO-Cairo Location: Cairo Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in development cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In o",
+   "snippet": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (26 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles ",
+   "details": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (26 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles and rights at work in Egypt's cotton and tomato supply chains. This role involves close collaboration with various stakeholders, including government entities, employers, and workers' organizations. The coordinator will be responsible for project planning, monitoring, and reporting, ensuring that project outputs are delivered on time and within budget. The position requires strong analytical skills and the ability to communicate effectively in both Arabic and English. Candidate Requirements: First level university degree in relevant field At least 2 years of project management experience Experience with ILO or UN system preferred Knowledge of corporate social responsibility and human rights Excellent Arabic and good English skills Strong analytical and communication skills Proficient in Microsoft Office applications National Project Coordinator - NOA Grade: NOA Vacancy no.: CAIRO/DC/NO/2026/06 Publication date: 4 December 2026 Application dea dline (midnight Cairo local time): 2 January 2027 Job ID: 13965 Department: RO-Africa Organization Unit: DWT/CO-Cairo Location: Cairo Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in development cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In o",
    "first_seen": "2026-12-05T14:09:31Z"
   },
   {
@@ -471,8 +376,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (10 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role invo",
-   "details": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (10 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role involves producing creative content for social media, managing daily posts, and collaborating with various teams to ensure consistent messaging. The ideal candidate will participate in covering institutional projects and events on digital platforms. The position offers a multicultural environment and flexible working conditions. Candidate Requirements: EU national Post-secondary education (3 years) Thorough knowledge of one EU language Satisfactory knowledge of another EU language Diploma in communication (desirable) Experience in audiovisual production (desirable) Experience in legal or EU institutions (desirable) Skills in creative writing Experience in social media communication The essentials Location : Luxembourg Deadline : 16/12/2026 Grade : FG IV Contract type : Contract Agent The Court’s mission The Court of Justice of the European Union (CJEU) lies at the heart of European justice. As the judicial authority of the Union, it works in close collaboration with national jurisdictions of the Member States to ensure the consistent interpretation and application of the EU Treaties and law. As an employer, the CJEU strives for excellence and values multilingualism, inclusiveness, diversity, and collaboration. Who will be your team? The Communications Directorate, within the Directorate-General for Information, is responsible for the internal and external commun",
+   "snippet": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (9 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role invol",
+   "details": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (9 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role involves producing creative content for social media, managing daily posts, and collaborating with various teams to ensure consistent messaging. The ideal candidate will participate in covering institutional projects and events on digital platforms. The position offers a multicultural environment and flexible working conditions. Candidate Requirements: EU national Post-secondary education (3 years) Thorough knowledge of one EU language Satisfactory knowledge of another EU language Diploma in communication (desirable) Experience in audiovisual production (desirable) Experience in legal or EU institutions (desirable) Skills in creative writing Experience in social media communication The essentials Location : Luxembourg Deadline : 16/12/2026 Grade : FG IV Contract type : Contract Agent The Court’s mission The Court of Justice of the European Union (CJEU) lies at the heart of European justice. As the judicial authority of the Union, it works in close collaboration with national jurisdictions of the Member States to ensure the consistent interpretation and application of the EU Treaties and law. As an employer, the CJEU strives for excellence and values multilingualism, inclusiveness, diversity, and collaboration. Who will be your team? The Communications Directorate, within the Directorate-General for Information, is responsible for the internal and external communi",
    "first_seen": "2026-11-19T14:16:15Z"
   },
   {
@@ -587,9 +492,35 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: December 25, 2026 (19 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. The role involves project planni",
-   "details": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: December 25, 2026 (19 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. The role involves project planning, monitoring, and reporting, as well as communication, outreach, and knowledge management activities. The consultant will assist in organizing outreach events, stakeholder consultations, and awareness campaigns related to the Montreal Protocol and sustainable cooling initiatives. This position requires collaboration with various stakeholders to enhance project visibility and promote environmental sustainability. Candidate Requirements: Advanced university degree in communication or related field At least three years of professional experience in communication and advocacy Experience in media or journalism Proficiency in Microsoft Office and bilingual communication Strong writing and organizational skills Fluency in Arabic and English ​Requisition ID: 8375 Grade: ISA-NOB Country: Egypt Duty Station: Cairo Category: National Consultant Type of Job Posting: Internal and External Employment Type: NonStaff-Regular Contract Duration: 6 months Application deadline: 25-Dec-2026, 11:59 PM (Vienna, Austria time) Vacancy Announcement TEMPORARY APPOINTMENT OF PROJECT PERSONNEL Only nationals or permanent residents of the country of the duty station are considered eligible. UNIDO is fully committed to achieving and maintaining workforce gender parity and to fostering an open, accessible, inclusive and respectful workplace that values diversity, equal opportunity and a ",
+   "snippet": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: December 25, 2026 (18 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. The role involves project planni",
+   "details": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: December 25, 2026 (18 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. The role involves project planning, monitoring, and reporting, as well as communication, outreach, and knowledge management activities. The consultant will assist in organizing outreach events, stakeholder consultations, and awareness campaigns related to the Montreal Protocol and sustainable cooling initiatives. This position requires collaboration with various stakeholders to enhance project visibility and promote environmental sustainability. Candidate Requirements: Advanced university degree in communication or related field At least three years of professional experience in communication and advocacy Experience in media or journalism Proficiency in Microsoft Office and bilingual communication Strong writing and organizational skills Fluency in Arabic and English ​Requisition ID: 8375 Grade: ISA-NOB Country: Egypt Duty Station: Cairo Category: National Consultant Type of Job Posting: Internal and External Employment Type: NonStaff-Regular Contract Duration: 6 months Application deadline: 25-Dec-2026, 11:59 PM (Vienna, Austria time) Vacancy Announcement TEMPORARY APPOINTMENT OF PROJECT PERSONNEL Only nationals or permanent residents of the country of the duty station are considered eligible. UNIDO is fully committed to achieving and maintaining workforce gender parity and to fostering an open, accessible, inclusive and respectful workplace that values diversity, equal opportunity and a ",
    "first_seen": "2026-12-05T14:09:31Z"
+  },
+  {
+   "id": "researchassociatefeedsysteminnovation",
+   "title": "(Research Associate) Feed System Innovation",
+   "org": "ICARDA - The International Center for Agricultural Research in the Dry Areas",
+   "source": "Impactpool",
+   "feed": "Impactpool",
+   "url": "https://www.impactpool.org/jobs/1251765",
+   "location": "Cairo | Rabat",
+   "remote": false,
+   "egypt": true,
+   "intl": true,
+   "deadline": null,
+   "posted": null,
+   "score": 47,
+   "reasons": [
+    "Mentions translation",
+    "Based in Egypt"
+   ],
+   "langs": [],
+   "role": false,
+   "facts": {},
+   "apply_email": "",
+   "snippet": "(Research Associate) Feed System Innovation ICARDA - The International Center for Agricultural Research in the Dry Areas Cairo, Rabat Mid level First degree (Bachelor level) or higher Apply Summary by Impactpool The Research Associate for Feed System Innovation will provide technical support and expertise in scaling feed and forage pathways to create job opportunities for young people in Egypt and Morocco. This role ",
+   "details": "(Research Associate) Feed System Innovation ICARDA - The International Center for Agricultural Research in the Dry Areas Cairo, Rabat Mid level First degree (Bachelor level) or higher Apply Summary by Impactpool The Research Associate for Feed System Innovation will provide technical support and expertise in scaling feed and forage pathways to create job opportunities for young people in Egypt and Morocco. This role involves identifying and validating climate-smart feed technologies and translating research into scalable employment pathways. The incumbent will work closely with various stakeholders to promote resource-efficient practices and support youth-led enterprises in the feed and livestock sectors. The position aims to enhance the participation of young women and marginalized groups in sustainable agricultural practices. Candidate Requirements: Technical support in feed and forage innovations Experience in climate-smart technologies Ability to assess environmental impacts Skills in enterprise development for youth Coordination with stakeholders Experience in capacity development Reports to: Senior Small Ruminant (SR) Nutritionist Location: Cairo, Egypt l Rabbat, Morocco Number of positions: Two positions are available under this vacancy announcement, with one position based in Egypt and the other in Morocco. Purpose of the position In the Rural Employment through Animal Feed Production (REAP) Program, the Research Associate (Morocco/Egypt) will provide technical support and scaling expertise across the full range of feed and forage pathways to enable jobs. The incumbent will be responsible for identifying, adapting and validating climate-smart and circular feed and livestock technologies. This role will focus on translating CGIAR science and feed system innovatio",
+   "first_seen": "2026-12-07T16:49:44Z"
   }
  ],
  "seen": {
@@ -840,14 +771,17 @@
   "nationalprojectcoordinatornoa": "2026-12-05T14:09:31Z",
   "nationalcommunicationconsultant": "2026-12-05T14:09:31Z",
   "remotefrenchenglishinterpretermakeeveryvoiceheardkonnectcx": "2026-12-06T14:17:09Z",
-  "remotefrenchenglishinterpretermakeeveryconversationcountmagik": "2026-12-06T14:17:09Z"
+  "remotefrenchenglishinterpretermakeeveryconversationcountmagik": "2026-12-06T14:17:09Z",
+  "remotekoreanenglishmedicalinterpreterfulltimecontactlinksolutions": "2026-12-07T16:49:44Z",
+  "koreanenglishmedicalqatranslatorremotepvtransperfect": "2026-12-07T16:49:44Z",
+  "researchassociatefeedsysteminnovation": "2026-12-07T16:49:44Z"
  },
  "jsearch": {
   "month": "2026-12",
-  "used": 15,
-  "last_day": "2026-12-06"
+  "used": 18,
+  "last_day": "2026-12-07"
  },
- "quote_index": 32,
+ "quote_index": 33,
  "links": {
   "un-exams": {
    "state": "ok",
@@ -948,9 +882,9 @@
  "health": {
   "Remotive": 0,
   "Jobicy": 0,
-  "Working Nomads": 0,
-  "RemoteOK": 0,
   "Company boards": 0,
+  "RemoteOK": 0,
+  "Working Nomads": 0,
   "Translation agencies": 0,
   "ReliefWeb": 0,
   "Google Jobs": 0,
@@ -960,7 +894,7 @@
   "UNDP": 0,
   "CLEAR Global": 0,
   "ICRC": 0,
-  "UNHCR, WFP, IMF, Welocalize": 4,
+  "UNHCR, WFP, IMF, Welocalize": 5,
   "Himalayas": 0,
   "Impactpool": 0
  }
