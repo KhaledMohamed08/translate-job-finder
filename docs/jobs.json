@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T16:29:49Z",
+ "updated": "2026-12-09T18:46:41Z",
  "sources": {
   "Remotive": {
    "ok": true,
-   "count": 15
+   "count": 13
   },
   "Jobicy": {
    "ok": true,
@@ -11,39 +11,39 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 37
+   "count": 23
   },
   "RemoteOK": {
    "ok": true,
    "count": 100
   },
-  "Company boards": {
-   "ok": true,
-   "count": 183
-  },
   "Translation agencies": {
    "ok": true,
-   "count": 180
+   "count": 174
+  },
+  "Company boards": {
+   "ok": true,
+   "count": 178
   },
   "ReliefWeb": {
    "ok": true,
-   "count": 999
+   "count": 1002
   },
   "Google Jobs": {
    "ok": true,
-   "count": 11
-  },
-  "UN Careers": {
-   "ok": true,
-   "count": 440
+   "count": 12
   },
   "Green Climate Fund": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "UNESCO": {
    "ok": true,
    "count": 0
+  },
+  "UN Careers": {
+   "ok": true,
+   "count": 450
   },
   "CLEAR Global": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "UNDP": {
    "ok": true,
-   "count": 8
+   "count": 7
   },
   "ICRC": {
    "ok": true,
@@ -67,54 +67,56 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 139
+   "count": 145
   }
  },
  "jobs": [
   {
-   "id": "arabictranslatorandwriteratjibblegroupremotejibblegroup",
-   "title": "Arabic Translator and Writer at Jibble Group Remote",
-   "org": "Jibble Group",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/arabic-translator-and-writer-at-jibble-group-remote--united-states--ea9f35e61e5c8ecf25a30a0573d2e751d",
-   "location": "Remote (check eligibility)",
+   "id": "generaltranslationservicesforunccddocumentsandpublicationsfrench",
+   "title": "General Translation Services for UNCCD documents and publications (French)",
+   "org": "Convention To Combat Desertification",
+   "source": "UN Careers",
+   "feed": "UN Careers",
+   "url": "https://careers.un.org/jobSearchDescription/290104?language=en",
+   "location": "Home-based.",
    "remote": true,
    "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-28T00:00:00Z",
-   "score": 90,
+   "intl": true,
+   "deadline": "2026-12-17T04:59:59Z",
+   "posted": "2026-12-09T05:00:00Z",
+   "score": 92,
    "reasons": [
     "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
+    "Remote / home-based",
+    "Asks 5+ years"
    ],
    "langs": [
-    "Arabic"
+    "French"
    ],
    "role": true,
    "facts": {
-    "pair": "English → Arabic"
+    "pair": "English → French",
+    "years": 5,
+    "contract": "Part-time"
    },
    "apply_email": "",
-   "snippet": "Our Mission To help businesses save time and money, and unleash their human potential. Our vision is to power and empower millions of businesses with our software. About Jibble Group We're a scale-up in the Workforce Management space that has fully embraced remote work since 2017. Headquartered in London, UK, we have close to 80 staff in 16 different countries. We launched PayrollPanda.my and Jibble.io in 2016 and 20",
-   "details": "Our Mission To help businesses save time and money, and unleash their human potential. Our vision is to power and empower millions of businesses with our software. About Jibble Group We're a scale-up in the Workforce Management space that has fully embraced remote work since 2017. Headquartered in London, UK, we have close to 80 staff in 16 different countries. We launched PayrollPanda.my and Jibble.io in 2016 and 2017 respectively. PayrollPanda has become Malaysia's leading cloud payroll software, and Jibble an award-winning time clock solution, each with thousands of paying customers. About The Job Our ideal candidate is both creative and analytical, has good organisational skills, and has an exceptional ability to translate (and occasionally write) from English to Arabic content related to time-tracking, such as reviews of HR software, time-tracking law articles, etc. Your Responsibilities • Translate articles about Jibble that reflect our brand's voice • Construct the right SEO strategy • Optimise content according to SEO standards and principles • Produce error-free and quality content that fits the company's style guidelines • Ensure good website traffic and leads for our products Who are we looking for • Demonstrates strong oral and written communication skills in English and Arabic with comprehensive editing and proofreading skills. • Excellent time management, organisational skills and the ability to multitask and prioritize",
-   "first_seen": "2026-11-11T12:35:33Z"
+   "snippet": "Result of Service UNCCD publications and documents are translated on time and in accordance with United Nations editorial rules. Work Location Home-based. Expected duration Part-time, January to December 2027. Duties and Responsibilities Background note: Desertification, along with climate change and the loss of biodiversity were identified as the greatest challenges to sustainable development during the 1992 Rio Ear",
+   "details": "Result of Service UNCCD publications and documents are translated on time and in accordance with United Nations editorial rules. Work Location Home-based. Expected duration Part-time, January to December 2027. Duties and Responsibilities Background note: Desertification, along with climate change and the loss of biodiversity were identified as the greatest challenges to sustainable development during the 1992 Rio Earth Summit. Established in 1994, the United Nations Convention to Combat Desertification (UNCCD) is the sole legally binding international agreement linking environment and development to sustainable land management. The Convention seeks to support countries to address Desertification, Land Degradation, and Drought (DLDD). (www.unccd.int) The Legal, Procedures and Conference Services (LPCS) Unit is in charge with planning and general coordination of meetings of the UNCCD process and official and non-official UNCCD documentation processing. Due to the absence of an in-house translator for French documentation, the LPCS Unit is seeking for external translation services from English into French in order to handle the volume of translations required for UNCCD publications and documentation. Duties & Responsibilities: Under the direct supervision of the Conference Affairs Officer and daily guidance of the Editorial Assistant, the contractor shall assist the UNCCD secretariat by providing translation services for official and non-official UNCCD documents. The contractor will take care of meeting the established deadlines while performing the following activities: - Translating UNCCD official and non-official documents and publications into French, ensuring accuracy, clarity, cohesion and conformity with United Nations standards, policy and practice; - Proof-reading",
+   "first_seen": "2026-12-09T18:46:41Z"
   },
   {
-   "id": "remotearabicenglishvideophoneinterpreterkonnectcx",
-   "title": "Remote Arabic-English Video & Phone Interpreter",
-   "org": "Konnectcx",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-arabic-english-video-phone-interpreter--united-states--e9867542cb8d618c661ec3d36c374b1b4",
-   "location": "Remote (check eligibility)",
+   "id": "ailanguageevaluatorsarabicjordanrws",
+   "title": "AI Language Evaluators - Arabic (Jordan)",
+   "org": "RWS",
+   "source": "Translation agencies",
+   "feed": "Translation agencies",
+   "url": "https://jobs.lever.co/rws/88d250dd-cc9d-4ff7-b147-ab6849b95d00",
+   "location": "Amman",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": "2026-12-03T00:00:00Z",
+   "posted": "2026-12-08T15:10:04Z",
    "score": 90,
    "reasons": [
     "Translation / language role",
@@ -126,76 +128,268 @@
    ],
    "role": true,
    "facts": {
-    "pair": "Arabic ↔ English"
-   },
-   "apply_email": "",
-   "snippet": "KonnectCX is seeking experienced Arabic-to-English video and over-the-phone interpreters to support communication between people with limited English proficiency and service providers. Candidates need at least six months of OPI/VRI experience, fluency in Arabic and English, a reliable computer and internet connection, and familiarity with interpretation ethics and confidentiality. Schedules follow US EST/EDT, with tw",
-   "details": "KonnectCX is seeking experienced Arabic-to-English video and over-the-phone interpreters to support communication between people with limited English proficiency and service providers. Candidates need at least six months of OPI/VRI experience, fluency in Arabic and English, a reliable computer and internet connection, and familiarity with interpretation ethics and confidentiality. Schedules follow US EST/EDT, with two days off per week and a performance bonus available.",
-   "first_seen": "2026-12-08T16:29:49Z"
-  },
-  {
-   "id": "remotearabicenglishinterpreterhealthcarefocuscontactlinksolutions",
-   "title": "Remote Arabic English Interpreter (Healthcare Focus)",
-   "org": "ContactLink Solutions",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-arabic-english-interpreter-healthcare-focus--united-states--e35895d2b340e1ad04ac02c4398b9f84f",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-12-02T00:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Arabic"
-   ],
-   "role": true,
-   "facts": {
-    "years": 2,
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "ContactLink Solutions is seeking a skilled Arabic interpreter for a fully remote, full-time contractor role in the United States. You will provide Arabic-English interpretation, handling calls and ensuring accuracy in medical terminology where required. Ideal candidates have fluent English and Arabic, at least two years of interpretation experience, excellent listening and note-taking skills, and the ability to adher",
-   "details": "ContactLink Solutions is seeking a skilled Arabic interpreter for a fully remote, full-time contractor role in the United States. You will provide Arabic-English interpretation, handling calls and ensuring accuracy in medical terminology where required. Ideal candidates have fluent English and Arabic, at least two years of interpretation experience, excellent listening and note-taking skills, and the ability to adhere to interpretation protocols.",
-   "first_seen": "2026-12-08T16:29:49Z"
-  },
-  {
-   "id": "remotearabicenglishinterpreteropifreelancemagik",
-   "title": "Remote Arabic–English Interpreter (OPI) – Freelance",
-   "org": "Magi-K",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-arabic-english-interpreter-opi-freelance--orlando--e036f926ebccfc67938b3955339a8e775",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-12-01T00:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Arabic"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "Arabic ↔ English",
     "contract": "Freelance"
    },
    "apply_email": "",
-   "snippet": "Magi-K is hiring Arabic–English Over-the-Phone Interpreters for a 100% remote freelance contract. You will provide consecutive, bidirectional interpretation to help people communicate clearly in important conversations, with monthly payments in USD and fast onboarding. Qualified candidates are bilingual in English at C1 level or higher, with a computer (camera, headset, microphone) and a stable, fast internet connect",
-   "details": "Magi-K is hiring Arabic–English Over-the-Phone Interpreters for a 100% remote freelance contract. You will provide consecutive, bidirectional interpretation to help people communicate clearly in important conversations, with monthly payments in USD and fast onboarding. Qualified candidates are bilingual in English at C1 level or higher, with a computer (camera, headset, microphone) and a stable, fast internet connection. Eagerness to learn and grow with an international team is encouraged.",
-   "first_seen": "2026-11-20T13:56:15Z"
+   "snippet": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in Arabic (Jordan). Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Job Type: Freelance Location: ",
+   "details": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in Arabic (Jordan). Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Job Type: Freelance Location: Work from home Work Schedule: Approximately 1.5 hours total per participant Start Date: Immediately End Date: Late December Qualification Requirement: Completion of an Intake Survey Tools Required: No special software or platform access needed; all surveys are completed via Google Forms Rate: USD 12/h What You'll Do The role involves participating in a linguistic research project focused on how people prefer AI assistants to communicate in everyday situations, including: Evaluating language preferences related to formality, tone, register, and communication style. Assessing dialectal variations and regional language usage within your native language. Reviewing examples of AI-generated conversations and providing preference-based feedback. Participating in surveys that explore code-mixing, language adaptation, and natural communication patterns. What We're Looking For Native Language Expertise: Native-level fluency and strong intuition regarding language use, communication styles, and regional variations within your language. Linguistic Background (Preferred): Academic or professional exposure to linguistics, translation, language studies, communications, education, or related fields. Formal linguistics education is not required. Analytical Skills: Ability to evaluate subtle differences in tone, formality, wording, and conversational preferences. English Prof",
+   "first_seen": "2026-12-09T18:46:41Z"
+  },
+  {
+   "id": "ailanguageevaluatorsarabicmoroccorws",
+   "title": "AI Language Evaluators - Arabic (Morocco)",
+   "org": "RWS",
+   "source": "Translation agencies",
+   "feed": "Translation agencies",
+   "url": "https://jobs.lever.co/rws/bd59fe02-f340-4af3-89cb-11253d0cf223",
+   "location": "Casablanca",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-08T15:35:52Z",
+   "score": 90,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": true,
+   "facts": {
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in Arabic (Morocco). Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Job Type: Freelance Location:",
+   "details": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in Arabic (Morocco). Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Job Type: Freelance Location: Work from home Work Schedule: Approximately 1.5 hours total per participant Start Date: Immediately End Date: Late December Qualification Requirement: Completion of an Intake Survey Tools Required: No special software or platform access needed; all surveys are completed via Google Forms Rate: USD 12/h What You'll Do The role involves participating in a linguistic research project focused on how people prefer AI assistants to communicate in everyday situations, including: Evaluating language preferences related to formality, tone, register, and communication style. Assessing dialectal variations and regional language usage within your native language. Reviewing examples of AI-generated conversations and providing preference-based feedback. Participating in surveys that explore code-mixing, language adaptation, and natural communication patterns. What We're Looking For Native Language Expertise: Native-level fluency and strong intuition regarding language use, communication styles, and regional variations within your language. Linguistic Background (Preferred): Academic or professional exposure to linguistics, translation, language studies, communications, education, or related fields. Formal linguistics education is not required. Analytical Skills: Ability to evaluate subtle differences in tone, formality, wording, and conversational preferences. English Pro",
+   "first_seen": "2026-12-09T18:46:41Z"
+  },
+  {
+   "id": "ailanguageevaluatorsarabicsaudiarabiarws",
+   "title": "AI Language Evaluators - Arabic (Saudi Arabia)",
+   "org": "RWS",
+   "source": "Translation agencies",
+   "feed": "Translation agencies",
+   "url": "https://jobs.lever.co/rws/906ae20d-b146-477a-a8ed-1eb5b3d7ce55",
+   "location": "Riyadh",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-08T15:44:36Z",
+   "score": 90,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": true,
+   "facts": {
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in Arabic (Saudi Arabia). Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Job Type: Freelance Loca",
+   "details": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in Arabic (Saudi Arabia). Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Job Type: Freelance Location: Work from home Work Schedule: Approximately 1.5 hours total per participant Start Date: Immediately End Date: Late December Qualification Requirement: Completion of an Intake Survey Tools Required: No special software or platform access needed; all surveys are completed via Google Forms Rate: USD 16/h What You'll Do The role involves participating in a linguistic research project focused on how people prefer AI assistants to communicate in everyday situations, including: Evaluating language preferences related to formality, tone, register, and communication style. Assessing dialectal variations and regional language usage within your native language. Reviewing examples of AI-generated conversations and providing preference-based feedback. Participating in surveys that explore code-mixing, language adaptation, and natural communication patterns. What We're Looking For Native Language Expertise: Native-level fluency and strong intuition regarding language use, communication styles, and regional variations within your language. Linguistic Background (Preferred): Academic or professional exposure to linguistics, translation, language studies, communications, education, or related fields. Formal linguistics education is not required. Analytical Skills: Ability to evaluate subtle differences in tone, formality, wording, and conversational preferences. Englis",
+   "first_seen": "2026-12-09T18:46:41Z"
+  },
+  {
+   "id": "ailanguageevaluatorsfrenchmoroccorws",
+   "title": "AI Language Evaluators - French (Morocco)",
+   "org": "RWS",
+   "source": "Translation agencies",
+   "feed": "Translation agencies",
+   "url": "https://jobs.lever.co/rws/f19de6d0-4a3c-44e0-b4db-19300ade0bc9",
+   "location": "Casablanca",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-08T15:52:38Z",
+   "score": 90,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in French (Morocco). Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Job Type: Freelance Location:",
+   "details": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in French (Morocco). Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Job Type: Freelance Location: Work from home Work Schedule: Approximately 1.5 hours total per participant Start Date: Immediately End Date: Late December Qualification Requirement: Completion of an Intake Survey Tools Required: No special software or platform access needed; all surveys are completed via Google Forms Rate: USD 12/h What You'll Do The role involves participating in a linguistic research project focused on how people prefer AI assistants to communicate in everyday situations, including: Evaluating language preferences related to formality, tone, register, and communication style. Assessing dialectal variations and regional language usage within your native language. Reviewing examples of AI-generated conversations and providing preference-based feedback. Participating in surveys that explore code-mixing, language adaptation, and natural communication patterns. What We're Looking For Native Language Expertise: Native-level fluency and strong intuition regarding language use, communication styles, and regional variations within your language. Linguistic Background (Preferred): Academic or professional exposure to linguistics, translation, language studies, communications, education, or related fields. Formal linguistics education is not required. Analytical Skills: Ability to evaluate subtle differences in tone, formality, wording, and conversational preferences. English Pro",
+   "first_seen": "2026-12-09T18:46:41Z"
+  },
+  {
+   "id": "remotefrenchenglishinterpretermakeeveryconversationcountmagik",
+   "title": "Remote French-English Interpreter | Make Every Conversation Count",
+   "org": "Magi-K",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/remote-french-english-interpreter-make-every-conversation-count--united-states--e9aa629b2ca05e1976806a4c6613fe81e",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-11-27T00:00:00Z",
+   "score": 90,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "French ↔ English",
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "Magi-K is hiring French–English Over-the-Phone Interpreters for a freelance contract. In this role, you will provide consecutive, bidirectional interpretation, helping people communicate clearly and accurately during important conversations. The position is 100% remote and includes monthly payment in USD, fast onboarding, and the opportunity to join a supportive, growing international team.",
+   "details": "Magi-K is hiring French–English Over-the-Phone Interpreters for a freelance contract. In this role, you will provide consecutive, bidirectional interpretation, helping people communicate clearly and accurately during important conversations. The position is 100% remote and includes monthly payment in USD, fast onboarding, and the opportunity to join a supportive, growing international team.",
+   "first_seen": "2026-12-06T14:17:09Z"
+  },
+  {
+   "id": "frenchenglishinterpretermagik",
+   "title": "French-English Interpreter",
+   "org": "Magi-K",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/french-english-interpreter--united-states--e9f53012c5627bdcad6e0f81ae8c35845",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-04T00:00:00Z",
+   "score": 90,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "French ↔ English",
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "We are hiring French–English Over-the-Phone Interpreters! Do you want to work for a U.S. company? This opportunity is for you! Freelance Contract Your Role As an Over-the-Phone Interpreter (OPI) , you'll provide consecutive, bidirectional interpretation—helping people communicate clearly and accurately in important conversations. Your Benefits • 100% Remote position • Monthly payment in USD • Fast onboarding • Join a",
+   "details": "We are hiring French–English Over-the-Phone Interpreters! Do you want to work for a U.S. company? This opportunity is for you! Freelance Contract Your Role As an Over-the-Phone Interpreter (OPI) , you'll provide consecutive, bidirectional interpretation—helping people communicate clearly and accurately in important conversations. Your Benefits • 100% Remote position • Monthly payment in USD • Fast onboarding • Join a supportive and growing international team Required Qualifications • Bilingual in English – minimum C1 level • Computer with camera, headset, and microphone • Stable and fast internet connection • Eagerness to learn, grow, and make a difference",
+   "first_seen": "2026-12-09T18:46:41Z"
+  },
+  {
+   "id": "remoteinterpreterenglishfrenchtofulaniflexiblehourstonguepoint",
+   "title": "Remote Interpreter: English/French to Fulani | Flexible Hours",
+   "org": "Tonguepoint",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/remote-interpreter-english-french-to-fulani-flexible-hours--new-york--ec4bdf11954aa3c4b9f712cacc426e845",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-04T00:00:00Z",
+   "score": 70,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Needs Fulani",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "French → Fulani",
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "Tonguepoint is hiring freelance remote interpreters for English, French, and Fulani. You will deliver real-time interpretation via OPI and VRI, with training provided. This is a 100% remote, independent contractor role with flexible hours to fit your schedule. We welcome beginners and offer onboarding, ongoing training, and opportunities to refer others. A quiet home workspace with reliable internet and a headset is ",
+   "details": "Tonguepoint is hiring freelance remote interpreters for English, French, and Fulani. You will deliver real-time interpretation via OPI and VRI, with training provided. This is a 100% remote, independent contractor role with flexible hours to fit your schedule. We welcome beginners and offer onboarding, ongoing training, and opportunities to refer others. A quiet home workspace with reliable internet and a headset is required. Qualifications • Native or near-native fluency in English, French, and Fulani. • Strong active listening, cultural sensitivity, and emotional resilience. • Beginners welcome; prior interpreting experience is a plus. • A quiet, distraction-free home workspace with a reliable internet connection. Responsibilities • Provide accurate real-time interpretation (English+Fulani and French+Fulani). • Support OPI and VRI interpretations in healthcare, legal, and other high-stakes settings. • Maintain confidentiality, neutrality, and professionalism. • Manage your own schedule and log in reliably for calls.",
+   "first_seen": "2026-11-30T16:45:00Z"
+  },
+  {
+   "id": "remotemultilingualinterpreterenglishfrenchtovietnamesetonguepoint",
+   "title": "Remote Multilingual Interpreter:English/French to Vietnamese",
+   "org": "Tonguepoint",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/remote-multilingual-interpreter-english-french-to-vietnamese--san-jose--e3d08cf863ecd713f1ed2ed3b570ae686",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-08T23:00:00Z",
+   "score": 70,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Needs Vietnamese",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "French → Vietnamese",
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "Tonguepoint is seeking freelance remote interpreters for English+French/Vietnamese. This is a 100% remote, freelance/independent contractor role with a flexible schedule. We provide comprehensive onboarding and ongoing professional training, plus a referral program that pays bonuses for successful onboarding of qualified speakers. Responsibilities include real-time consecutive interpretation over phone or video, main",
+   "details": "Tonguepoint is seeking freelance remote interpreters for English+French/Vietnamese. This is a 100% remote, freelance/independent contractor role with a flexible schedule. We provide comprehensive onboarding and ongoing professional training, plus a referral program that pays bonuses for successful onboarding of qualified speakers. Responsibilities include real-time consecutive interpretation over phone or video, maintaining confidentiality, and ensuring clear communication in high-stakes Qualifications • Language: Native or near-native fluency in English, French, and Vietnamese. • Skills: Strong active listening, cultural sensitivity, and emotional resilience. • Experience: Beginners welcome; prior interpreting experience is a plus. • Workspace: A quiet, distraction-free home environment. • Tech Setup: Dedicated computer, high-speed internet (wired preferred for VRI), and a noise-canceling USB headset. Responsibilities • Provide accurate, real-time consecutive interpretation (English+Vietnamese and French+Vietnamese). • Facilitate clear communication in high-stakes settings (e.g., healthcare, legal). • Maintain strict confidentiality, neutrality, and professionalism. • Manage your own schedule and log in reliably to handle calls.",
+   "first_seen": "2026-11-30T16:45:00Z"
+  },
+  {
+   "id": "remotefreelanceinterpreterenglishfrenchtofulanitonguepoint",
+   "title": "Remote Freelance Interpreter: English/French to Fulani",
+   "org": "Tonguepoint",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://jooble.org/jdp/138611263768503962",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-06T00:00:00Z",
+   "score": 70,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Needs Fulani",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "French → Fulani",
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "Tonguepoint is urgently hiring freelance remote interpreters fluent in English, French, and Fulani to provide OPI and VRI. Remote, flexible schedule, no prior experience required as training is provided. You will manage your own calls, work from a quiet home setup, and earn competitive per-minute rates with onboarding and ongoing training. A referral program offers bonuses for onboarding referrals. #J-18808-Ljbffr To",
+   "details": "Tonguepoint is urgently hiring freelance remote interpreters fluent in English, French, and Fulani to provide OPI and VRI. Remote, flexible schedule, no prior experience required as training is provided. You will manage your own calls, work from a quiet home setup, and earn competitive per-minute rates with onboarding and ongoing training. A referral program offers bonuses for onboarding referrals. #J-18808-Ljbffr Tonguepoint",
+   "first_seen": "2026-11-18T13:47:13Z"
   },
   {
    "id": "translationandlocalizationprojectmanagementspecialistfuturegroup",
@@ -284,8 +478,8 @@
     "years": 2
    },
    "apply_email": "ilojobs@ilo.org",
-   "snippet": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (25 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles ",
-   "details": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (25 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles and rights at work in Egypt's cotton and tomato supply chains. This role involves close collaboration with various stakeholders, including government entities, employers, and workers' organizations. The coordinator will be responsible for project planning, monitoring, and reporting, ensuring that project outputs are delivered on time and within budget. The position requires strong analytical skills and the ability to communicate effectively in both Arabic and English. Candidate Requirements: First level university degree in relevant field At least 2 years of project management experience Experience with ILO or UN system preferred Knowledge of corporate social responsibility and human rights Excellent Arabic and good English skills Strong analytical and communication skills Proficient in Microsoft Office applications National Project Coordinator - NOA Grade: NOA Vacancy no.: CAIRO/DC/NO/2026/06 Publication date: 4 December 2026 Application dea dline (midnight Cairo local time): 2 January 2027 Job ID: 13965 Department: RO-Africa Organization Unit: DWT/CO-Cairo Location: Cairo Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in development cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In o",
+   "snippet": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (24 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles ",
+   "details": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (24 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles and rights at work in Egypt's cotton and tomato supply chains. This role involves close collaboration with various stakeholders, including government entities, employers, and workers' organizations. The coordinator will be responsible for project planning, monitoring, and reporting, ensuring that project outputs are delivered on time and within budget. The position requires strong analytical skills and the ability to communicate effectively in both Arabic and English. Candidate Requirements: First level university degree in relevant field At least 2 years of project management experience Experience with ILO or UN system preferred Knowledge of corporate social responsibility and human rights Excellent Arabic and good English skills Strong analytical and communication skills Proficient in Microsoft Office applications National Project Coordinator - NOA Grade: NOA Vacancy no.: CAIRO/DC/NO/2026/06 Publication date: 4 December 2026 Application dea dline (midnight Cairo local time): 2 January 2027 Job ID: 13965 Department: RO-Africa Organization Unit: DWT/CO-Cairo Location: Cairo Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in development cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In o",
    "first_seen": "2026-12-05T14:09:31Z"
   },
   {
@@ -347,8 +541,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "Media and Communications Consultant UNESCWA - United Nations Economic and Social Commission for Western Asia Remote | Beirut CON level Speaks Arabic, English, French First degree (Bachelor level) or higher Application deadline: December 13, 2026 (5 days) Apply Summary by Impactpool The Media and Communications Consultant will enhance ESCWA's media presence in the Arab region by expanding media contacts and producing ",
-   "details": "Media and Communications Consultant UNESCWA - United Nations Economic and Social Commission for Western Asia Remote | Beirut CON level Speaks Arabic, English, French First degree (Bachelor level) or higher Application deadline: December 13, 2026 (5 days) Apply Summary by Impactpool The Media and Communications Consultant will enhance ESCWA's media presence in the Arab region by expanding media contacts and producing relevant content. The role involves building relationships with media organizations, drafting press materials, and coordinating media coverage of ESCWA's activities. The consultant will also adapt content for digital platforms and monitor media coverage. This position requires strong writing skills in Arabic and a deep understanding of economic and public policy issues. Candidate Requirements: Bachelor's degree in journalism, communications, economics, or related field Minimum of eight years of relevant professional experience Experience in drafting press releases and media materials Experience in building relationships with media organizations Strong writing skills in Arabic Experience in coordinating media coverage of events Experience in producing digital and social media content Fluency in Arabic and knowledge of English Result of Service To strengthen ESCWA’s media presence across the Arab region by expanding its network of media contacts, producing media material from its work, reports and research, and increasing coverage of its partnerships with member States. Work Location Remote Expected duration 11 months Duties and Responsibilities Background: ESCWA seeks to strengthen its presence in Arab and international media covering the region. Coverage should show its work with its 21 member States, its programmes and initiatives, and the findings of its r",
+   "snippet": "Media and Communications Consultant UNESCWA - United Nations Economic and Social Commission for Western Asia Remote | Beirut CON level Speaks Arabic, English, French First degree (Bachelor level) or higher Application deadline: December 13, 2026 Closing soon Apply Summary by Impactpool The Media and Communications Consultant will enhance ESCWA's media presence in the Arab region by expanding media contacts and produc",
+   "details": "Media and Communications Consultant UNESCWA - United Nations Economic and Social Commission for Western Asia Remote | Beirut CON level Speaks Arabic, English, French First degree (Bachelor level) or higher Application deadline: December 13, 2026 Closing soon Apply Summary by Impactpool The Media and Communications Consultant will enhance ESCWA's media presence in the Arab region by expanding media contacts and producing relevant content. The role involves building relationships with media organizations, drafting press materials, and coordinating media coverage of ESCWA's activities. The consultant will also adapt content for digital platforms and monitor media coverage. This position requires strong writing skills in Arabic and a deep understanding of economic and public policy issues. Candidate Requirements: Bachelor's degree in journalism, communications, economics, or related field Minimum of eight years of relevant professional experience Experience in drafting press releases and media materials Experience in building relationships with media organizations Strong writing skills in Arabic Experience in coordinating media coverage of events Experience in producing digital and social media content Fluency in Arabic and knowledge of English Result of Service To strengthen ESCWA’s media presence across the Arab region by expanding its network of media contacts, producing media material from its work, reports and research, and increasing coverage of its partnerships with member States. Work Location Remote Expected duration 11 months Duties and Responsibilities Background: ESCWA seeks to strengthen its presence in Arab and international media covering the region. Coverage should show its work with its 21 member States, its programmes and initiatives, and the findings of i",
    "first_seen": "2026-12-08T16:29:49Z"
   },
   {
@@ -377,8 +571,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (8 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role invol",
-   "details": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (8 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role involves producing creative content for social media, managing daily posts, and collaborating with various teams to ensure consistent messaging. The ideal candidate will participate in covering institutional projects and events on digital platforms. The position offers a multicultural environment and flexible working conditions. Candidate Requirements: EU national Post-secondary education (3 years) Thorough knowledge of one EU language Satisfactory knowledge of another EU language Diploma in communication (desirable) Experience in audiovisual production (desirable) Experience in legal or EU institutions (desirable) Skills in creative writing Experience in social media communication The essentials Location : Luxembourg Deadline : 16/12/2026 Grade : FG IV Contract type : Contract Agent The Court’s mission The Court of Justice of the European Union (CJEU) lies at the heart of European justice. As the judicial authority of the Union, it works in close collaboration with national jurisdictions of the Member States to ensure the consistent interpretation and application of the EU Treaties and law. As an employer, the CJEU strives for excellence and values multilingualism, inclusiveness, diversity, and collaboration. Who will be your team? The Communications Directorate, within the Directorate-General for Information, is responsible for the internal and external communi",
+   "snippet": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (7 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role invol",
+   "details": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 (7 days) Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role involves producing creative content for social media, managing daily posts, and collaborating with various teams to ensure consistent messaging. The ideal candidate will participate in covering institutional projects and events on digital platforms. The position offers a multicultural environment and flexible working conditions. Candidate Requirements: EU national Post-secondary education (3 years) Thorough knowledge of one EU language Satisfactory knowledge of another EU language Diploma in communication (desirable) Experience in audiovisual production (desirable) Experience in legal or EU institutions (desirable) Skills in creative writing Experience in social media communication The essentials Location : Luxembourg Deadline : 16/12/2026 Grade : FG IV Contract type : Contract Agent The Court’s mission The Court of Justice of the European Union (CJEU) lies at the heart of European justice. As the judicial authority of the Union, it works in close collaboration with national jurisdictions of the Member States to ensure the consistent interpretation and application of the EU Treaties and law. As an employer, the CJEU strives for excellence and values multilingualism, inclusiveness, diversity, and collaboration. Who will be your team? The Communications Directorate, within the Directorate-General for Information, is responsible for the internal and external communi",
    "first_seen": "2026-11-19T14:16:15Z"
   },
   {
@@ -438,6 +632,35 @@
    "first_seen": "2026-12-01T23:40:14Z"
   },
   {
+   "id": "ailanguageevaluatorsenglishsingaporerws",
+   "title": "AI Language Evaluators - English (Singapore)",
+   "org": "RWS",
+   "source": "Translation agencies",
+   "feed": "Translation agencies",
+   "url": "https://jobs.lever.co/rws/db0e277f-4878-4d68-9a47-7715d974d135",
+   "location": "Singapore",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-08T15:49:31Z",
+   "score": 55,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [],
+   "role": true,
+   "facts": {
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in English (Singapore). Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Job Type: Freelance Locati",
+   "details": "We are looking for AI Language Evaluators to participate in an evaluation task/survey aimed at understanding users’ language patterns and regional preferences for AI assistants in English (Singapore). Participants will help assess how AI-generated content aligns with local language use, cultural context, and regional expectations, contributing to the improvement of AI assistant experiences. Job Type: Freelance Location: Work from home Work Schedule: Approximately 1.5 hours total per participant Start Date: Immediately End Date: Late December Qualification Requirement: Completion of an Intake Survey Tools Required: No special software or platform access needed; all surveys are completed via Google Forms Rate: USD 24/h What You'll Do The role involves participating in a linguistic research project focused on how people prefer AI assistants to communicate in everyday situations, including: Evaluating language preferences related to formality, tone, register, and communication style. Assessing dialectal variations and regional language usage within your native language. Reviewing examples of AI-generated conversations and providing preference-based feedback. Participating in surveys that explore code-mixing, language adaptation, and natural communication patterns. What We're Looking For Native Language Expertise: Native-level fluency and strong intuition regarding language use, communication styles, and regional variations within your language. Linguistic Background (Preferred): Academic or professional exposure to linguistics, translation, language studies, communications, education, or related fields. Formal linguistics education is not required. Analytical Skills: Ability to evaluate subtle differences in tone, formality, wording, and conversational preferences. English ",
+   "first_seen": "2026-12-09T18:46:41Z"
+  },
+  {
    "id": "communicationsspecialistunitednationsenviron",
    "title": "Communications Specialist",
    "org": "United Nations Environment Programme",
@@ -493,8 +716,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (27 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planni",
-   "details": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (27 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planning, monitoring, and reporting, as well as communication and outreach activities to enhance project visibility. The consultant will coordinate stakeholder engagement and organize outreach events to promote sustainable industrial practices. The position requires collaboration with various stakeholders to facilitate informed decision-making and technology adoption. Candidate Requirements: Advanced university degree in communication or related field 3 years of experience in communication and advocacy Experience in media or journalism Proficiency in Microsoft Office and bilingual communication Strong writing and organizational skills Fluency in Arabic and English ​Requisition ID: 8375 Grade: ISA-NOB Country: Egypt Duty Station: Cairo Category: National Consultant Type of Job Posting: Internal and External Employment Type: NonStaff-Regular Contract Duration: 6 months Application deadline: 04-Jan-2027, 11:59 PM (Vienna, Austria time) Vacancy Announcement TEMPORARY APPOINTMENT OF PROJECT PERSONNEL Only nationals or permanent residents of the country of the duty station are considered eligible. UNIDO is fully committed to achieving and maintaining workforce gender parity and to fostering an open, accessible, inclusive and respectful workplace that values diversity, equal opportunity and a healthy work-life balance. UNIDO, therefore, welcomes and encourages applicatio",
+   "snippet": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (26 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planni",
+   "details": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (26 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planning, monitoring, and reporting, as well as communication and outreach activities to enhance project visibility. The consultant will coordinate stakeholder engagement and organize outreach events to promote sustainable industrial practices. The position requires collaboration with various stakeholders to facilitate informed decision-making and technology adoption. Candidate Requirements: Advanced university degree in communication or related field 3 years of experience in communication and advocacy Experience in media or journalism Proficiency in Microsoft Office and bilingual communication Strong writing and organizational skills Fluency in Arabic and English ​Requisition ID: 8375 Grade: ISA-NOB Country: Egypt Duty Station: Cairo Category: National Consultant Type of Job Posting: Internal and External Employment Type: NonStaff-Regular Contract Duration: 6 months Application deadline: 04-Jan-2027, 11:59 PM (Vienna, Austria time) Vacancy Announcement TEMPORARY APPOINTMENT OF PROJECT PERSONNEL Only nationals or permanent residents of the country of the duty station are considered eligible. UNIDO is fully committed to achieving and maintaining workforce gender parity and to fostering an open, accessible, inclusive and respectful workplace that values diversity, equal opportunity and a healthy work-life balance. UNIDO, therefore, welcomes and encourages applicatio",
    "first_seen": "2026-12-05T14:09:31Z"
   },
   {
@@ -554,6 +777,35 @@
    "snippet": "(Research Associate) Feed System Innovation ICARDA - The International Center for Agricultural Research in the Dry Areas Cairo, Rabat Mid level First degree (Bachelor level) or higher Apply Summary by Impactpool The Research Associate for Feed System Innovation will provide technical support and expertise in scaling feed and forage pathways to create job opportunities for young people in Egypt and Morocco. This role ",
    "details": "(Research Associate) Feed System Innovation ICARDA - The International Center for Agricultural Research in the Dry Areas Cairo, Rabat Mid level First degree (Bachelor level) or higher Apply Summary by Impactpool The Research Associate for Feed System Innovation will provide technical support and expertise in scaling feed and forage pathways to create job opportunities for young people in Egypt and Morocco. This role involves identifying and validating climate-smart feed technologies and translating research into scalable employment pathways. The incumbent will work closely with various stakeholders to promote resource-efficient practices and support youth-led enterprises in the feed and livestock sectors. The position aims to enhance the participation of young women and marginalized groups in sustainable agricultural practices. Candidate Requirements: Technical support in feed and forage innovations Experience in climate-smart technologies Ability to assess environmental impacts Skills in enterprise development for youth Coordination with stakeholders Experience in capacity development Reports to: Senior Small Ruminant (SR) Nutritionist Location: Cairo, Egypt l Rabbat, Morocco Number of positions: Two positions are available under this vacancy announcement, with one position based in Egypt and the other in Morocco. Purpose of the position In the Rural Employment through Animal Feed Production (REAP) Program, the Research Associate (Morocco/Egypt) will provide technical support and scaling expertise across the full range of feed and forage pathways to enable jobs. The incumbent will be responsible for identifying, adapting and validating climate-smart and circular feed and livestock technologies. This role will focus on translating CGIAR science and feed system innovatio",
    "first_seen": "2026-12-07T16:49:44Z"
+  },
+  {
+   "id": "projectofficeraicedplaninternational",
+   "title": "Project Officer - AICED",
+   "org": "Plan International",
+   "source": "ReliefWeb",
+   "feed": "ReliefWeb",
+   "url": "https://reliefweb.int/node/4241956",
+   "location": "Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": true,
+   "deadline": "2026-12-23T00:00:00Z",
+   "posted": "2026-12-09T12:54:04Z",
+   "score": 45,
+   "reasons": [
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": false,
+   "facts": {
+    "years": 3
+   },
+   "apply_email": "",
+   "snippet": "**THE ORGANISATION** Plan International is an independent development and humanitarian organisation/charity/non-profit that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partne",
+   "details": "**THE ORGANISATION** Plan International is an independent development and humanitarian organisation/charity/non-profit that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partners, we strive for a just world, tackling the root causes of the challenges girls and vulnerable children face. We support children’s rights from birth until they reach adulthood and we enable children to prepare for and respond to crises and adversity. We drive changes in practice and policy at local, national and global levels using our reach, experience and knowledge. For over 85 years, we have rallied other determined optimists to transform the lives of all children in more than 80 countries. We won’t stop until we are all equal. Plan started working in Egypt in 1981 and has a presence in ten of the 27 governorates in which the country including Greater Cairo, Alexandria, Giza, Beheira, Kalyoubia, Damietta, Qena, Assuit and Sohag. Plan international Egypt implements programmes designed to enable communities to improve the lives of the most marginalized children and their families. Plan Egypt’s Country Strategy focuses on five strategic objectives. Through a five-interconnected, gender transformative and context-fit country objectives, PIE intends along with the various stakeholders at all levels to continue delivering positive and transformative changes so that **“Children, especially girls, and young people grow up in an enabling environment, realizing their rights and contributing in both development and humanitarian settings as active agents of change”",
+   "first_seen": "2026-12-09T18:46:41Z"
   }
  ],
  "seen": {
@@ -811,14 +1063,22 @@
   "remotearabicenglishvideophoneinterpreterkonnectcx": "2026-12-08T16:29:49Z",
   "remotearabicenglishinterpreterhealthcarefocuscontactlinksolutions": "2026-12-08T16:29:49Z",
   "mediaandcommunicationsconsultant": "2026-12-08T16:29:49Z",
-  "executivecommunicationsanddigitalstrategyconsultant": "2026-12-08T16:29:49Z"
+  "executivecommunicationsanddigitalstrategyconsultant": "2026-12-08T16:29:49Z",
+  "generaltranslationservicesforunccddocumentsandpublicationsfrench": "2026-12-09T18:46:41Z",
+  "ailanguageevaluatorsarabicjordanrws": "2026-12-09T18:46:41Z",
+  "ailanguageevaluatorsarabicmoroccorws": "2026-12-09T18:46:41Z",
+  "ailanguageevaluatorsarabicsaudiarabiarws": "2026-12-09T18:46:41Z",
+  "ailanguageevaluatorsfrenchmoroccorws": "2026-12-09T18:46:41Z",
+  "frenchenglishinterpretermagik": "2026-12-09T18:46:41Z",
+  "ailanguageevaluatorsenglishsingaporerws": "2026-12-09T18:46:41Z",
+  "projectofficeraicedplaninternational": "2026-12-09T18:46:41Z"
  },
  "jsearch": {
   "month": "2026-12",
-  "used": 21,
-  "last_day": "2026-12-08"
+  "used": 24,
+  "last_day": "2026-12-09"
  },
- "quote_index": 34,
+ "quote_index": 35,
  "links": {
   "un-exams": {
    "state": "ok",
@@ -921,17 +1181,17 @@
   "Jobicy": 0,
   "Working Nomads": 0,
   "RemoteOK": 0,
-  "Company boards": 0,
   "Translation agencies": 0,
+  "Company boards": 0,
   "ReliefWeb": 0,
   "Google Jobs": 0,
-  "UN Careers": 0,
   "Green Climate Fund": 0,
   "UNESCO": 0,
+  "UN Careers": 0,
   "CLEAR Global": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "UNHCR, WFP, IMF, Welocalize": 6,
+  "UNHCR, WFP, IMF, Welocalize": 7,
   "Himalayas": 0,
   "Impactpool": 0
  }
