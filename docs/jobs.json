@@ -1,13 +1,19 @@
 {
- "updated": "2026-12-16T00:59:53Z",
+ "updated": "2026-12-16T15:53:57Z",
  "sources": {
+  "Google Jobs": {
+   "ok": true,
+   "count": 0,
+   "kept": true,
+   "error": "already searched today"
+  },
   "Remotive": {
    "ok": true,
-   "count": 11
+   "count": 12
   },
   "Working Nomads": {
    "ok": true,
-   "count": 40
+   "count": 43
   },
   "Jobicy": {
    "ok": true,
@@ -21,53 +27,49 @@
    "ok": true,
    "count": 180
   },
+  "Translation agencies": {
+   "ok": true,
+   "count": 178
+  },
   "ReliefWeb": {
    "ok": true,
-   "count": 938
+   "count": 1032
   },
   "Green Climate Fund": {
    "ok": true,
    "count": 2
   },
-  "Translation agencies": {
-   "ok": true,
-   "count": 178
-  },
   "UN Careers": {
    "ok": true,
-   "count": 425
-  },
-  "UNESCO": {
-   "ok": true,
-   "count": 0
+   "count": 411
   },
   "CLEAR Global": {
    "ok": true,
    "count": 17
   },
-  "Google Jobs": {
-   "ok": true,
-   "count": 20
-  },
   "UNDP": {
    "ok": true,
-   "count": 3
+   "count": 2
+  },
+  "UNESCO": {
+   "ok": true,
+   "count": 0
   },
   "ICRC": {
    "ok": true,
    "count": 11
   },
-  "Himalayas": {
-   "ok": true,
-   "count": 120
-  },
   "UNHCR, WFP, IMF, Welocalize": {
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests"
   },
+  "Himalayas": {
+   "ok": true,
+   "count": 120
+  },
   "Impactpool": {
-   "ok": false,
-   "error": "HTTP Error 522: <none>"
+   "ok": true,
+   "count": 154
   }
  },
  "jobs": [
@@ -295,6 +297,39 @@
    "first_seen": "2026-12-16T00:59:53Z"
   },
   {
+   "id": "generaltranslationservicesforunccddocumentsandpublicationsfrench",
+   "title": "General Translation Services for UNCCD documents and publications (French)",
+   "org": "Convention To Combat Desertification",
+   "source": "UN Careers",
+   "feed": "UN Careers",
+   "url": "https://careers.un.org/jobSearchDescription/290104?language=en",
+   "location": "Home-based.",
+   "remote": true,
+   "egypt": false,
+   "intl": true,
+   "deadline": "2026-12-17T04:59:59Z",
+   "posted": "2026-12-09T05:00:00Z",
+   "score": 92,
+   "reasons": [
+    "Translation / language role",
+    "Remote / home-based",
+    "Asks 5+ years"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "English → French",
+    "years": 5,
+    "contract": "Part-time"
+   },
+   "apply_email": "",
+   "snippet": "Result of Service UNCCD publications and documents are translated on time and in accordance with United Nations editorial rules. Work Location Home-based. Expected duration Part-time, January to December 2027. Duties and Responsibilities Background note: Desertification, along with climate change and the loss of biodiversity were identified as the greatest challenges to sustainable development during the 1992 Rio Ear",
+   "details": "Result of Service UNCCD publications and documents are translated on time and in accordance with United Nations editorial rules. Work Location Home-based. Expected duration Part-time, January to December 2027. Duties and Responsibilities Background note: Desertification, along with climate change and the loss of biodiversity were identified as the greatest challenges to sustainable development during the 1992 Rio Earth Summit. Established in 1994, the United Nations Convention to Combat Desertification (UNCCD) is the sole legally binding international agreement linking environment and development to sustainable land management. The Convention seeks to support countries to address Desertification, Land Degradation, and Drought (DLDD). (www.unccd.int) The Legal, Procedures and Conference Services (LPCS) Unit is in charge with planning and general coordination of meetings of the UNCCD process and official and non-official UNCCD documentation processing. Due to the absence of an in-house translator for French documentation, the LPCS Unit is seeking for external translation services from English into French in order to handle the volume of translations required for UNCCD publications and documentation. Duties & Responsibilities: Under the direct supervision of the Conference Affairs Officer and daily guidance of the Editorial Assistant, the contractor shall assist the UNCCD secretariat by providing translation services for official and non-official UNCCD documents. The contractor will take care of meeting the established deadlines while performing the following activities: - Translating UNCCD official and non-official documents and publications into French, ensuring accuracy, clarity, cohesion and conformity with United Nations standards, policy and practice; - Proof-reading",
+   "first_seen": "2026-12-09T18:46:41Z"
+  },
+  {
    "id": "internationalconsultantcommunicationsandwebsitefrenchtranslator",
    "title": "International Consultant: Communications and website French Translator",
    "org": "International Trade Centre",
@@ -480,36 +515,6 @@
    "first_seen": "2026-12-11T21:51:52Z"
   },
   {
-   "id": "englishlanguagelegaltranslators",
-   "title": "English-language legal translators",
-   "org": "CJEU - Court of Justice of the European Union",
-   "source": "Impactpool",
-   "feed": "Impactpool",
-   "url": "https://www.impactpool.org/jobs/1244420",
-   "location": "Remote | Luxembourg",
-   "remote": true,
-   "egypt": false,
-   "intl": true,
-   "deadline": null,
-   "posted": null,
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "contract": "Contract"
-   },
-   "apply_email": "",
-   "snippet": "English-language legal translators CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international AD-7, Administrator - Open to citizens of an EU country level Speaks English, French First degree (Bachelor level) or higher Apply Summary by Impactpool The Court of Justice of the European Union is seeking English-language legal translators to support its Translation Unit in Luxembourg",
-   "details": "English-language legal translators CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international AD-7, Administrator - Open to citizens of an EU country level Speaks English, French First degree (Bachelor level) or higher Apply Summary by Impactpool The Court of Justice of the European Union is seeking English-language legal translators to support its Translation Unit in Luxembourg. The role involves translating the Court's judgments, Opinions of the Advocates General, and other legal documents into English. Candidates must meet specific legal education requirements and possess strong language skills. The position offers a multicultural work environment and flexible working conditions. Candidate Requirements: Degree in law or equivalent Perfect command of English Thorough knowledge of French Satisfactory knowledge of a third EU language Interest in legal translation The essentials Location : Luxembourg Grade : AD 7 Contract type : Temporary Agent The Court of Justice of the European Union regularly seeks to recruit English-language legal translators to assist with the increasing workload of its English-language Translation Unit in Luxembourg. The work of the unit consists in the translation into English of the Court's judgments and the Opinions of the Advocates General for publication in the European Court Reports, and of requests from national courts for preliminary rulings and other documents required for procedural purposes. To be eligible to perform these demanding duties, applicants must satisfy, in addition to the general conditions common to all the institutions, the following minimum requirements : Have successfully completed a suitable course in law (i.e. hold a degree in law or its equivalent awarded in Ireland or have quali",
-   "first_seen": "2026-11-03T22:17:21Z"
-  },
-  {
    "id": "volunteerstemmagazineeditorages1422globalvolunteersaccepted",
    "title": "Volunteer STEM Magazine Editor (Ages 14-22, Global Volunteers Accepted)",
    "org": "Penrose Magazine",
@@ -536,6 +541,36 @@
    "snippet": "Volunteer STEM Magazine Editor (Ages 14-22, Global Volunteers Accepted) Penrose Magazine Both national and international Volunteer level Speaks English No degree or higher Application deadline: December 18, 2026 Closing soon Apply Summary by Impactpool The Volunteer STEM Magazine Editor role involves dedicating 1 hour per week to provide personalized feedback on articles submitted by STEM students for competitions. V",
    "details": "Volunteer STEM Magazine Editor (Ages 14-22, Global Volunteers Accepted) Penrose Magazine Both national and international Volunteer level Speaks English No degree or higher Application deadline: December 18, 2026 Closing soon Apply Summary by Impactpool The Volunteer STEM Magazine Editor role involves dedicating 1 hour per week to provide personalized feedback on articles submitted by STEM students for competitions. Volunteers will engage in discussions with peers and share opportunities within their community. This position offers leadership opportunities for established volunteers and aims to enhance teamwork skills while supporting a meaningful cause. Volunteers will receive recognition through a profile on the website, recommendation letters, and certificates after 16 weeks. Candidate Requirements: Aged 14-22 Interested in STEM Willing to dedicate 1 hour per week Global applicants accepted Role description: Dedicate 1 hour per week to gain editorial experience by providing personalised feedback to STEM students' articles for competitions and issues. Contribute to activities and discussions with other like-minded individuals. Share Penrose Magazine and submission opportunities with your community. Leadership opportunities are open for established volunteers. Volunteer Requirements: - Aged 14-22 - Interested in STEM - Willing to dedicate 1 hour per week - Global applicants accepted Benefits for volunteers: - Volunteer profile and volunteer title will be featured on our website. - Build teamwork skills and support a meaningful cause. - Be the first to hear about submission opportunities and be able to contribute ideas for themes and more. - We offer recommendation letters and proof of work and approve volunteering hours. - Certificates are provided after 16 weeks. How t",
    "first_seen": "2026-12-11T21:51:52Z"
+  },
+  {
+   "id": "reintegrationassociateiominternationalorga",
+   "title": "Reintegration Associate",
+   "org": "IOM - International Organization for Migration",
+   "source": "Impactpool",
+   "feed": "Impactpool",
+   "url": "https://www.impactpool.org/jobs/1252941",
+   "location": "Cairo",
+   "remote": false,
+   "egypt": true,
+   "intl": true,
+   "deadline": "2026-12-28T00:00:00Z",
+   "posted": null,
+   "score": 65,
+   "reasons": [
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic",
+    "French"
+   ],
+   "role": false,
+   "facts": {
+    "years": 2
+   },
+   "apply_email": "",
+   "snippet": "Reintegration Associate IOM - International Organization for Migration Cairo National GS-5, General Service - No need for Higher Education - Locally recruited position level Speaks Arabic, Chinese (Mandarin), English, French, Russian, Spanish First degree (Bachelor level) or higher Application deadline: December 28, 2026 (12 days) Apply Summary by Impactpool The G-5 Reintegration Associate will support the MPRR-NA Pr",
+   "details": "Reintegration Associate IOM - International Organization for Migration Cairo National GS-5, General Service - No need for Higher Education - Locally recruited position level Speaks Arabic, Chinese (Mandarin), English, French, Russian, Spanish First degree (Bachelor level) or higher Application deadline: December 28, 2026 (12 days) Apply Summary by Impactpool The G-5 Reintegration Associate will support the MPRR-NA Protection Division by managing reintegration activities for Egyptian returnees. Responsibilities include providing advice on case inquiries, assisting with the AVRR program, and ensuring compliance with data management protocols. The role involves liaising with governmental authorities and NGOs, conducting needs assessments, and supporting community reintegration efforts. The incumbent will also prepare monitoring reports and assist in the development of Standard Operating Procedures. Candidate Requirements: Bachelor’s degree in relevant field or equivalent experience Two years of relevant professional experience Experience with migrants and vulnerable groups Operational experience in data collection and monitoring Strong communication skills Proficiency in English and Arabic Job Description **This position is subject to funding availability. ** Under the direct supervision of the Senior Programme Assistant and overall supervision of the Programme Manager, the incumbent will support the MPRR-NA Protection Division and will be responsible for the following activities and tasks. Responsibilities Serve as a focal point for all reintegration activities relating to the Egyptian returnees, provide advice and feedback to sending missions on case-related inquiries, including conditions in the country or availability of services, and ensure compliance in MiMOSA. Provi",
+   "first_seen": "2026-12-14T22:14:59Z"
   },
   {
    "id": "translationandlocalizationprojectmanagementspecialistfuturegroup",
@@ -566,6 +601,67 @@
    "snippet": "About the Role We are seeking a detail-oriented Project Management Officer to support our translation and localization operations. This role will coordinate projects across internal teams and external suppliers, ensuring timely delivery, quality, and cost control for multilingual content and localization initiatives. The successful candidate will be organized, communicative, and familiar with translation workflows, C",
    "details": "About the Role We are seeking a detail-oriented Project Management Officer to support our translation and localization operations. This role will coordinate projects across internal teams and external suppliers, ensuring timely delivery, quality, and cost control for multilingual content and localization initiatives. The successful candidate will be organized, communicative, and familiar with translation workflows, CAT tools, and vendor management. Key Responsibilities: Project Coordination & Delivery Manage end-to-end translation and localization projects from intake to delivery, tracking schedules, milestones and deliverables Vendor & Supplier Management Onboard, evaluate and coordinate freelance linguists and translation agencies Negotiate rates, manage purchase orders and monitor vendor performance against SLAs Quality Assurance Implement QA checks and post-editing guidelines to ensure linguistic and functional quality Co-ordinate linguistic reviews, in-country testing and bug tracking with product and QA teams Qualifications & Requirements: 2–3 years of experience as a Localization Project Manager or in a similar role University graduate (Bachelors degree or equivalent) For male candidates: completion of military service or official exemption (if applicable) Proven experience in the translation and localization industry Strong understanding of: Localization workflows MTPE processes QA/QC practices CAT tools and TMS platforms Ability to manage multiple projects simultaneously under tight deadlines Excellent English communication skills (written and spoken) Strong organizational and problem-solving skills Comfortable working full-time in the US time zone Based in Egypt with a reliable internet connection and remote-work setup Proactive, detail-oriented and comfortabl",
    "first_seen": "2026-11-04T12:53:22Z"
+  },
+  {
+   "id": "englishlanguagelegaltranslators",
+   "title": "English-language legal translators",
+   "org": "CJEU - Court of Justice of the European Union",
+   "source": "Impactpool",
+   "feed": "Impactpool",
+   "url": "https://www.impactpool.org/jobs/1244420",
+   "location": "Remote | Luxembourg",
+   "remote": true,
+   "egypt": false,
+   "intl": true,
+   "deadline": null,
+   "posted": null,
+   "score": 65,
+   "reasons": [
+    "Translation / language role",
+    "Remote / home-based",
+    "Senior level"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": true,
+   "facts": {
+    "contract": "Contract"
+   },
+   "apply_email": "",
+   "snippet": "English-language legal translators CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international AD-7, Administrator - Open to citizens of an EU country level Speaks English, French First degree (Bachelor level) or higher Apply Summary by Impactpool The Court of Justice of the European Union is seeking English-language legal translators to support its Translation Unit in Luxembourg",
+   "details": "English-language legal translators CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international AD-7, Administrator - Open to citizens of an EU country level Speaks English, French First degree (Bachelor level) or higher Apply Summary by Impactpool The Court of Justice of the European Union is seeking English-language legal translators to support its Translation Unit in Luxembourg. The role involves translating the Court's judgments, Opinions of the Advocates General, and other legal documents into English. Candidates must meet specific legal education requirements and possess strong language skills. The position offers a multicultural work environment and flexible working conditions. Candidate Requirements: Degree in law or equivalent Perfect command of English Thorough knowledge of French Satisfactory knowledge of a third EU language Interest in legal translation The essentials Location : Luxembourg Grade : AD 7 Contract type : Temporary Agent The Court of Justice of the European Union regularly seeks to recruit English-language legal translators to assist with the increasing workload of its English-language Translation Unit in Luxembourg. The work of the unit consists in the translation into English of the Court's judgments and the Opinions of the Advocates General for publication in the European Court Reports, and of requests from national courts for preliminary rulings and other documents required for procedural purposes. To be eligible to perform these demanding duties, applicants must satisfy, in addition to the general conditions common to all the institutions, the following minimum requirements : Have successfully completed a suitable course in law (i.e. hold a degree in law or its equivalent awarded in Ireland or have quali",
+   "first_seen": "2026-11-03T22:17:21Z"
+  },
+  {
+   "id": "nationalprojectcoordinatornoa",
+   "title": "National Project Coordinator - NOA",
+   "org": "ILO - International Labour Organization",
+   "source": "Impactpool",
+   "feed": "Impactpool",
+   "url": "https://www.impactpool.org/jobs/1251471",
+   "location": "Cairo",
+   "remote": false,
+   "egypt": true,
+   "intl": true,
+   "deadline": "2027-01-02T00:00:00Z",
+   "posted": null,
+   "score": 62,
+   "reasons": [
+    "Mentions translation",
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": false,
+   "facts": {
+    "years": 2
+   },
+   "apply_email": "ilojobs@ilo.org",
+   "snippet": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (17 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles ",
+   "details": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (17 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles and rights at work in Egypt's cotton and tomato supply chains. This role involves close collaboration with various stakeholders, including government entities, employers, and workers' organizations. The coordinator will be responsible for project planning, monitoring, and reporting, ensuring that project outputs are delivered on time and within budget. The position requires strong analytical skills and the ability to communicate effectively in both Arabic and English. Candidate Requirements: First level university degree in relevant field At least 2 years of project management experience Experience with ILO or UN system preferred Knowledge of corporate social responsibility and human rights Excellent Arabic and good English skills Strong analytical and communication skills Proficient in Microsoft Office applications National Project Coordinator - NOA Grade: NOA Vacancy no.: CAIRO/DC/NO/2026/06 Publication date: 4 December 2026 Application dea dline (midnight Cairo local time): 2 January 2027 Job ID: 13965 Department: RO-Africa Organization Unit: DWT/CO-Cairo Location: Cairo Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in development cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In o",
+   "first_seen": "2026-12-05T14:09:31Z"
   },
   {
    "id": "volunteerlegalcaseworkerihaverights",
@@ -653,34 +749,67 @@
    "first_seen": "2026-12-09T18:46:41Z"
   },
   {
-   "id": "socialmediacontentcreator",
-   "title": "Social Media Content Creator",
-   "org": "CJEU - Court of Justice of the European Union",
+   "id": "casecoordinationcaseworker",
+   "title": "Case Coordination Caseworker",
+   "org": "IRC - International Rescue Committee",
    "source": "Impactpool",
    "feed": "Impactpool",
-   "url": "https://www.impactpool.org/jobs/1248692",
-   "location": "Remote | Luxembourg",
+   "url": "https://www.impactpool.org/jobs/1253404",
+   "location": "Remote",
    "remote": true,
    "egypt": false,
    "intl": true,
-   "deadline": "2026-12-16T00:00:00Z",
+   "deadline": null,
    "posted": null,
-   "score": 52,
+   "score": 55,
    "reasons": [
-    "Mentions translation",
     "Remote / home-based"
    ],
    "langs": [
+    "Arabic",
     "French"
    ],
    "role": false,
    "facts": {
-    "contract": "Consultancy"
+    "years": 3,
+    "pay": "$20.97/hr"
    },
    "apply_email": "",
-   "snippet": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 Closing soon Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role i",
-   "details": "Social Media Content Creator CJEU - Court of Justice of the European Union Remote | Luxembourg Both national and international FG IV, Function Group 4, Contract Agent level Speaks English, French Application deadline: December 16, 2026 Closing soon Apply Summary by Impactpool The Court of Justice of the European Union (CJEU) is seeking a social media content creator to join its Communications Directorate. This role involves producing creative content for social media, managing daily posts, and collaborating with various teams to ensure consistent messaging. The ideal candidate will participate in covering institutional projects and events on digital platforms. The position offers a multicultural environment and flexible working conditions. Candidate Requirements: EU national Post-secondary education (3 years) Thorough knowledge of one EU language Satisfactory knowledge of another EU language Diploma in communication (desirable) Experience in audiovisual production (desirable) Experience in legal or EU institutions (desirable) Skills in creative writing Experience in social media communication The essentials Location : Luxembourg Deadline : 16/12/2026 Grade : FG IV Contract type : Contract Agent The Court’s mission The Court of Justice of the European Union (CJEU) lies at the heart of European justice. As the judicial authority of the Union, it works in close collaboration with national jurisdictions of the Member States to ensure the consistent interpretation and application of the EU Treaties and law. As an employer, the CJEU strives for excellence and values multilingualism, inclusiveness, diversity, and collaboration. Who will be your team? The Communications Directorate, within the Directorate-General for Information, is responsible for the internal and external com",
-   "first_seen": "2026-11-19T14:16:15Z"
+   "snippet": "Case Coordination Caseworker IRC - International Rescue Committee Remote | Phoenix AZ International Mid level Speaks Arabic, English, French, Kinyarwanda, Swahili, Spanish First degree (Bachelor level) or higher Apply Summary by Impactpool The Case Coordination Caseworker at the International Rescue Committee (IRC) provides trauma-informed services to refugees and ORR-eligible immigrants, facilitating their successfu",
+   "details": "Case Coordination Caseworker IRC - International Rescue Committee Remote | Phoenix AZ International Mid level Speaks Arabic, English, French, Kinyarwanda, Swahili, Spanish First degree (Bachelor level) or higher Apply Summary by Impactpool The Case Coordination Caseworker at the International Rescue Committee (IRC) provides trauma-informed services to refugees and ORR-eligible immigrants, facilitating their successful resettlement and long-term self-sufficiency. This role involves managing a team of caseworkers, ensuring compliance with program standards, and collaborating with community partners to connect clients with necessary resources. The position requires a combination of direct client support and oversight of casework services, fostering an inclusive environment for both staff and clients. Candidates should be solutions-driven and passionate about making a positive impact in the lives of vulnerable populations. Candidate Requirements: Bachelor’s degree in social work or related field At least 3 years of case management experience Experience supervising or leading teams Strong leadership and team management skills Excellent relationship-building abilities Proficient in Microsoft Office applications Ability to work effectively in a multicultural environment Proficiency in English; bilingual ability preferred Valid driver’s license and access to reliable transportation The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries an",
+   "first_seen": "2026-12-16T15:53:57Z"
+  },
+  {
+   "id": "socialmediaspecialistunfpaunitednationspo",
+   "title": "Social Media Specialist",
+   "org": "UNFPA - United Nations Population Fund",
+   "source": "Impactpool",
+   "feed": "Impactpool",
+   "url": "https://www.impactpool.org/jobs/1253366",
+   "location": "Remote | New York City",
+   "remote": true,
+   "egypt": false,
+   "intl": true,
+   "deadline": "2027-01-10T00:00:00Z",
+   "posted": null,
+   "score": 52,
+   "reasons": [
+    "Remote / home-based",
+    "Asks 5+ years"
+   ],
+   "langs": [
+    "Arabic",
+    "French"
+   ],
+   "role": false,
+   "facts": {
+    "years": 5,
+    "contract": "Consultancy"
+   },
+   "apply_email": "social@unfpa.org",
+   "snippet": "Social Media Specialist UNFPA - United Nations Population Fund Remote | New York City International Individual Consultancy level Speaks Arabic, English, French, Spanish Advanced degree (Masters level) or higher Application deadline: January 10, 2027 (25 days) Apply Summary by Impactpool The United Nations Population Fund (UNFPA) is seeking a Social Media Specialist Consultant to support its global social media strate",
+   "details": "Social Media Specialist UNFPA - United Nations Population Fund Remote | New York City International Individual Consultancy level Speaks Arabic, English, French, Spanish Advanced degree (Masters level) or higher Application deadline: January 10, 2027 (25 days) Apply Summary by Impactpool The United Nations Population Fund (UNFPA) is seeking a Social Media Specialist Consultant to support its global social media strategy. The consultant will be responsible for content creation, coordination, and execution of social media activities aimed at engaging diverse audiences. Key responsibilities include monitoring trends, producing multimedia content, and managing the editorial calendar. The role requires collaboration with various teams to enhance UNFPA's visibility and address reputational risks. Candidate Requirements: Advanced degree in journalism, communications, or related field Minimum 5 years of relevant social media experience Experience in creative visual storytelling Proficiency in major social media platforms Strong organizational and project coordination skills Fluency in English with strong copywriting skills Job description 1. Background and Purpose of Consultancy UNFPA is the lead UN agency for delivering a world where every pregnancy is wanted, every childbirth is safe, and every young person's potential is fulfilled. UNFPA’s strategic plan aims for three transformative results: to end preventable maternal deaths; end unmet need for family planning; and end gender-based violence and harmful practices. Located within the Digital Team in the Media and Communications Branch and reporting directly to the Head of Digital Communications, the Social Media Specialist Consultant will support the execution of the day-to-day social media strategy for UNFPA’s global social ",
+   "first_seen": "2026-12-16T15:53:57Z"
   },
   {
    "id": "associatedurablesolutionsofficer",
@@ -708,67 +837,9 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "Associate Durable Solutions Officer UNHCR - United Nations High Commissioner for Refugees Cairo International IICA-1, International Individual Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 19, 2026 (5 days) Apply Summary by Impactpool The Associate Durable Solutions Officer will focus on implementing durable solutions for forcibly displaced a",
-   "details": "Associate Durable Solutions Officer UNHCR - United Nations High Commissioner for Refugees Cairo International IICA-1, International Individual Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 19, 2026 (5 days) Apply Summary by Impactpool The Associate Durable Solutions Officer will focus on implementing durable solutions for forcibly displaced and stateless persons. This role involves coordinating with various stakeholders, including government and NGOs, to promote voluntary repatriation, local integration, and resettlement. The officer will assess the needs of displaced individuals, monitor the implementation of strategies, and draft reports based on analysis of trends and statistics. The position requires strong knowledge of international refugee law and the ability to engage with diverse partners to enhance UNHCR's interventions. Candidate Requirements: Experience in UNHCR durable solutions programming Strong understanding of international refugee law Experience working with government and NGOs Proven ability in drafting reports and operational guidance Fluency in Arabic Experience supervising teams Familiarity with UNHCR policies and procedures Deadline for Applications December 19, 2026 Hardship Level (not applicable for home-based) A (least hardship) Family Type (not applicable for home-based) Family Staff Member / Affiliate Type UNOPS IICA1 Target Start Date 2027-02-01 Terms of Reference The candidate should possess demonstrated experience in UNHCR durable solutions programming within refugee and displacement contexts, including resettlement, voluntary repatriation and return, and related protection activities. The candidate should have a strong understanding of international refugee law and",
+   "snippet": "Associate Durable Solutions Officer UNHCR - United Nations High Commissioner for Refugees Cairo International IICA-1, International Individual Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 19, 2026 Closing soon Apply Summary by Impactpool The Associate Durable Solutions Officer will focus on implementing durable solutions for forcibly displac",
+   "details": "Associate Durable Solutions Officer UNHCR - United Nations High Commissioner for Refugees Cairo International IICA-1, International Individual Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 19, 2026 Closing soon Apply Summary by Impactpool The Associate Durable Solutions Officer will focus on implementing durable solutions for forcibly displaced and stateless persons. This role involves coordinating with various stakeholders, including government and NGOs, to promote voluntary repatriation, local integration, and resettlement. The officer will assess the needs of displaced individuals, monitor the implementation of strategies, and draft reports based on analysis of trends and statistics. The position requires strong knowledge of international refugee law and the ability to engage with diverse partners to enhance UNHCR's interventions. Candidate Requirements: Experience in UNHCR durable solutions programming Strong understanding of international refugee law Experience working with government and NGOs Proven ability in drafting reports and operational guidance Fluency in Arabic Experience supervising teams Familiarity with UNHCR policies and procedures Deadline for Applications December 19, 2026 Hardship Level (not applicable for home-based) A (least hardship) Family Type (not applicable for home-based) Family Staff Member / Affiliate Type UNOPS IICA1 Target Start Date 2027-02-01 Terms of Reference The candidate should possess demonstrated experience in UNHCR durable solutions programming within refugee and displacement contexts, including resettlement, voluntary repatriation and return, and related protection activities. The candidate should have a strong understanding of international refugee law",
    "first_seen": "2026-12-13T19:49:45Z"
-  },
-  {
-   "id": "reintegrationassociateiominternationalorga",
-   "title": "Reintegration Associate",
-   "org": "IOM - International Organization for Migration",
-   "source": "Impactpool",
-   "feed": "Impactpool",
-   "url": "https://www.impactpool.org/jobs/1252941",
-   "location": "Cairo",
-   "remote": false,
-   "egypt": true,
-   "intl": true,
-   "deadline": "2026-12-28T00:00:00Z",
-   "posted": null,
-   "score": 50,
-   "reasons": [
-    "Based in Egypt"
-   ],
-   "langs": [
-    "Arabic"
-   ],
-   "role": false,
-   "facts": {
-    "years": 2
-   },
-   "apply_email": "",
-   "snippet": "Reintegration Associate IOM - International Organization for Migration Cairo National GS-5, General Service - No need for Higher Education - Locally recruited position level Speaks Arabic, Chinese (Mandarin), English, French, Russian, Spanish First degree (Bachelor level) or higher Application deadline: December 28, 2026 (14 days) Apply Summary by Impactpool The G-5 Reintegration Associate will support the MPRR-NA Pr",
-   "details": "Reintegration Associate IOM - International Organization for Migration Cairo National GS-5, General Service - No need for Higher Education - Locally recruited position level Speaks Arabic, Chinese (Mandarin), English, French, Russian, Spanish First degree (Bachelor level) or higher Application deadline: December 28, 2026 (14 days) Apply Summary by Impactpool The G-5 Reintegration Associate will support the MPRR-NA Protection Division by managing reintegration activities for Egyptian returnees. Responsibilities include providing advice on case inquiries, assisting with the AVRR program, and ensuring compliance with data management protocols. The role involves liaising with governmental authorities and NGOs, conducting needs assessments, and supporting community reintegration efforts. The incumbent will also prepare monitoring reports and assist in the development of Standard Operating Procedures. Candidate Requirements: Bachelor’s degree in relevant field or equivalent experience Two years of relevant professional experience Experience with migrants and vulnerable groups Operational experience in data collection and monitoring Strong communication skills Proficiency in English and Arabic Job Description **This position is subject to funding availability. ** Under the direct supervision of the Senior Programme Assistant and overall supervision of the Programme Manager, the incumbent will support the MPRR-NA Protection Division and will be responsible for the following activities and tasks. Responsibilities Serve as a focal point for all reintegration activities relating to the Egyptian returnees, provide advice and feedback to sending missions on case-related inquiries, including conditions in the country or availability of services, and ensure compliance in MiMOSA. Provi",
-   "first_seen": "2026-12-14T22:14:59Z"
-  },
-  {
-   "id": "nationalprojectcoordinatornoa",
-   "title": "National Project Coordinator - NOA",
-   "org": "ILO - International Labour Organization",
-   "source": "Impactpool",
-   "feed": "Impactpool",
-   "url": "https://www.impactpool.org/jobs/1251471",
-   "location": "Cairo",
-   "remote": false,
-   "egypt": true,
-   "intl": true,
-   "deadline": "2027-01-02T00:00:00Z",
-   "posted": null,
-   "score": 50,
-   "reasons": [
-    "Based in Egypt"
-   ],
-   "langs": [
-    "Arabic"
-   ],
-   "role": false,
-   "facts": {
-    "years": 2
-   },
-   "apply_email": "ilojobs@ilo.org",
-   "snippet": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (19 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles ",
-   "details": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (19 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles and rights at work in Egypt's cotton and tomato supply chains. This role involves close collaboration with various stakeholders, including government entities, employers, and workers' organizations. The coordinator will be responsible for project planning, monitoring, and reporting, ensuring that project outputs are delivered on time and within budget. The position requires strong analytical skills and the ability to communicate effectively in both Arabic and English. Candidate Requirements: First level university degree in relevant field At least 2 years of project management experience Experience with ILO or UN system preferred Knowledge of corporate social responsibility and human rights Excellent Arabic and good English skills Strong analytical and communication skills Proficient in Microsoft Office applications National Project Coordinator - NOA Grade: NOA Vacancy no.: CAIRO/DC/NO/2026/06 Publication date: 4 December 2026 Application dea dline (midnight Cairo local time): 2 January 2027 Job ID: 13965 Department: RO-Africa Organization Unit: DWT/CO-Cairo Location: Cairo Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in development cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In o",
-   "first_seen": "2026-12-05T14:09:31Z"
   },
   {
    "id": "nationalcommunicationconsultant",
@@ -796,9 +867,40 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (21 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planni",
-   "details": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (21 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planning, monitoring, and reporting, as well as communication and outreach activities to enhance project visibility. The consultant will coordinate stakeholder engagement and organize outreach events to promote sustainable industrial practices. The position requires collaboration with various stakeholders to facilitate informed decision-making and technology adoption. Candidate Requirements: Advanced university degree in communication or related field 3 years of experience in communication and advocacy Experience in media or journalism Proficiency in Microsoft Office and bilingual communication Strong writing and organizational skills Fluency in Arabic and English ​Requisition ID: 8375 Grade: ISA-NOB Country: Egypt Duty Station: Cairo Category: National Consultant Type of Job Posting: Internal and External Employment Type: NonStaff-Regular Contract Duration: 6 months Application deadline: 04-Jan-2027, 11:59 PM (Vienna, Austria time) Vacancy Announcement TEMPORARY APPOINTMENT OF PROJECT PERSONNEL Only nationals or permanent residents of the country of the duty station are considered eligible. UNIDO is fully committed to achieving and maintaining workforce gender parity and to fostering an open, accessible, inclusive and respectful workplace that values diversity, equal opportunity and a healthy work-life balance. UNIDO, therefore, welcomes and encourages applicatio",
+   "snippet": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (19 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planni",
+   "details": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (19 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planning, monitoring, and reporting, as well as communication and outreach activities to enhance project visibility. The consultant will coordinate stakeholder engagement and organize outreach events to promote sustainable industrial practices. The position requires collaboration with various stakeholders to facilitate informed decision-making and technology adoption. Candidate Requirements: Advanced university degree in communication or related field 3 years of experience in communication and advocacy Experience in media or journalism Proficiency in Microsoft Office and bilingual communication Strong writing and organizational skills Fluency in Arabic and English ​Requisition ID: 8375 Grade: ISA-NOB Country: Egypt Duty Station: Cairo Category: National Consultant Type of Job Posting: Internal and External Employment Type: NonStaff-Regular Contract Duration: 6 months Application deadline: 04-Jan-2027, 11:59 PM (Vienna, Austria time) Vacancy Announcement TEMPORARY APPOINTMENT OF PROJECT PERSONNEL Only nationals or permanent residents of the country of the duty station are considered eligible. UNIDO is fully committed to achieving and maintaining workforce gender parity and to fostering an open, accessible, inclusive and respectful workplace that values diversity, equal opportunity and a healthy work-life balance. UNIDO, therefore, welcomes and encourages applicatio",
    "first_seen": "2026-12-05T14:09:31Z"
+  },
+  {
+   "id": "communicationsofficerprospectspartnership",
+   "title": "Communications Officer (PROSPECTS Partnership)",
+   "org": "UNHCR - United Nations High Commissioner for Refugees",
+   "source": "Impactpool",
+   "feed": "Impactpool",
+   "url": "https://www.impactpool.org/jobs/1253217",
+   "location": "Remote | Geneva",
+   "remote": true,
+   "egypt": false,
+   "intl": true,
+   "deadline": "2026-12-22T00:00:00Z",
+   "posted": null,
+   "score": 49,
+   "reasons": [
+    "Mentions translation",
+    "Remote / home-based",
+    "Asks 5+ years"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": false,
+   "facts": {
+    "years": 6
+   },
+   "apply_email": "",
+   "snippet": "Communications Officer (PROSPECTS Partnership) UNHCR - United Nations High Commissioner for Refugees Remote | Geneva International P-3, International Professional - Internationally recruited position level Speaks Dutch; Flemish, English, French First degree (Bachelor level) or higher Application deadline: December 22, 2026 (6 days) Apply Summary by Impactpool The Communications Officer for the PROSPECTS Partnership a",
+   "details": "Communications Officer (PROSPECTS Partnership) UNHCR - United Nations High Commissioner for Refugees Remote | Geneva International P-3, International Professional - Internationally recruited position level Speaks Dutch; Flemish, English, French First degree (Bachelor level) or higher Application deadline: December 22, 2026 (6 days) Apply Summary by Impactpool The Communications Officer for the PROSPECTS Partnership at UNHCR is responsible for leading strategic communications efforts to demonstrate the impact of humanitarian-development collaboration for refugees and host communities. This role involves developing and implementing communication strategies, creating compelling content, and engaging with key stakeholders to enhance donor visibility and engagement. The officer will work closely with various UNHCR divisions and partner agencies to ensure effective communication of results and lessons learned. The position requires strong writing, editing, and multimedia production skills, along with the ability to coordinate across organizational boundaries. Candidate Requirements: Undergraduate degree in relevant field 6 years relevant experience with Undergraduate degree Experience in journalism and/or communications Strong writing and editing skills Experience developing multimedia communications products Ability to build effective working relationships Knowledge of forced displacement and refugee protection Fluency in English Deadline for Applications December 22, 2026 Remote Yes Grade PR3 Staff Member / Affiliate Type Professional Reason Temporary > Temporary Assignment/ Appointment Hardship Level H (no hardship) Family Type Family Residential location (if applicable) Target Start Date 2027-01-04 Target End Date 2027-12-31 Standard Job Description Communications Officer",
+   "first_seen": "2026-12-16T15:53:57Z"
   },
   {
    "id": "researchassociatefeedsysteminnovation",
@@ -854,6 +956,93 @@
    "snippet": "**THE ORGANISATION** Plan International is an independent development and humanitarian organisation/charity/non-profit that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partne",
    "details": "**THE ORGANISATION** Plan International is an independent development and humanitarian organisation/charity/non-profit that advances children’s rights and equality for girls. We believe in the power and potential of every child but know this is often suppressed by poverty, violence, exclusion and discrimination. And it is girls who are most affected. Working together with children, young people, supporters and partners, we strive for a just world, tackling the root causes of the challenges girls and vulnerable children face. We support children’s rights from birth until they reach adulthood and we enable children to prepare for and respond to crises and adversity. We drive changes in practice and policy at local, national and global levels using our reach, experience and knowledge. For over 85 years, we have rallied other determined optimists to transform the lives of all children in more than 80 countries. We won’t stop until we are all equal. Plan started working in Egypt in 1981 and has a presence in ten of the 27 governorates in which the country including Greater Cairo, Alexandria, Giza, Beheira, Kalyoubia, Damietta, Qena, Assuit and Sohag. Plan international Egypt implements programmes designed to enable communities to improve the lives of the most marginalized children and their families. Plan Egypt’s Country Strategy focuses on five strategic objectives. Through a five-interconnected, gender transformative and context-fit country objectives, PIE intends along with the various stakeholders at all levels to continue delivering positive and transformative changes so that **“Children, especially girls, and young people grow up in an enabling environment, realizing their rights and contributing in both development and humanitarian settings as active agents of change”",
    "first_seen": "2026-12-09T18:46:41Z"
+  },
+  {
+   "id": "supportservicescoordinatoregypt",
+   "title": "Support Services Coordinator - Egypt",
+   "org": "Terre des hommes",
+   "source": "ReliefWeb",
+   "feed": "ReliefWeb",
+   "url": "https://reliefweb.int/node/4242849",
+   "location": "Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": true,
+   "deadline": "2027-01-14T00:00:00Z",
+   "posted": "2026-12-15T15:28:23Z",
+   "score": 45,
+   "reasons": [
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": false,
+   "facts": {},
+   "apply_email": "",
+   "snippet": "**Position Start Date:** 01/02/2027 **Duration:** 06 months **Location:** Cairo – Egypt **Status: Unaccompanied** **Terre des hommes does not set closing dates for this position; recruitment is on-going until the position is filled.** **Tdh:** The Terre des hommes Foundation (Tdh), with headquarters in Lausanne and an office in Zurich, is the leading Swiss child rights organisation with more than 2000 employees world",
+   "details": "**Position Start Date:** 01/02/2027 **Duration:** 06 months **Location:** Cairo – Egypt **Status: Unaccompanied** **Terre des hommes does not set closing dates for this position; recruitment is on-going until the position is filled.** **Tdh:** The Terre des hommes Foundation (Tdh), with headquarters in Lausanne and an office in Zurich, is the leading Swiss child rights organisation with more than 2000 employees worldwide. We stand together with children to uphold their rights, protect their lives and improve their well-being. We achieve this through innovative programmes focused on health, migration and access to justice, specially designed to have a positive and sustainable impact. **Context:** Founded in 1960, Terre des hommes Lausanne (Tdh) is Switzerland’s largest children’s rights organisation. It works in humanitarian and development settings in around 30 countries to improve the lives of children and young people, especially those most at risk. In the Middle East and North Africa (MENA) region, Tdh works directly in Afghanistan, Egypt, Iraq, Jordan, Lebanon, Palestine and Syria. Tdh has worked in Egypt since 1983, supporting refugees, migrants and vulnerable host communities with funding from institutional donors including UNHCR, the Swiss Agency for Development and Cooperation (SDC) and the Netherlands. In 2026, donor audits, verifications and internal reviews identified significant weaknesses in financial management, internal controls, the compliance of contractual arrangements with Egyptian law, and record-keeping. Tdh adopted urgent corrective measures and began changing how part of its programme is implemented. A consolidated audit recovery plan will follow the conclusion of the ongoing audits. During the six-month assignment, the Country Office will maintai",
+   "first_seen": "2026-12-16T15:53:57Z"
+  },
+  {
+   "id": "caseworkerircinternationalresc",
+   "title": "Caseworker",
+   "org": "IRC - International Rescue Committee",
+   "source": "Impactpool",
+   "feed": "Impactpool",
+   "url": "https://www.impactpool.org/jobs/1245190",
+   "location": "Remote | Missoula",
+   "remote": true,
+   "egypt": false,
+   "intl": true,
+   "deadline": "2027-09-30T00:00:00Z",
+   "posted": null,
+   "score": 45,
+   "reasons": [
+    "Remote / home-based"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": false,
+   "facts": {
+    "years": 1,
+    "pay": "$23.91-$25.92/hr"
+   },
+   "apply_email": "",
+   "snippet": "Caseworker IRC - International Rescue Committee Remote | Missoula International Junior level Speaks Arabic, English, Pushto; Pashto, Swahili, Spanish First degree (Bachelor level) or higher Application deadline: September 30, 2027 (10 months) Apply Summary by Impactpool The Caseworker at the International Rescue Committee (IRC) will support vulnerable refugees and asylees by providing strengths-based, client-centered",
+   "details": "Caseworker IRC - International Rescue Committee Remote | Missoula International Junior level Speaks Arabic, English, Pushto; Pashto, Swahili, Spanish First degree (Bachelor level) or higher Application deadline: September 30, 2027 (10 months) Apply Summary by Impactpool The Caseworker at the International Rescue Committee (IRC) will support vulnerable refugees and asylees by providing strengths-based, client-centered case management. This role involves assessing client eligibility, developing individualized service plans, and assisting clients in navigating social service systems. The Caseworker will also maintain documentation, conduct community outreach, and respond to client crises. The position requires strong relationship-building skills and the ability to work effectively in a multi-cultural environment. Candidate Requirements: Bachelor’s degree in social work, public health, or related field preferred 1-2 years of case management experience with similar populations required Strong relationship building and networking skills Effective communication in a multi-cultural environment Self-starter with problem-solving skills Attention to detail and accuracy Fluent in English; proficiency in Pashto, Dari, Arabic, Swahili, Spanish preferred Proficient in Microsoft Office applications Valid driver’s license and access to a personal vehicle The International Rescue Committee (IRC) responds to the world's worst humanitarian crises, helping to restore health, safety, education, economic wellbeing, and power to people devastated by conflict and disaster. Founded in 1933 at the call of Albert Einstein, the IRC is one of the world's largest international humanitarian non-governmental organizations (INGO), at work in more than 40 countries and 29 U.S. cities helping people to su",
+   "first_seen": "2026-11-04T15:13:52Z"
+  },
+  {
+   "id": "vacancynoticesecretaryadminsectionlocalagentgroup3",
+   "title": "Vacancy Notice: Secretary (Admin Section - Local Agent, Group 3)",
+   "org": "EEAS - European External Action Service",
+   "source": "Impactpool",
+   "feed": "Impactpool",
+   "url": "https://www.impactpool.org/jobs/1253605",
+   "location": "Cairo",
+   "remote": false,
+   "egypt": true,
+   "intl": true,
+   "deadline": null,
+   "posted": null,
+   "score": 45,
+   "reasons": [
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": false,
+   "facts": {
+    "years": 3,
+    "contract": "Contract"
+   },
+   "apply_email": "",
+   "snippet": "Vacancy Notice: Secretary (Admin Section - Local Agent, Group 3) EEAS - European External Action Service Cairo National Local Agent Group 3 level Speaks Arabic, English Secondary school or higher Apply Summary by Impactpool The European Union Delegation to Egypt is seeking a Secretary (Local Agent Group 3) for a fixed-term contract of 2 years, with potential for renewal. The role involves providing administrative sup",
+   "details": "Vacancy Notice: Secretary (Admin Section - Local Agent, Group 3) EEAS - European External Action Service Cairo National Local Agent Group 3 level Speaks Arabic, English Secondary school or higher Apply Summary by Impactpool The European Union Delegation to Egypt is seeking a Secretary (Local Agent Group 3) for a fixed-term contract of 2 years, with potential for renewal. The role involves providing administrative support in areas such as accounting, logistics, and human resource management. The successful candidate will assist in staff recruitment, payroll preparation, office management, and procurement procedures. Candidates must have a high school degree, at least 3 years of relevant experience, and proficiency in English and Arabic. Candidate Requirements: High School Degree or equivalent Minimum 3 years of experience as Secretary Excellent knowledge of English and Arabic (C2 level) Excellent computer skills and knowledge of office software Right to residence and work in Egypt Contract type: Local Agent Who we are The European Union (EU) is an economic and political partnership between 27 European countries. It plays an important role in international affairs through diplomacy, trade, development aid and working with global organizations. Abroad, the European Union is represented through more than 140 diplomatic representations, known also as EU Delegations, which have a similar function to those of an embassy. The EU Delegation to the Arab Republic of Egypt, Cairo works in close coordination with the Embassies and Consulates of the 27 EU Member States. We are a fully-fledged diplomatic mission and represent the European Union in dealings with the Egyptian government in areas that are part of the EU’s remit. What we offer A post of Secretary (Local Agent Group 3 - Re",
+   "first_seen": "2026-11-03T22:17:21Z"
   }
  ],
  "seen": {
@@ -1136,14 +1325,18 @@
   "freelancetranslatorslinguistsenglishintoarabiciqvia": "2026-12-16T00:59:53Z",
   "remotekoreanenglishinterpreterflexiblefreelancehourstonguepoint": "2026-12-16T00:59:53Z",
   "remotekoreanvriopiinterpretermedicallegalbiglanguagesolutions": "2026-12-16T00:59:53Z",
-  "internationalconsultantcommunicationsandwebsitefrenchtranslator": "2026-12-16T00:59:53Z"
+  "internationalconsultantcommunicationsandwebsitefrenchtranslator": "2026-12-16T00:59:53Z",
+  "casecoordinationcaseworker": "2026-12-16T15:53:57Z",
+  "socialmediaspecialistunfpaunitednationspo": "2026-12-16T15:53:57Z",
+  "communicationsofficerprospectspartnership": "2026-12-16T15:53:57Z",
+  "supportservicescoordinatoregypt": "2026-12-16T15:53:57Z"
  },
  "jsearch": {
   "month": "2026-12",
   "used": 42,
   "last_day": "2026-12-16"
  },
- "quote_index": 41,
+ "quote_index": 42,
  "links": {
   "un-exams": {
    "state": "ok",
@@ -1163,7 +1356,7 @@
   "unicef-alerts": {
    "state": "broken",
    "code": "URLError",
-   "fails": 1
+   "fails": 2
   },
   "wipo-consultants": {
    "state": "ok",
@@ -1242,22 +1435,22 @@
   }
  },
  "health": {
+  "Google Jobs": 0,
   "Remotive": 0,
   "Working Nomads": 0,
   "Jobicy": 0,
   "RemoteOK": 0,
   "Company boards": 0,
+  "Translation agencies": 0,
   "ReliefWeb": 0,
   "Green Climate Fund": 0,
-  "Translation agencies": 0,
   "UN Careers": 0,
-  "UNESCO": 0,
   "CLEAR Global": 0,
-  "Google Jobs": 0,
   "UNDP": 0,
+  "UNESCO": 0,
   "ICRC": 0,
+  "UNHCR, WFP, IMF, Welocalize": 14,
   "Himalayas": 0,
-  "UNHCR, WFP, IMF, Welocalize": 13,
-  "Impactpool": 1
+  "Impactpool": 0
  }
 }
