@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-18T11:06:06Z",
+ "updated": "2026-12-19T10:36:17Z",
  "sources": {
   "Remotive": {
    "ok": true,
    "count": 13
-  },
-  "RemoteOK": {
-   "ok": true,
-   "count": 100
   },
   "Jobicy": {
    "ok": true,
@@ -15,19 +11,23 @@
   },
   "Working Nomads": {
    "ok": true,
-   "count": 43
+   "count": 39
+  },
+  "RemoteOK": {
+   "ok": true,
+   "count": 99
   },
   "Company boards": {
    "ok": true,
-   "count": 179
-  },
-  "Translation agencies": {
-   "ok": true,
-   "count": 181
+   "count": 176
   },
   "ReliefWeb": {
    "ok": true,
-   "count": 1104
+   "count": 1089
+  },
+  "Translation agencies": {
+   "ok": true,
+   "count": 182
   },
   "UNESCO": {
    "ok": true,
@@ -37,17 +37,17 @@
    "ok": true,
    "count": 2
   },
+  "UN Careers": {
+   "ok": true,
+   "count": 473
+  },
   "CLEAR Global": {
    "ok": true,
    "count": 17
   },
-  "UN Careers": {
-   "ok": true,
-   "count": 444
-  },
   "UNDP": {
    "ok": true,
-   "count": 5
+   "count": 6
   },
   "ICRC": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 157
+   "count": 154
   }
  },
  "jobs": [
@@ -104,6 +104,39 @@
    "first_seen": "2026-12-17T11:33:16Z"
   },
   {
+   "id": "parttimearabicenglishinterpretertranslator",
+   "title": "مترجم فوري وتحريري (عربي - إنجليزي) بدوام جزئي | Part-time Arabic-English interpreter / translator",
+   "org": "يوتوبيا موديلز",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://egypt.tanqeeb.com/ar/jobs-in-egypt/all/jobs/021484878.html",
+   "location": "القاهرة",
+   "remote": true,
+   "egypt": true,
+   "intl": false,
+   "deadline": null,
+   "posted": null,
+   "score": 100,
+   "reasons": [
+    "Translation / language role",
+    "Open to Egypt",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "Arabic ↔ English",
+    "contract": "Part-time",
+    "pay": "EGP 100 per hour"
+   },
+   "apply_email": "",
+   "snippet": "We need a reliable Arabic-English interpreter and translator for short, on-call tasks: phone and video interpreting, and written translation of messages, short documents and listings. You work from home within the hours we agree.Hours: 2-3 hours a day, on call, about 10-15 hours a week. We message you ahead with the time slot.Pay: EGP 100 per hour, above the legal minimum hourly wage for part-time work. Paid weekly i",
+   "details": "We need a reliable Arabic-English interpreter and translator for short, on-call tasks: phone and video interpreting, and written translation of messages, short documents and listings. You work from home within the hours we agree.Hours: 2-3 hours a day, on call, about 10-15 hours a week. We message you ahead with the time slot.Pay: EGP 100 per hour, above the legal minimum hourly wage for part-time work. Paid weekly in EGP, by bank transfer, wallet or InstaPay, whichever you prefer. Every hour worked is paid, including the trial.Paid trial: your first week is a paid trial at the same EGP 100 per hour. We both then decide whether to continue.Requirements: fluent Arabic and English, spoken and written; a quiet place, a phone, a headset and a stable internet connection; you answer on time and keep the agreed slot. Interpreting or translation experience is a plus, not required.Contract: a short written agreement in Arabic and English under Egyptian Labour Law 14/2025.How to apply: use Apply on this post, or send your name, phone number and a short note about your English. We call you for a short phone screen in Arabic and English, then offer the paid trial.مترجم فوري وتحريري (عربي ⇄ إنجليزي) بدوام جزئي عند الطلبنبحث عن مترجم فوري ومترجم تحريري موثوق بين العربية والإنجليزية لمهام قصيرة عند الطلب: ترجمة فورية عبر الهاتف والفيديو، وترجمة كتابية للرسائل والمستندات القصيرة والإعلانات. العمل من المنزل وفي مواعيد نتفق عليها مسبقاً.ساعات العمل: من ساعتين إلى ثلاث ساعات يومياً عند الطلب، أي حوالي ١٠ إلى ١٥ ساعة أسبوعياً. نرسل لك الموعد مسبقاً.الأجر: ١٠٠ جنيه مصري (EGP 100) في الساعة، وهو أعلى من الحد الأدنى القانوني لأجر ساعة العمل لبعض الوقت. يُدفع الأجر أسبوعياً بالجنيه المصري عن طريق التحويل البنكي أو المحفظة الإلكترونية أو إنستاباي حسب رغبتك. تحصل على أجر كل ساعة عمل، بما في ذلك ",
+   "first_seen": "2026-12-19T10:36:17Z"
+  },
+  {
    "id": "simultaneousandwrittentranslatorarabicenglishparttimeparttimearabicenglishinterp",
    "title": "Simultaneous and Written Translator (Arabic - English) Part-time | Part-time Arabic-English interpreter / translator",
    "org": "يوتوبيا موديلز",
@@ -135,39 +168,6 @@
    "snippet": "We need a reliable Arabic-English interpreter and translator for short, on-call tasks: phone and video interpreting, and written translation of messages, short documents and listings. You work from home within the hours we agree.Hours: 2-3 hours a day, on call, about 10-15 hours a week. We message you ahead with the time slot.Pay: EGP 100 per hour, above the legal minimum hourly wage for part-time work. Paid weekly i",
    "details": "We need a reliable Arabic-English interpreter and translator for short, on-call tasks: phone and video interpreting, and written translation of messages, short documents and listings. You work from home within the hours we agree.Hours: 2-3 hours a day, on call, about 10-15 hours a week. We message you ahead with the time slot.Pay: EGP 100 per hour, above the legal minimum hourly wage for part-time work. Paid weekly in EGP, by bank transfer, wallet or InstaPay, whichever you prefer. Every hour worked is paid, including the trial.Paid trial: your first week is a paid trial at the same EGP 100 per hour. We both then decide whether to continue.Requirements: fluent Arabic and English, spoken and written; a quiet place, a phone, a headset and a stable internet connection; you answer on time and keep the agreed slot. Interpreting or translation experience is a plus, not required.Contract: a short written agreement in Arabic and English under Egyptian Labour Law 14/2025.How to apply: use Apply on this post, or send your name, phone number and a short note about your English. We call you for a short phone screen in Arabic and English, then offer the paid trial.مترجم فوري وتحريري (عربي ⇄ إنجليزي) بدوام جزئي عند الطلبنبحث عن مترجم فوري ومترجم تحريري موثوق بين العربية والإنجليزية لمهام قصيرة عند الطلب: ترجمة فورية عبر الهاتف والفيديو، وترجمة كتابية للرسائل والمستندات القصيرة والإعلانات. العمل من المنزل وفي مواعيد نتفق عليها مسبقاً.ساعات العمل: من ساعتين إلى ثلاث ساعات يومياً عند الطلب، أي حوالي ١٠ إلى ١٥ ساعة أسبوعياً. نرسل لك الموعد مسبقاً.الأجر: ١٠٠ جنيه مصري (EGP 100) في الساعة، وهو أعلى من الحد الأدنى القانوني لأجر ساعة العمل لبعض الوقت. يُدفع الأجر أسبوعياً بالجنيه المصري عن طريق التحويل البنكي أو المحفظة الإلكترونية أو إنستاباي حسب رغبتك. تحصل على أجر كل ساعة عمل، بما في ذلك ",
    "first_seen": "2026-12-16T00:59:53Z"
-  },
-  {
-   "id": "parttimeoncallinterpretertranslatorarabicenglishcairoegyptutopiamodels",
-   "title": "Part-time on-call interpreter / translator (Arabic-English), Cairo, Egypt",
-   "org": "Utopia Models",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://bebee.com/eg/jobs/part-time-on-call-interpreter-translator-arabic-english-cairo-egypt-utopia-models-cairo--t7xk-990821251",
-   "location": "القاهرة",
-   "remote": true,
-   "egypt": true,
-   "intl": false,
-   "deadline": null,
-   "posted": null,
-   "score": 100,
-   "reasons": [
-    "Translation / language role",
-    "Open to Egypt",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Arabic"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "Arabic ↔ English",
-    "contract": "Part-time",
-    "pay": "EGP 100 per hour"
-   },
-   "apply_email": "",
-   "snippet": "We need a reliable Arabic-English interpreter and translator for short, on-call tasks: phone and video interpreting, and written translation of messages, short documents and listings. You work from home within the hours we agree. Hours: 2-3 hours a day, on call, about 10-15 hours a week. We message you ahead with the time slot. Pay: EGP 100 per hour, above the legal minimum hourly wage for part-time work. Paid weekly",
-   "details": "We need a reliable Arabic-English interpreter and translator for short, on-call tasks: phone and video interpreting, and written translation of messages, short documents and listings. You work from home within the hours we agree. Hours: 2-3 hours a day, on call, about 10-15 hours a week. We message you ahead with the time slot. Pay: EGP 100 per hour, above the legal minimum hourly wage for part-time work. Paid weekly in EGP, by bank transfer, wallet or InstaPay, whichever you prefer. Every hour worked is paid, including the trial. Paid trial: your first week is a paid trial at the same EGP 100 per hour. We both then decide whether to continue. Requirements: fluent Arabic and English, spoken and written; a quiet place, a phone, a headset and a stable internet connection; you answer on time and keep the agreed slot. Interpreting or translation experience is a plus, not required. Contract: a short written agreement in Arabic and English under Egyptian Labour Law 14/2025. How to apply: use Apply on this post, or send your name, phone number and a short note about your English. We call you for a short phone screen in Arabic and English, then offer the paid trial. مترجم فوري وتحريري (عربي ⇄ إنجليزي) بدوام جزئي عند الطلب نبحث عن مترجم فوري ومترجم تحريري موثوق بين العربية والإنجليزية لمهام قصيرة عند الطلب: ترجمة فورية عبر الهاتف والفيديو، وترجمة كتابية للرسائل والمستندات القصيرة والإعلانات. العمل من المنزل وفي مواعيد نتفق عليها مسبقاً. ساعات العمل: من ساعتين إلى ثلاث ساعات يومياً عند الطلب، أي حوالي ١٠ إلى ١٥ ساعة أسبوعياً. نرسل لك الموعد مسبقاً. الأجر: ١٠٠ جنيه مصري (EGP 100) في الساعة، وهو أعلى من الحد الأدنى القانوني لأجر ساعة العمل لبعض الوقت. يُدفع الأجر أسبوعياً بالجنيه المصري عن طريق التحويل البنكي أو المحفظة الإلكترونية أو إنستاباي حسب رغبتك. تحصل على أجر كل ساعة عمل، ب",
-   "first_seen": "2026-12-01T23:40:14Z"
   },
   {
    "id": "freelancetranslatorslinguistsenglishintoarabiciqvia",
@@ -202,18 +202,46 @@
    "first_seen": "2026-12-16T00:59:53Z"
   },
   {
-   "id": "gametranslatorfrenchfranceconsultantjapanbasedgeolancetechnologies",
-   "title": "Game Translator - French (France) Consultant, Japan-based",
-   "org": "Geolance Technologies Inc.",
+   "id": "middleeasttranslatio",
+   "title": "مترجم/ة فوري صيني–عربي (مشروع مؤقت)",
+   "org": "Middle East Translation Academy",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/game-translator-french-france-consultant-japan-based--united-states--e185376f7060507cefeb2b6ad0ba952af",
+   "url": "https://www.wangfuegypt.com/ar/jobs/wf1209-03",
+   "location": "العاصمة الجديدة، الظهير الصحراوى لمحافظة ال, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "deadline": null,
+   "posted": null,
+   "score": 95,
+   "reasons": [
+    "Translation / language role",
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": true,
+   "facts": {},
+   "apply_email": "",
+   "snippet": "الوظيفة: مترجم/ة فوري صيني–عربي (مشروع مؤقت) جهة العمل: Middle East Translation Academy الموقع: العاصمة الإدارية الجديدة / العلمين الجديدة اللغات: الصينية ↔ العربية نمط العمل: عمل مؤقت المهام: ترجمة فورية في الموقع بين الصينية والعربية لمدة 3–4 أسابيع، مع خبرة في الماكينات والمعدات الصناعية، ويُفضَّل حمل كارنيه نقابة المترجمين. طريقة التقديم: اضغط زر «التقديم على الوظيفة» لفتح الإعلان الأصلي على لينكدإن والتقديم لجهة",
+   "details": "الوظيفة: مترجم/ة فوري صيني–عربي (مشروع مؤقت) جهة العمل: Middle East Translation Academy الموقع: العاصمة الإدارية الجديدة / العلمين الجديدة اللغات: الصينية ↔ العربية نمط العمل: عمل مؤقت المهام: ترجمة فورية في الموقع بين الصينية والعربية لمدة 3–4 أسابيع، مع خبرة في الماكينات والمعدات الصناعية، ويُفضَّل حمل كارنيه نقابة المترجمين. طريقة التقديم: اضغط زر «التقديم على الوظيفة» لفتح الإعلان الأصلي على لينكدإن والتقديم لجهة العمل مباشرة. المصدر: لينكدإن. وانغ فو ليست جهة العمل ولا وكالة توظيف. نُشر الإعلان الأصلي في 6 ديسمبر 2026 (جرى التحقق من بقائه مفتوحًا في 9 ديسمبر 2026). المصدر: LinkedIn.",
+   "first_seen": "2026-12-17T11:33:16Z"
+  },
+  {
+   "id": "koreanfreelanceremoteinterpretertonguepoint",
+   "title": "Korean Freelance Remote Interpreter",
+   "org": "Tonguepoint",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.linkedin.com/jobs/view/korean-freelance-remote-interpreter-at-tonguepoint-4502315877",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": "2026-12-16T00:00:00Z",
+   "posted": "2026-12-17T00:00:00Z",
    "score": 95,
    "reasons": [
     "Translation / language role",
@@ -221,16 +249,144 @@
     "Remote / home-based"
    ],
    "langs": [
-    "French"
+    "Korean"
    ],
    "role": true,
    "facts": {
-    "contract": "Consultancy"
+    "contract": "Freelance"
    },
    "apply_email": "",
-   "snippet": "Nex is on a mission to help families rediscover the joy of movement. Created by parents for parents, Nex combines technology and play to deliver fun, social, and interactive experiences powered by natural body motion, encouraging kids and adults to move more, play more, and have fun together. Nex Playground, the company’s award-winning active play system, is purpose-built to get families moving year-round, with safet",
-   "details": "Nex is on a mission to help families rediscover the joy of movement. Created by parents for parents, Nex combines technology and play to deliver fun, social, and interactive experiences powered by natural body motion, encouraging kids and adults to move more, play more, and have fun together. Nex Playground, the company’s award-winning active play system, is purpose-built to get families moving year-round, with safety and privacy as core considerations in its intentional design. It is certified kidSAFE+ COPPA compliant and built to support healthy, active play for all ages and abilities. Nex Playground features a growing library of 50+ experiences, including motion and dance games, fitness and educational experiences, and Nex Originals. Content includes collaborations with partners like Hasbro, Sesame Workshop, and NBCUniversal. Nex has been recognized by Fast Company’s Most Innovative Companies, TIME’s Best Inventions, and Parents’ Best Entertainment System for Families, and has earned Red Dot, IDEA, and Core77 international design awards. We encourage you to explore Have FunandIs Motion Gaming Back?, as they offer a deeper look into our culture, values, and explain how our approach to motion gaming differs from previous generations. Nex employees may be expected to collaborate with colleagues across different time zones. Depending on the role and location, occasional travel may also be required for company events, external meetings, and other business-related activities. Important Notice: To protect yourself from recruitment scams, please note that Nex communicates through official company emails ending in @nex.inc. If you receive a suspicious email or message, please do not respond and report it immediately to us. Engagement overview Nex is engaging an experienced Ga",
-   "first_seen": "2026-12-18T11:06:06Z"
+   "snippet": "Urgently Hiring For: Korean. Job Title: Freelance Remote Interpreter (Korean / English) Location: 100% Remote | Type: Freelance/Independent Contractor | Schedule: Flexible Job Summary We are seeking fluent bilingual speakers to provide Over-the-Phone (OPI) and Video Remote Interpretation (VRI). No prior experience is required—we provide full training. If you have strong language skills and a professional attitude, jo",
+   "details": "Urgently Hiring For: Korean. Job Title: Freelance Remote Interpreter (Korean / English) Location: 100% Remote | Type: Freelance/Independent Contractor | Schedule: Flexible Job Summary We are seeking fluent bilingual speakers to provide Over-the-Phone (OPI) and Video Remote Interpretation (VRI). No prior experience is required—we provide full training. If you have strong language skills and a professional attitude, join us to bridge critical communication gaps in moments that matter. Key Responsibilities Provide accurate, real-time consecutive interpretation (English+Korean). Facilitate clear communication in high-stakes settings (e.g., healthcare, legal). Maintain strict confidentiality, neutrality, and professionalism. Manage your own schedule and log in reliably to handle calls. Qualifications & Tech Requirements Language: Native or near-native fluency in English and Korean. Skills: Strong active listening, cultural sensitivity, and emotional resilience. Experience: Beginners welcome; prior interpreting experience is a plus. Workspace: A quiet, distraction-free home environment. Tech Setup: Dedicated computer, high-speed internet (wired preferred for VRI), and a noise-canceling USB headset. What We Offer Ultimate Flexibility: 100% remote work. Choose your own hours (daytime, evening, overnight). Steady Income: Competitive per-minute rates backed by reliable call volume. Growth: Free comprehensive onboarding and ongoing professional training. Referral Program: Refer qualified speakers of our in-demand languages and earn a bonus when your referral is successfully onboarded. To Apply: Ready to begin? Please submit your updated resume highlighting your language proficiency.",
+   "first_seen": "2026-11-22T13:13:03Z"
+  },
+  {
+   "id": "koreantranslatoreditorialreviewermathematicsk12q2amediaservicespriv",
+   "title": "Korean Translator & Editorial Reviewer (Mathematics – K-12)",
+   "org": "Q2A media Services Private limited",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.simplyhired.com/job/v5xYJXik46DuCrL-_j9q_dWldkTylKuUf7e1jxN2eCadSFt65Km_ww",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-11T00:00:00Z",
+   "score": 95,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "Korean"
+   ],
+   "role": true,
+   "facts": {
+    "contract": "Contract",
+    "pay": "$27.42 per hour"
+   },
+   "apply_email": "zoya.ahmed@qbslearning.com",
+   "snippet": "Job Title: Korean Translator & Editorial Reviewer (Mathematics – K-12) Job Summary We are looking for a proficient Korean Translator & Editorial Reviewer with experience in Mathematics content and educational publishing. The candidate will be responsible for translating English K-12 Mathematics learning materials into Korean using DeepL, followed by detailed linguistic, mathematical, and editorial reviews to ensure a",
+   "details": "Job Title: Korean Translator & Editorial Reviewer (Mathematics – K-12) Job Summary We are looking for a proficient Korean Translator & Editorial Reviewer with experience in Mathematics content and educational publishing. The candidate will be responsible for translating English K-12 Mathematics learning materials into Korean using DeepL, followed by detailed linguistic, mathematical, and editorial reviews to ensure accuracy, consistency, and quality across all educational content. Key Responsibilities • Translate English Mathematics content into Korean using DeepL, working with English IDML source files. • Review and edit machine-translated content to ensure linguistic accuracy, readability, and appropriate Korean mathematical terminology. • Validate client-provided glossaries and maintain consistency in terminology, mathematical expressions, and titles throughout the project. • Conduct multiple rounds of editorial reviews of translated PDFs and provide detailed markup corrections. • Review mathematical concepts, instructional text, illustrations, diagrams, and art labels for accuracy and consistency. • Review and validate alt text for all art elements to ensure accessibility and alignment with the content. • Incorporate client feedback and verify that all corrections have been implemented accurately. • Coordinate with the Production team throughout the translation, editorial review, and final approval process. • Ensure all deliverables meet quality standards and project timelines. Required Qualifications & Experience • Native or professional-level proficiency in Korean, with strong English comprehension and translation skills. • Experience in Korean content writing, translation, editing, proofreading, or academic review. • Background in Mathematics, Mathematics teachin",
+   "first_seen": "2026-12-19T10:36:17Z"
+  },
+  {
+   "id": "remotekoreanenglishinterpreterflexiblehourstonguepoint",
+   "title": "Remote Korean/English Interpreter — Flexible Hours",
+   "org": "Tonguepoint",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/remote-korean-english-interpreter-flexible-hours--chicago--e0c8be06e053ea50f01c4735d6d282303",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-09T00:00:00Z",
+   "score": 95,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "Korean"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "Korean ↔ English",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Tonguepoint is seeking freelance remote interpreters for Korean/English. Work from home with 100% remote flexibility; provide OPI and VRI services and enjoy flexible hours. No formal experience required; full training is provided to help you bridge critical communication gaps in moments that matter. You will need a quiet workspace, reliable internet, and a noise-canceling headset for accurate, professional interpreta",
+   "details": "Tonguepoint is seeking freelance remote interpreters for Korean/English. Work from home with 100% remote flexibility; provide OPI and VRI services and enjoy flexible hours. No formal experience required; full training is provided to help you bridge critical communication gaps in moments that matter. You will need a quiet workspace, reliable internet, and a noise-canceling headset for accurate, professional interpretation. Qualifications • Native or near-native fluency in English and Korean. • Beginners welcome; interpreting experience is a plus. • Quiet, distraction-free home workspace required. Responsibilities • Provide accurate, real-time consecutive interpretation (English+Korean). • Facilitate clear communication in high-stakes settings (healthcare, legal). • Maintain confidentiality, neutrality, and professionalism. • Manage your own schedule and log in reliably to handle calls.",
+   "first_seen": "2026-12-19T10:36:17Z"
+  },
+  {
+   "id": "remotekoreanenglishinterpreterflexiblefreelancehourstonguepoint",
+   "title": "Remote Korean-English Interpreter | Flexible Freelance Hours",
+   "org": "Tonguepoint",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/remote-korean-english-interpreter-flexible-freelance-hours--san-jose--e5b84c8b80c44f1f11ceffa0a6575086f",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-11T00:00:00Z",
+   "score": 95,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "Korean"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "Korean ↔ English",
+    "contract": "Freelance"
+   },
+   "apply_email": "",
+   "snippet": "Tonguepoint is hiring U.S.-based Korean-English freelance interpreters to provide over-the-phone and video remote interpretation. Interpreters deliver accurate, real-time consecutive interpretation and help people communicate in high-stakes settings, including healthcare and legal contexts, while maintaining confidentiality, neutrality, and professionalism. The role is 100% remote, with flexible hours and no prior in",
+   "details": "Tonguepoint is hiring U.S.-based Korean-English freelance interpreters to provide over-the-phone and video remote interpretation. Interpreters deliver accurate, real-time consecutive interpretation and help people communicate in high-stakes settings, including healthcare and legal contexts, while maintaining confidentiality, neutrality, and professionalism. The role is 100% remote, with flexible hours and no prior interpreting experience required. Qualifications • Native or near-native fluency in English and Korean. • Physically based in the United States and able to provide proof of U.S. residency. • Strong active listening, cultural sensitivity, and emotional resilience. • A quiet, distraction-free home workspace with a dedicated computer, high-speed internet, and a noise-canceling USB headset. Responsibilities • Provide accurate, real-time consecutive interpretation in English and Korean. • Facilitate clear communication in high-stakes settings such as healthcare and legal contexts. • Maintain strict confidentiality, neutrality, and professionalism. • Manage your own schedule and log in reliably to handle calls.",
+   "first_seen": "2026-12-16T00:59:53Z"
+  },
+  {
+   "id": "remotekoreanenglishinterpreterflexiblehourstrainingtonguepoint",
+   "title": "Remote Korean-English Interpreter | Flexible Hours & Training",
+   "org": "Tonguepoint",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.jobleads.com/us/job/remote-korean-english-interpreter-flexible-hours-training--fullerton--ee6b75db885945fa8825d239463d834d0",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-08T00:00:00Z",
+   "score": 95,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "Korean"
+   ],
+   "role": true,
+   "facts": {
+    "pair": "Korean ↔ English",
+    "contract": "Full-time"
+   },
+   "apply_email": "",
+   "snippet": "Tonguepoint is urgently hiring U.S.-based Korean-English interpreters for freelance remote work. Interpreters provide over-the-phone and video interpretation, helping people communicate in important healthcare, legal, and other high-stakes situations. Beginners are welcome, and no prior experience is required. The role requires native or near-native fluency in both languages, a quiet home workspace, and reliable comp",
+   "details": "Tonguepoint is urgently hiring U.S.-based Korean-English interpreters for freelance remote work. Interpreters provide over-the-phone and video interpretation, helping people communicate in important healthcare, legal, and other high-stakes situations. Beginners are welcome, and no prior experience is required. The role requires native or near-native fluency in both languages, a quiet home workspace, and reliable computer, internet, and headset equipment.",
+   "first_seen": "2026-12-13T19:49:45Z"
   },
   {
    "id": "internationalconsultantcommunicationsandwebsitefrenchtranslator",
@@ -421,198 +577,6 @@
    "first_seen": "2026-12-09T18:46:41Z"
   },
   {
-   "id": "frenchenglishtranslatorconfidentialclientvi",
-   "title": "French <> English Translator",
-   "org": "Confidential client via ProZ.com",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.proz.com/translation-jobs/2285392",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-12-17T15:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "French ↔ English",
-    "contract": "Contract"
-   },
-   "apply_email": "",
-   "snippet": "Services required: Translation Language pairs: English to French, French to English Subject fields: Construction / Civil Engineering Description: Dear Sir/Madam, Lingua Lab is one of the largest translation agencies in Poland. We provide translation services to widely recognised companies, Polish ministries and the most important public bodies of the Republic of Poland and European Union. For a long-term translation ",
-   "details": "Services required: Translation Language pairs: English to French, French to English Subject fields: Construction / Civil Engineering Description: Dear Sir/Madam, Lingua Lab is one of the largest translation agencies in Poland. We provide translation services to widely recognised companies, Polish ministries and the most important public bodies of the Republic of Poland and European Union. For a long-term translation project, we are looking for translators working in the language pair FrenchEnglish, who specialize in translating and MTPE of technical and/or legal texts. If you are interested, please send your application to the e-mail address: [HIDDEN] along with your current resume and suggested rate per source word for human translation and MTPE. Sincerely, Lingua Lab",
-   "first_seen": "2026-12-18T11:06:06Z"
-  },
-  {
-   "id": "englishfrenchinterpretercontactlinksolutions",
-   "title": "English–French Interpreter",
-   "org": "ContactLink Solutions LLC",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.remoterocketship.com/us/company/contactlinksolutions/jobs/english-french-interpreter-united-states-remote/",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-23T00:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "English ↔ French",
-    "years": 3,
-    "contract": "Contract"
-   },
-   "apply_email": "",
-   "snippet": "Job Description: • Facilitate vital communication between French and English speakers. • Process information with speed and precision. • Ensure every message is delivered with professional accuracy. • Bridge language gaps in high-stakes healthcare environments. • Answer calls professionally according to the interpreter’s code of conduct. • Be aware of healthcare and medical vocabulary. • Complete internal professiona",
-   "details": "Job Description: • Facilitate vital communication between French and English speakers. • Process information with speed and precision. • Ensure every message is delivered with professional accuracy. • Bridge language gaps in high-stakes healthcare environments. • Answer calls professionally according to the interpreter’s code of conduct. • Be aware of healthcare and medical vocabulary. • Complete internal professional training. • Communicate and report to the team leader. Requirements: • Full proficiency in both English and French. • 3+ years of interpretation experience is required. • Exceptional listening, memory retention, and note-taking abilities. • Ability to render concepts and meanings accurately, following established protocols without omissions. • Skill in explaining cultural nuances to ensure clear communication. • 90% English proficiency. • Steady wired internet connection. • USB wired headset. • Windows 10 or Mac. • Based on your location, language testing and background check may be required. Benefits: • Work from Home: Enjoy the comfort and safety of your own office. • Stability: Secure a long-term contractor position. • Rapid Start: Immediate availability to begin after a streamlined onboarding. • Reliable Earnings: Guaranteed monthly payments.",
-   "first_seen": "2026-12-18T11:06:06Z"
-  },
-  {
-   "id": "remotefrenchenglishinterpretermakeeveryconversationcountmagik",
-   "title": "Remote French-English Interpreter | Make Every Conversation Count",
-   "org": "Magi-K",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-french-english-interpreter-make-every-conversation-count--united-states--e9aa629b2ca05e1976806a4c6613fe81e",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-28T00:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "French ↔ English",
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Magi-K is hiring French–English Over-the-Phone Interpreters for a freelance contract. In this role, you will provide consecutive, bidirectional interpretation, helping people communicate clearly and accurately during important conversations. The position is 100% remote and includes monthly payment in USD, fast onboarding, and the opportunity to join a supportive, growing international team.",
-   "details": "Magi-K is hiring French–English Over-the-Phone Interpreters for a freelance contract. In this role, you will provide consecutive, bidirectional interpretation, helping people communicate clearly and accurately during important conversations. The position is 100% remote and includes monthly payment in USD, fast onboarding, and the opportunity to join a supportive, growing international team.",
-   "first_seen": "2026-12-06T14:17:09Z"
-  },
-  {
-   "id": "frenchenglishinterpretercontactlinksolutions",
-   "title": "French-English Interpreter",
-   "org": "ContactLink Solutions LLC",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.remoterocketship.com/us/company/contactlinksolutions/jobs/french-english-interpreter-united-states-remote/",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-23T00:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "French ↔ English",
-    "years": 2,
-    "contract": "Contract"
-   },
-   "apply_email": "",
-   "snippet": "Job Description: • Facilitate vital communication between French and English speakers, primarily within healthcare and medical sectors. • Process information quickly and accurately while maintaining a professional environment. • Handle interpretation calls professionally following the interpreter’s code of conduct. • Master healthcare and medical industry-specific vocabulary through provided training. • Collaborate c",
-   "details": "Job Description: • Facilitate vital communication between French and English speakers, primarily within healthcare and medical sectors. • Process information quickly and accurately while maintaining a professional environment. • Handle interpretation calls professionally following the interpreter’s code of conduct. • Master healthcare and medical industry-specific vocabulary through provided training. • Collaborate closely with the Team Leader. • Participate in ongoing quality sessions. Requirements: • Near-native fluency in both English (90%+) and French. • Minimum 2 years of interpretation experience preferred (but we value linguistic talent and potential!). • Excellent listening, retention, and note-taking abilities to ensure 100% accuracy without omissions or additions. • Ability to explain cultural concepts to prevent miscommunication when necessary. • Steady wired internet connection. • USB wired headset. • PC/Laptop with Windows 10 or Mac. • A quiet, secure, and distraction-free workspace. • Language testing and background checks may be required based on location. Benefits: • Fully Remote: Work from the comfort of your home office. • Specialized Training: We provide internal professional training to certify you as a Medical Interpreter. • Stability: Full-time contractor position with immediate availability. • Professional Growth: Monthly payments and a supportive team environment with dedicated Team Leaders. • Ongoing quality sessions and professional development. • Language testing and background checks may be required based on location.",
-   "first_seen": "2026-11-24T15:41:14Z"
-  },
-  {
-   "id": "frenchlanguagetranslatorsinterpreterremoteonlineriver",
-   "title": "French Language Translators/Interpreter- Remote",
-   "org": "Online River",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://talents.vaia.com/companies/online-river/los-angeles/french-language-translators-interpreter-remote-276466119/",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-12-08T00:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "The Interpreter is responsible for facilitating communication for the limited English Proficient (LEP) community and the practitioners that serve them in a variety of settings. This contract position is flexible and an opportunity to expand your interpreting business with access to many sessions/appointments per day. Providing accurate translation of documents involving law enforcement and legal subjects. Transcribe ",
-   "details": "The Interpreter is responsible for facilitating communication for the limited English Proficient (LEP) community and the practitioners that serve them in a variety of settings. This contract position is flexible and an opportunity to expand your interpreting business with access to many sessions/appointments per day. Providing accurate translation of documents involving law enforcement and legal subjects. Transcribe audio files and translate them into target language and communicate fluently in English orally and in writing. Translate in accordance with designated style and quality standards. Translation • Can accurately translate reports/texts in electronic and hardcopy formats that not only contain facts but also some abstract language showing an ability to capture intended implications and many nuances. • Can generally capture geopolitical, regional, ethnic, and cultural elements in text. Word choice and expression generally adhere to target language (TL) norms and means of expression specific to subject field(s) and are strong enough to allow translator to operate successively in that field. Interpretation • Able to interpret accurately. Normally consecutive interpretation is needed, but on rare occasions simultaneous interpretation may be requested. • Has good understanding of one or more regional dialects. Transcription • Reviews audio or internet materials, transcribes with high degree of accuracy and expression. • Must possess excellent English-language written communication skills for preparing reports. • Has good understanding of one or more regional dialects. Gisting/Summarizing • Is able to identify and accurately summarize factual points as well as abstract concepts. • Can triage documentation to isolate pertinent and nuanced info. • Master use of reference",
-   "first_seen": "2026-12-18T11:06:06Z"
-  },
-  {
-   "id": "freelancerfrenchreviewertranslatoreditorgrade1112mathsciencenelsoneducationltd",
-   "title": "Freelancer -French, Reviewer, Translator & Editor - Grade 11 & 12 Math & Science",
-   "org": "Nelson Education LTD",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/freelancer-french-reviewer-translator-editor-grade-11-12-math-science--united-states--e1ca084059a73bcbe5e3c15c7788899a2",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-12-10T00:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "contract": "Freelance"
-   },
-   "apply_email": "",
-   "snippet": "At Nelson, we've been supporting teaching and learning across Canada for more than a century. As Canada's leading K–12 educational publisher and digital learning provider, we work alongside educators to develop trusted, curriculum-aligned resources, digital learning solutions, and assessment tools that meet the evolving needs of classrooms. From our longstanding publishing heritage to innovative platforms like Edwin,",
-   "details": "At Nelson, we've been supporting teaching and learning across Canada for more than a century. As Canada's leading K–12 educational publisher and digital learning provider, we work alongside educators to develop trusted, curriculum-aligned resources, digital learning solutions, and assessment tools that meet the evolving needs of classrooms. From our longstanding publishing heritage to innovative platforms like Edwin, we bring together quality content, technology, and practical support to help educators create equitable, inclusive, and engaging learning experiences for every student. Behind this work is a team of passionate, collaborative, and forward-thinking people who care about making a difference in Canadian education. We're always looking for curious, creative individuals who bring fresh perspectives, embrace new ideas, and want to make a meaningful impact. If that sounds like you, we'd love to hear from you! Let's Create Possible, one learner at a time. About the Role Reporting to the Content Producer (French), Content & Curriculum, as a Translator & Editor (French), you will work closely with all members of the Content & Curriculum team to translate, adapt, and refine high-quality learning content across Mathematics and Science to support French Immersion & Core French students in grade 11-12. Projects are often high-intensity and high-profile, requiring a broad skillset and a willingness to work flexibly and hands-on to deliver accurate, polished solutions to customers within target timelines. This is a freelance, remote opportunity ideal for teachers or curriculum developers with a strong understanding of age-appropriate instruction, inclusive pedagogy, and engaging classroom practices. Key Accountabilities Rapid, Responsive French Content Development and Trans",
-   "first_seen": "2026-12-18T11:06:06Z"
-  },
-  {
    "id": "interpretercjeucourtofjusticeof",
    "title": "Interpreter",
    "org": "CJEU - Court of Justice of the European Union",
@@ -641,134 +605,6 @@
    "first_seen": "2026-12-11T21:51:52Z"
   },
   {
-   "id": "internationalconsultantcommunicationsandwebsitefrenchtranslatoritcinternationalt",
-   "title": "International Consultant: Communications and website French Translator",
-   "org": "ITC - International Trade Centre",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://lensa.com/job-v1/itc-international-trade-centre/remote/consultant-translator/807a8e4b1a292a15f02e17d4dc3b468d",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-12-17T00:00:00Z",
-   "score": 80,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based",
-    "Asks 7+ years"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "English → French",
-    "years": 10,
-    "contract": "Consultancy"
-   },
-   "apply_email": "",
-   "snippet": "International Consultant: Communications and website French Translator ITC - International Trade Centre Remote | Geneva International CON level Speaks English, French First degree (Bachelor level) or higher Application deadline: December 24, 2026 (8 days) Apply Summary by Impactpool The International Trade Centre (ITC) is seeking a French translator for its Communications and Events section for the year 2027. The con",
-   "details": "International Consultant: Communications and website French Translator ITC - International Trade Centre Remote | Geneva International CON level Speaks English, French First degree (Bachelor level) or higher Application deadline: December 24, 2026 (8 days) Apply Summary by Impactpool The International Trade Centre (ITC) is seeking a French translator for its Communications and Events section for the year 2027. The consultant will translate various communications materials from English to French, ensuring timely publication and adherence to ITC's digital communication style. Responsibilities include self-revising translations, using content management systems, and producing SEO-friendly content. The position requires collaboration with the Digital Communications Officer and the website content production team. Candidate Requirements: • Undergraduate degree in translation, languages, or related field • 10 years of translation experience, 5 in digital communications • Experience in editing and revising in French • Proven experience with web-related content production • Ability to translate in a journalistic style • Knowledge of trade-related terms and UN/ITC topics • Excellent knowledge of French, good knowledge of English Result of Service Translation Volume & Turnaround • Translate all assigned website stories, articles, press releases, papers related to the ITC Ministerial conference and other communications materials into French, ready for publication. • Deliver approximately 240,000 words from January to December 2027 (daily word count will vary between a few sentences to 400/600 words) • Workload distributed according to priorities. • Ensures timely publication of all content. • 01 January – 31 December 2027. By 31 December 2027, deliver all assigned translations on t",
-   "first_seen": "2026-12-18T11:06:06Z"
-  },
-  {
-   "id": "volunteerstemmagazineeditorages1422globalvolunteersaccepted",
-   "title": "Volunteer STEM Magazine Editor (Ages 14-22, Global Volunteers Accepted)",
-   "org": "Penrose Magazine",
-   "source": "Impactpool",
-   "feed": "Impactpool",
-   "url": "https://www.impactpool.org/jobs/1252678",
-   "location": "Remote",
-   "remote": true,
-   "egypt": false,
-   "intl": true,
-   "deadline": "2026-12-18T00:00:00Z",
-   "posted": null,
-   "score": 70,
-   "reasons": [
-    "Translation / language role",
-    "Remote / home-based"
-   ],
-   "langs": [],
-   "role": true,
-   "facts": {
-    "contract": "Volunteer"
-   },
-   "apply_email": "",
-   "snippet": "Volunteer STEM Magazine Editor (Ages 14-22, Global Volunteers Accepted) Penrose Magazine Both national and international Volunteer level Speaks English No degree or higher Application deadline: December 18, 2026 Closing today Apply Summary by Impactpool The Volunteer STEM Magazine Editor role involves dedicating 1 hour per week to provide personalized feedback on articles submitted by STEM students for competitions. ",
-   "details": "Volunteer STEM Magazine Editor (Ages 14-22, Global Volunteers Accepted) Penrose Magazine Both national and international Volunteer level Speaks English No degree or higher Application deadline: December 18, 2026 Closing today Apply Summary by Impactpool The Volunteer STEM Magazine Editor role involves dedicating 1 hour per week to provide personalized feedback on articles submitted by STEM students for competitions. Volunteers will engage in discussions with peers and share opportunities within their community. This position offers leadership opportunities for established volunteers and aims to enhance teamwork skills while supporting a meaningful cause. Volunteers will receive recognition through a profile on the website, recommendation letters, and certificates after 16 weeks. Candidate Requirements: Aged 14-22 Interested in STEM Willing to dedicate 1 hour per week Global applicants accepted Role description: Dedicate 1 hour per week to gain editorial experience by providing personalised feedback to STEM students' articles for competitions and issues. Contribute to activities and discussions with other like-minded individuals. Share Penrose Magazine and submission opportunities with your community. Leadership opportunities are open for established volunteers. Volunteer Requirements: - Aged 14-22 - Interested in STEM - Willing to dedicate 1 hour per week - Global applicants accepted Benefits for volunteers: - Volunteer profile and volunteer title will be featured on our website. - Build teamwork skills and support a meaningful cause. - Be the first to hear about submission opportunities and be able to contribute ideas for themes and more. - We offer recommendation letters and proof of work and approve volunteering hours. - Certificates are provided after 16 weeks. How ",
-   "first_seen": "2026-12-11T21:51:52Z"
-  },
-  {
-   "id": "remoteinterpreterenglishfrenchtofulaniflexiblehourstonguepoint",
-   "title": "Remote Interpreter: English/French to Fulani | Flexible Hours",
-   "org": "Tonguepoint",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/remote-interpreter-english-french-to-fulani-flexible-hours--new-york--ec4bdf11954aa3c4b9f712cacc426e845",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-11-21T00:00:00Z",
-   "score": 70,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Needs Fulani",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "French → Fulani",
-    "contract": "Full-time"
-   },
-   "apply_email": "",
-   "snippet": "Tonguepoint is hiring freelance remote interpreters for English, French, and Fulani. You will deliver real-time interpretation via OPI and VRI, with training provided. This is a 100% remote, independent contractor role with flexible hours to fit your schedule. We welcome beginners and offer onboarding, ongoing training, and opportunities to refer others. A quiet home workspace with reliable internet and a headset is ",
-   "details": "Tonguepoint is hiring freelance remote interpreters for English, French, and Fulani. You will deliver real-time interpretation via OPI and VRI, with training provided. This is a 100% remote, independent contractor role with flexible hours to fit your schedule. We welcome beginners and offer onboarding, ongoing training, and opportunities to refer others. A quiet home workspace with reliable internet and a headset is required. Qualifications • Native or near-native fluency in English, French, and Fulani. • Strong active listening, cultural sensitivity, and emotional resilience. • Beginners welcome; prior interpreting experience is a plus. • A quiet, distraction-free home workspace with a reliable internet connection. Responsibilities • Provide accurate real-time interpretation (English+Fulani and French+Fulani). • Support OPI and VRI interpretations in healthcare, legal, and other high-stakes settings. • Maintain confidentiality, neutrality, and professionalism. • Manage your own schedule and log in reliably for calls.",
-   "first_seen": "2026-11-30T16:45:00Z"
-  },
-  {
-   "id": "remotefreelanceinterpreterenglishfrenchtofulanitonguepoint",
-   "title": "Remote Freelance Interpreter: English/French to Fulani",
-   "org": "Tonguepoint",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://jooble.org/jdp/138611263768503962",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-12-07T00:00:00Z",
-   "score": 70,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Needs Fulani",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "French → Fulani",
-    "contract": "Freelance"
-   },
-   "apply_email": "",
-   "snippet": "Tonguepoint is urgently hiring freelance remote interpreters fluent in English, French, and Fulani to provide OPI and VRI. Remote, flexible schedule, no prior experience required as training is provided. You will manage your own calls, work from a quiet home setup, and earn competitive per-minute rates with onboarding and ongoing training. A referral program offers bonuses for onboarding referrals. #J-18808-Ljbffr To",
-   "details": "Tonguepoint is urgently hiring freelance remote interpreters fluent in English, French, and Fulani to provide OPI and VRI. Remote, flexible schedule, no prior experience required as training is provided. You will manage your own calls, work from a quiet home setup, and earn competitive per-minute rates with onboarding and ongoing training. A referral program offers bonuses for onboarding referrals. #J-18808-Ljbffr Tonguepoint",
-   "first_seen": "2026-11-18T13:47:13Z"
-  },
-  {
    "id": "reintegrationassociateiominternationalorga",
    "title": "Reintegration Associate",
    "org": "IOM - International Organization for Migration",
@@ -794,8 +630,8 @@
     "years": 2
    },
    "apply_email": "",
-   "snippet": "Reintegration Associate IOM - International Organization for Migration Cairo National GS-5, General Service - No need for Higher Education - Locally recruited position level Speaks Arabic, Chinese (Mandarin), English, French, Russian, Spanish First degree (Bachelor level) or higher Application deadline: December 28, 2026 (10 days) Apply Summary by Impactpool The G-5 Reintegration Associate will support the MPRR-NA Pr",
-   "details": "Reintegration Associate IOM - International Organization for Migration Cairo National GS-5, General Service - No need for Higher Education - Locally recruited position level Speaks Arabic, Chinese (Mandarin), English, French, Russian, Spanish First degree (Bachelor level) or higher Application deadline: December 28, 2026 (10 days) Apply Summary by Impactpool The G-5 Reintegration Associate will support the MPRR-NA Protection Division by managing reintegration activities for Egyptian returnees. Responsibilities include providing advice on case inquiries, assisting with the AVRR program, and ensuring compliance with data management protocols. The role involves liaising with governmental authorities and NGOs, conducting needs assessments, and supporting community reintegration efforts. The incumbent will also prepare monitoring reports and assist in the development of Standard Operating Procedures. Candidate Requirements: Bachelor’s degree in relevant field or equivalent experience Two years of relevant professional experience Experience with migrants and vulnerable groups Operational experience in data collection and monitoring Strong communication skills Proficiency in English and Arabic Job Description **This position is subject to funding availability. ** Under the direct supervision of the Senior Programme Assistant and overall supervision of the Programme Manager, the incumbent will support the MPRR-NA Protection Division and will be responsible for the following activities and tasks. Responsibilities Serve as a focal point for all reintegration activities relating to the Egyptian returnees, provide advice and feedback to sending missions on case-related inquiries, including conditions in the country or availability of services, and ensure compliance in MiMOSA. Provi",
+   "snippet": "Reintegration Associate IOM - International Organization for Migration Cairo National GS-5, General Service - No need for Higher Education - Locally recruited position level Speaks Arabic, Chinese (Mandarin), English, French, Russian, Spanish First degree (Bachelor level) or higher Application deadline: December 28, 2026 (9 days) Apply Summary by Impactpool The G-5 Reintegration Associate will support the MPRR-NA Pro",
+   "details": "Reintegration Associate IOM - International Organization for Migration Cairo National GS-5, General Service - No need for Higher Education - Locally recruited position level Speaks Arabic, Chinese (Mandarin), English, French, Russian, Spanish First degree (Bachelor level) or higher Application deadline: December 28, 2026 (9 days) Apply Summary by Impactpool The G-5 Reintegration Associate will support the MPRR-NA Protection Division by managing reintegration activities for Egyptian returnees. Responsibilities include providing advice on case inquiries, assisting with the AVRR program, and ensuring compliance with data management protocols. The role involves liaising with governmental authorities and NGOs, conducting needs assessments, and supporting community reintegration efforts. The incumbent will also prepare monitoring reports and assist in the development of Standard Operating Procedures. Candidate Requirements: Bachelor’s degree in relevant field or equivalent experience Two years of relevant professional experience Experience with migrants and vulnerable groups Operational experience in data collection and monitoring Strong communication skills Proficiency in English and Arabic Job Description **This position is subject to funding availability. ** Under the direct supervision of the Senior Programme Assistant and overall supervision of the Programme Manager, the incumbent will support the MPRR-NA Protection Division and will be responsible for the following activities and tasks. Responsibilities Serve as a focal point for all reintegration activities relating to the Egyptian returnees, provide advice and feedback to sending missions on case-related inquiries, including conditions in the country or availability of services, and ensure compliance in MiMOSA. Provid",
    "first_seen": "2026-12-14T22:14:59Z"
   },
   {
@@ -860,6 +696,37 @@
    "first_seen": "2026-11-03T22:17:21Z"
   },
   {
+   "id": "projectassistantfaofoodandagricultur",
+   "title": "Project Assistant",
+   "org": "FAO - Food and Agriculture Organization of the United Nations",
+   "source": "Impactpool",
+   "feed": "Impactpool",
+   "url": "https://www.impactpool.org/jobs/1254659",
+   "location": "Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": true,
+   "deadline": "2026-12-30T00:00:00Z",
+   "posted": null,
+   "score": 62,
+   "reasons": [
+    "Mentions translation",
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": false,
+   "facts": {
+    "years": 1,
+    "contract": "Consultancy"
+   },
+   "apply_email": "",
+   "snippet": "Project Assistant FAO - Food and Agriculture Organization of the United Nations Egypt International Consultant - Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 30, 2026 (11 days) Apply Summary by Impactpool The Project Assistant will support the FAO Egypt program by assisting in project management, administrative tasks, and coordination activi",
+   "details": "Project Assistant FAO - Food and Agriculture Organization of the United Nations Egypt International Consultant - Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 30, 2026 (11 days) Apply Summary by Impactpool The Project Assistant will support the FAO Egypt program by assisting in project management, administrative tasks, and coordination activities. This role involves tracking project progress, organizing events, and maintaining accurate records. The assistant will also contribute to monitoring and evaluation efforts, ensuring compliance with reporting requirements. The position requires collaboration with various stakeholders and support for resource mobilization efforts. Candidate Requirements: University degree in relevant field At least one year of relevant experience Working knowledge of English and Arabic National of Egypt or resident with valid work permit Knowledge of project management and the project cycle Proficiency in office software IMPORTANT NOTICE: Please note that Closure Date and Time displayed above are based on date and time settings of your personal device FAO is committed to achieving workforce diversity in terms of gender, nationality, background and culture Qualified female applicants, qualified nationals of non-and under-represented Members and person with disabilities are encouraged to apply Everyone who works for FAO is required to adhere to the highest standards of integrity and professional conduct, and to uphold FAO's values FAO, as a Specialized Agency of the United Nations, has a zero-tolerance policy for conduct that is incompatible with its status, objectives and mandate, including sexual exploitation and abuse, sexual harassment, abuse of authority and discrimina",
+   "first_seen": "2026-12-19T10:36:17Z"
+  },
+  {
    "id": "nationalprojectcoordinatornoa",
    "title": "National Project Coordinator - NOA",
    "org": "ILO - International Labour Organization",
@@ -885,8 +752,8 @@
     "years": 2
    },
    "apply_email": "ilojobs@ilo.org",
-   "snippet": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (15 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles ",
-   "details": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (15 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles and rights at work in Egypt's cotton and tomato supply chains. This role involves close collaboration with various stakeholders, including government entities, employers, and workers' organizations. The coordinator will be responsible for project planning, monitoring, and reporting, ensuring that project outputs are delivered on time and within budget. The position requires strong analytical skills and the ability to communicate effectively in both Arabic and English. Candidate Requirements: First level university degree in relevant field At least 2 years of project management experience Experience with ILO or UN system preferred Knowledge of corporate social responsibility and human rights Excellent Arabic and good English skills Strong analytical and communication skills Proficient in Microsoft Office applications National Project Coordinator - NOA Grade: NOA Vacancy no.: CAIRO/DC/NO/2026/06 Publication date: 4 December 2026 Application dea dline (midnight Cairo local time): 2 January 2027 Job ID: 13965 Department: RO-Africa Organization Unit: DWT/CO-Cairo Location: Cairo Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in development cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In o",
+   "snippet": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (14 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles ",
+   "details": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 (14 days) Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles and rights at work in Egypt's cotton and tomato supply chains. This role involves close collaboration with various stakeholders, including government entities, employers, and workers' organizations. The coordinator will be responsible for project planning, monitoring, and reporting, ensuring that project outputs are delivered on time and within budget. The position requires strong analytical skills and the ability to communicate effectively in both Arabic and English. Candidate Requirements: First level university degree in relevant field At least 2 years of project management experience Experience with ILO or UN system preferred Knowledge of corporate social responsibility and human rights Excellent Arabic and good English skills Strong analytical and communication skills Proficient in Microsoft Office applications National Project Coordinator - NOA Grade: NOA Vacancy no.: CAIRO/DC/NO/2026/06 Publication date: 4 December 2026 Application dea dline (midnight Cairo local time): 2 January 2027 Job ID: 13965 Department: RO-Africa Organization Unit: DWT/CO-Cairo Location: Cairo Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in development cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. In o",
    "first_seen": "2026-12-05T14:09:31Z"
   },
   {
@@ -920,34 +787,6 @@
    "first_seen": "2026-11-20T13:56:15Z"
   },
   {
-   "id": "translatorforprojecttranslationonline",
-   "title": "Translator for Project",
-   "org": "TranslationOnline",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://employers.wazifame.com/careers/translator-for-project-1sq43v",
-   "location": "مصر",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "deadline": null,
-   "posted": null,
-   "score": 60,
-   "reasons": [
-    "Translation / language role",
-    "Based in Egypt"
-   ],
-   "langs": [],
-   "role": true,
-   "facts": {
-    "contract": "Part-time"
-   },
-   "apply_email": "",
-   "snippet": "We are seeking a translator to support a project requiring accurate and reliable translation work. The role involves translating content between English and other languages, ensuring clarity and consistency across documents. You should be comfortable handling ongoing translation tasks and maintaining high-quality output. This is a part-time opportunity with potential for long-term collaboration for the right fit. You",
-   "details": "We are seeking a translator to support a project requiring accurate and reliable translation work. The role involves translating content between English and other languages, ensuring clarity and consistency across documents. You should be comfortable handling ongoing translation tasks and maintaining high-quality output. This is a part-time opportunity with potential for long-term collaboration for the right fit. You can message on telegram username ( [phone hidden] )",
-   "first_seen": "2026-12-17T11:33:16Z"
-  },
-  {
    "id": "socialmediaofficerrosterseefar",
    "title": "Social Media Officer – Roster",
    "org": "Seefar",
@@ -979,6 +818,37 @@
    "first_seen": "2026-11-07T12:43:29Z"
   },
   {
+   "id": "juniorconsultantcommunication",
+   "title": "Junior Consultant - Communication",
+   "org": "UNESCO - United Nations Educational, Scientific and Cultural Organization",
+   "source": "Impactpool",
+   "feed": "Impactpool",
+   "url": "https://www.impactpool.org/jobs/1254607",
+   "location": "Remote | Montreal",
+   "remote": true,
+   "egypt": false,
+   "intl": true,
+   "deadline": "2026-12-31T00:00:00Z",
+   "posted": null,
+   "score": 57,
+   "reasons": [
+    "Mentions translation",
+    "Remote / home-based"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": false,
+   "facts": {
+    "years": 2,
+    "contract": "Consultancy"
+   },
+   "apply_email": "uis.hr@unesco.org",
+   "snippet": "Junior Consultant - Communication UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Montreal Level 1 - Junior level Speaks English, French Advanced degree (Masters level) or higher Application deadline: December 31, 2026 (12 days) Apply Summary by Impactpool The Junior Consultant - Communication position at UNESCO involves developing bilingual editorial content and communication toolk",
+   "details": "Junior Consultant - Communication UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Montreal Level 1 - Junior level Speaks English, French Advanced degree (Masters level) or higher Application deadline: December 31, 2026 (12 days) Apply Summary by Impactpool The Junior Consultant - Communication position at UNESCO involves developing bilingual editorial content and communication toolkits to enhance the visibility of UIS data and publications. The consultant will work under the supervision of the Communication and Advocacy Officer, focusing on drafting, translating, and editing content for various communication channels. The role requires strong writing and editing skills, proficiency in both English and French, and the ability to work collaboratively in a multicultural environment. This is a remote position with a contract duration of 11 months. Candidate Requirements: Advanced university degree in communication or related field At least two years of relevant experience in writing and editing Experience communicating statistical information to non-specialists Strong writing, editing, and synthesis skills Proficiency in office productivity tools Excellent written proficiency in English and French Junior Consultant - Communication JOB DETAILS Type of contract : Consultant Contract Level : Level 1 - Junior Hiring Unit : Institute for Statistics (UIS) Duty Station : Montreal Work location : Remote Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnight UTC−5 Time) : 31/12/2026 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism OVERVIEW The UNESCO Institute for Statistics (UIS) produces and disseminates internationally comparable statistics in educ",
+   "first_seen": "2026-12-19T10:36:17Z"
+  },
+  {
    "id": "professionaltranslatorinterpretershamiltranslation",
    "title": "Professional Translator / Interpreter",
    "org": "Shamil Translation",
@@ -1003,36 +873,6 @@
    "snippet": "About Us: Shamil Translation is a premier provider of certified translation and interpretation services in Bahrain and Saudi Arabia. Our mission is to bridge communication gaps and provide high-quality language solutions to a diverse range of clients. Job Description: We are seeking skilled and experienced Translators/Interpreters for multiple languages to join our team. The successful candidates will be responsible ",
    "details": "About Us: Shamil Translation is a premier provider of certified translation and interpretation services in Bahrain and Saudi Arabia. Our mission is to bridge communication gaps and provide high-quality language solutions to a diverse range of clients. Job Description: We are seeking skilled and experienced Translators/Interpreters for multiple languages to join our team. The successful candidates will be responsible for translating documents and providing interpretation services, ensuring effective communication between various languages. Positions are available for remote work or within GCC countries. Responsibilities: Translate documents between various languages, ensuring accuracy and maintaining the original meaning and context. Provide consecutive and simultaneous interpretation services for meetings, conferences, workshops, and other events. Proofread and edit translations for accuracy, clarity, and consistency. Collaborate with clients and colleagues to understand specific translation and interpretation needs and preferences. Maintain confidentiality and handle sensitive information with discretion. Stay updated with industry terminology, language trends, and best practices. Assist in the preparation of multilingual documents and presentations as needed. Requirements: Proven experience as a translator and interpreter in at least two languages. Excellent command of the languages being translated, including grammar, vocabulary, idioms, and cultural nuances. Strong attention to detail and ability to produce high-quality translations. Certification in translation and/or interpretation is preferred. Familiarity with translation and interpretation tools and software. Ability to work under pressure and meet tight deadlines. Strong interpersonal and communication skills.",
    "first_seen": "2026-12-01T23:40:14Z"
-  },
-  {
-   "id": "seniorcustomersuccessmanagerbilingualenfrcoderpad",
-   "title": "Senior Customer Success Manager - bilingual EN/FR",
-   "org": "CoderPad",
-   "source": "Jobicy",
-   "feed": "Jobicy",
-   "url": "https://jobicy.com/jobs/162797-senior-customer-success-manager-bilingual-en-fr-2",
-   "location": "Ireland",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-12-18T02:29:38Z",
-   "score": 55,
-   "reasons": [
-    "Translation / language role",
-    "Check country eligibility",
-    "Remote / home-based",
-    "Senior level"
-   ],
-   "langs": [
-    "French"
-   ],
-   "role": true,
-   "facts": {},
-   "apply_email": "",
-   "snippet": "We are looking for a Senior Customer Success Manager to join our Customer Success team in Ireland (full remote). What does a Senior Customer Success Manager, EMEA at CoderPad do? CoderPad CSMs partner with technical hiring and engineering leaders to make sure they get real, measurable value from our platform, and keep coming back to it as their hiring needs grow. As the global leader in the technical interview space,",
-   "details": "We are looking for a Senior Customer Success Manager to join our Customer Success team in Ireland (full remote). What does a Senior Customer Success Manager, EMEA at CoderPad do? CoderPad CSMs partner with technical hiring and engineering leaders to make sure they get real, measurable value from our platform, and keep coming back to it as their hiring needs grow. As the global leader in the technical interview space, with 4,000+ customers in 165+ countries, our goal as a Customer Success team is to drive retention, expansion, and advocacy across our customer base by helping customers achieve outcomes that matter to their business, not just adoption for its own sake. This role owns a book of strategic EMEA accounts, with a particular focus on French-speaking customers. You'll run executive-level relationships, own renewal and expansion outcomes, and be the CS voice for the region. This role reports to the VP of Customer Success and is located in Ireland. What you'll be doing Owning a portfolio of strategic EMEA accounts, accountable for retention, expansion, and account health. Building and executing account plans for top accounts, tied to each customer's actual business goals. Running QBRs in both English and French to reinforce value and deepen the relationship. Monitoring account health through usage data and qualitative signals, and getting ahead of risk before it turns into churn. Owning renewal conversations end to end, including negotiation, in close partnership with Sales. Identifying and driving expansion opportunities alongside Sales. Generating referenceable customer wins: case studies, testimonials, referrals. Representing the voice of the customer internally to shape product and CS decisions. Using AI tools daily to work efficiently, from QBR prep to account",
-   "first_seen": "2026-11-17T16:32:28Z"
   },
   {
    "id": "ailanguageevaluatorsenglishsingaporerws",
@@ -1122,8 +962,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "social@unfpa.org",
-   "snippet": "Social Media Specialist UNFPA - United Nations Population Fund Remote | New York City International Individual Consultancy level Speaks Arabic, English, French, Spanish Advanced degree (Masters level) or higher Application deadline: January 10, 2027 (23 days) Apply Summary by Impactpool The United Nations Population Fund (UNFPA) is seeking a Social Media Specialist Consultant to support its global social media strate",
-   "details": "Social Media Specialist UNFPA - United Nations Population Fund Remote | New York City International Individual Consultancy level Speaks Arabic, English, French, Spanish Advanced degree (Masters level) or higher Application deadline: January 10, 2027 (23 days) Apply Summary by Impactpool The United Nations Population Fund (UNFPA) is seeking a Social Media Specialist Consultant to support its global social media strategy. The consultant will be responsible for content creation, coordination, and execution of social media activities aimed at engaging diverse audiences. Key responsibilities include monitoring trends, producing multimedia content, and managing the editorial calendar. The role requires collaboration with various teams to enhance UNFPA's visibility and address reputational risks. Candidate Requirements: Advanced degree in journalism, communications, or related field Minimum 5 years of relevant social media experience Experience in creative visual storytelling Proficiency in major social media platforms Strong organizational and project coordination skills Fluency in English with strong copywriting skills Job description 1. Background and Purpose of Consultancy UNFPA is the lead UN agency for delivering a world where every pregnancy is wanted, every childbirth is safe, and every young person's potential is fulfilled. UNFPA’s strategic plan aims for three transformative results: to end preventable maternal deaths; end unmet need for family planning; and end gender-based violence and harmful practices. Located within the Digital Team in the Media and Communications Branch and reporting directly to the Head of Digital Communications, the Social Media Specialist Consultant will support the execution of the day-to-day social media strategy for UNFPA’s global social ",
+   "snippet": "Social Media Specialist UNFPA - United Nations Population Fund Remote | New York City International Individual Consultancy level Speaks Arabic, English, French, Spanish Advanced degree (Masters level) or higher Application deadline: January 10, 2027 (22 days) Apply Summary by Impactpool The United Nations Population Fund (UNFPA) is seeking a Social Media Specialist Consultant to support its global social media strate",
+   "details": "Social Media Specialist UNFPA - United Nations Population Fund Remote | New York City International Individual Consultancy level Speaks Arabic, English, French, Spanish Advanced degree (Masters level) or higher Application deadline: January 10, 2027 (22 days) Apply Summary by Impactpool The United Nations Population Fund (UNFPA) is seeking a Social Media Specialist Consultant to support its global social media strategy. The consultant will be responsible for content creation, coordination, and execution of social media activities aimed at engaging diverse audiences. Key responsibilities include monitoring trends, producing multimedia content, and managing the editorial calendar. The role requires collaboration with various teams to enhance UNFPA's visibility and address reputational risks. Candidate Requirements: Advanced degree in journalism, communications, or related field Minimum 5 years of relevant social media experience Experience in creative visual storytelling Proficiency in major social media platforms Strong organizational and project coordination skills Fluency in English with strong copywriting skills Job description 1. Background and Purpose of Consultancy UNFPA is the lead UN agency for delivering a world where every pregnancy is wanted, every childbirth is safe, and every young person's potential is fulfilled. UNFPA’s strategic plan aims for three transformative results: to end preventable maternal deaths; end unmet need for family planning; and end gender-based violence and harmful practices. Located within the Digital Team in the Media and Communications Branch and reporting directly to the Head of Digital Communications, the Social Media Specialist Consultant will support the execution of the day-to-day social media strategy for UNFPA’s global social ",
    "first_seen": "2026-12-16T15:53:57Z"
   },
   {
@@ -1152,9 +992,39 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "Associate Durable Solutions Officer UNHCR - United Nations High Commissioner for Refugees Cairo International IICA-1, International Individual Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 19, 2026 Closing soon Apply Summary by Impactpool The Associate Durable Solutions Officer will focus on implementing durable solutions for forcibly displac",
-   "details": "Associate Durable Solutions Officer UNHCR - United Nations High Commissioner for Refugees Cairo International IICA-1, International Individual Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 19, 2026 Closing soon Apply Summary by Impactpool The Associate Durable Solutions Officer will focus on implementing durable solutions for forcibly displaced and stateless persons. This role involves coordinating with various stakeholders, including government and NGOs, to promote voluntary repatriation, local integration, and resettlement. The officer will assess the needs of displaced individuals, monitor the implementation of strategies, and draft reports based on analysis of trends and statistics. The position requires strong knowledge of international refugee law and the ability to engage with diverse partners to enhance UNHCR's interventions. Candidate Requirements: Experience in UNHCR durable solutions programming Strong understanding of international refugee law Experience working with government and NGOs Proven ability in drafting reports and operational guidance Fluency in Arabic Experience supervising teams Familiarity with UNHCR policies and procedures Deadline for Applications December 19, 2026 Hardship Level (not applicable for home-based) A (least hardship) Family Type (not applicable for home-based) Family Staff Member / Affiliate Type UNOPS IICA1 Target Start Date 2027-02-01 Terms of Reference The candidate should possess demonstrated experience in UNHCR durable solutions programming within refugee and displacement contexts, including resettlement, voluntary repatriation and return, and related protection activities. The candidate should have a strong understanding of international refugee law",
+   "snippet": "Associate Durable Solutions Officer UNHCR - United Nations High Commissioner for Refugees Cairo International IICA-1, International Individual Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 19, 2026 Closing today Apply Summary by Impactpool The Associate Durable Solutions Officer will focus on implementing durable solutions for forcibly displa",
+   "details": "Associate Durable Solutions Officer UNHCR - United Nations High Commissioner for Refugees Cairo International IICA-1, International Individual Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 19, 2026 Closing today Apply Summary by Impactpool The Associate Durable Solutions Officer will focus on implementing durable solutions for forcibly displaced and stateless persons. This role involves coordinating with various stakeholders, including government and NGOs, to promote voluntary repatriation, local integration, and resettlement. The officer will assess the needs of displaced individuals, monitor the implementation of strategies, and draft reports based on analysis of trends and statistics. The position requires strong knowledge of international refugee law and the ability to engage with diverse partners to enhance UNHCR's interventions. Candidate Requirements: Experience in UNHCR durable solutions programming Strong understanding of international refugee law Experience working with government and NGOs Proven ability in drafting reports and operational guidance Fluency in Arabic Experience supervising teams Familiarity with UNHCR policies and procedures Deadline for Applications December 19, 2026 Hardship Level (not applicable for home-based) A (least hardship) Family Type (not applicable for home-based) Family Staff Member / Affiliate Type UNOPS IICA1 Target Start Date 2027-02-01 Terms of Reference The candidate should possess demonstrated experience in UNHCR durable solutions programming within refugee and displacement contexts, including resettlement, voluntary repatriation and return, and related protection activities. The candidate should have a strong understanding of international refugee la",
    "first_seen": "2026-12-13T19:49:45Z"
+  },
+  {
+   "id": "unwomenjpoprogrammeanalystpeaceandsecurityhumanitarianaction",
+   "title": "UN Women JPO - Programme Analyst - Peace and Security, Humanitarian Action",
+   "org": "UNDP",
+   "source": "UNDP",
+   "feed": "UNDP",
+   "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38700",
+   "location": "Cairo, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": true,
+   "deadline": "2027-01-03T22:59:00Z",
+   "posted": "2026-12-18T00:00:00Z",
+   "score": 50,
+   "reasons": [
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic"
+   ],
+   "role": false,
+   "facts": {
+    "years": 4,
+    "pay": "$4000 per year"
+   },
+   "apply_email": "",
+   "snippet": "IMPORTANT: This post is opened in the context of the Junior Professional Officer (JPO) scheme sponsored by the Government of the Netherlands and is addressed exclusively to nationals of the Netherlands . For the minimum qualification requirements see the website of Nedworc Foundation: Junior Professional Officer Programme - Nedworc Foundation Eligibility is restricted to candidates who are 32 years of age or below as",
+   "details": "IMPORTANT: This post is opened in the context of the Junior Professional Officer (JPO) scheme sponsored by the Government of the Netherlands and is addressed exclusively to nationals of the Netherlands . For the minimum qualification requirements see the website of Nedworc Foundation: Junior Professional Officer Programme - Nedworc Foundation Eligibility is restricted to candidates who are 32 years of age or below as of 31 December of the application year (i.e. born on or after 1 January 1994). Please read the criteria and FAQ section carefully before considering applying Background UN Women exists to advance women’s rights, gender equality and the empowerment of all women and girls. As the lead United Nations entity on gender equality and secretariat of the UN Commission on the Status of Women, we shift laws, institutions, social norms and services to close the gender gap and build an equal world for all women and girls. Our partnerships with governments, women’s movements and the private sector, coupled with our coordination of the broader United Nations, deliver lasting changes. We make strides in four areas: leadership, economic empowerment, freedom from violence, and peace, security and humanitarian action. UN Women keeps the rights of women and girls at the centre of global progress – always, everywhere. Because gender equality is not just what we do. It is who we are. UN Women plays an innovative and catalytic role in the State of Palestine since its inception in 1997 (as UNIFEM). In line with the national priorities, the work of UN Women for the period 2023-2028 is aligned with three of the Palestine United Nations Sustainable Development Cooperation Framework’s (UNSDCF) outcomes: • Palestinians have greater access to economic opportunities that are inclusive, r",
+   "first_seen": "2026-12-19T10:36:17Z"
   },
   {
    "id": "writereditorauthorshipworkgemreport",
@@ -1182,8 +1052,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "Writer-Editor - Authorship work - GEM REPORT UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Multiple locations Level 2 - Middle level Speaks English First degree (Bachelor level) or higher Application deadline: January 04, 2027 (17 days) Apply Summary by Impactpool The Writer-Editor for the GEM Report will be responsible for editing and rewriting various reports and related materia",
-   "details": "Writer-Editor - Authorship work - GEM REPORT UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Multiple locations Level 2 - Middle level Speaks English First degree (Bachelor level) or higher Application deadline: January 04, 2027 (17 days) Apply Summary by Impactpool The Writer-Editor for the GEM Report will be responsible for editing and rewriting various reports and related materials to ensure clarity and accessibility for a diverse readership. This role involves collaborating with researchers and communications teams to identify key policy messages and ensure they are effectively communicated. The consultant will also perform standard editorial tasks, ensuring adherence to style guides and accuracy in references. The position is remote and spans a contract duration of 10 months. Candidate Requirements: Bachelor’s degree in communications, journalism, or similar At least 10 years of experience in journalism and editing Experience with UN or academic reports Attention to detail and familiarity with journalism trends Knowledge of AI tools for writing and editing Ability to multitask and meet tight deadlines Excellent writing and communication skills in English Writer-Editor - Authorship work - GEM REPORT JOB DETAILS Type of contract : Consultant Contract Level : Level 2 - Middle Hiring Unit : Education Sector (ED) Duty Station : Multiple Work location : Remote Duration of contract : 10 months Hiring open to : External candidates Application deadline (Midnight UTC+1 Time) : 04/01/2027 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism OVERVIEW The Global Education Monitoring (GEM) Report is an editorially independent, evidence-based annual report hosted and published by UNESCO. Establish",
+   "snippet": "Writer-Editor - Authorship work - GEM REPORT UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Multiple locations Level 2 - Middle level Speaks English First degree (Bachelor level) or higher Application deadline: January 04, 2027 (16 days) Apply Summary by Impactpool The Writer-Editor for the GEM Report will be responsible for editing and rewriting various reports and related materia",
+   "details": "Writer-Editor - Authorship work - GEM REPORT UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Multiple locations Level 2 - Middle level Speaks English First degree (Bachelor level) or higher Application deadline: January 04, 2027 (16 days) Apply Summary by Impactpool The Writer-Editor for the GEM Report will be responsible for editing and rewriting various reports and related materials to ensure clarity and accessibility for a diverse readership. This role involves collaborating with researchers and communications teams to identify key policy messages and ensure they are effectively communicated. The consultant will also perform standard editorial tasks, ensuring adherence to style guides and accuracy in references. The position is remote and spans a contract duration of 10 months. Candidate Requirements: Bachelor’s degree in communications, journalism, or similar At least 10 years of experience in journalism and editing Experience with UN or academic reports Attention to detail and familiarity with journalism trends Knowledge of AI tools for writing and editing Ability to multitask and meet tight deadlines Excellent writing and communication skills in English Writer-Editor - Authorship work - GEM REPORT JOB DETAILS Type of contract : Consultant Contract Level : Level 2 - Middle Hiring Unit : Education Sector (ED) Duty Station : Multiple Work location : Remote Duration of contract : 10 months Hiring open to : External candidates Application deadline (Midnight UTC+1 Time) : 04/01/2027 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism OVERVIEW The Global Education Monitoring (GEM) Report is an editorially independent, evidence-based annual report hosted and published by UNESCO. Establish",
    "first_seen": "2026-12-18T11:06:06Z"
   },
   {
@@ -1212,8 +1082,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (17 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planni",
-   "details": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (17 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planning, monitoring, and reporting, as well as communication and outreach activities to enhance project visibility. The consultant will coordinate stakeholder engagement and organize outreach events to promote sustainable industrial practices. The position requires collaboration with various stakeholders to facilitate informed decision-making and technology adoption. Candidate Requirements: Advanced university degree in communication or related field 3 years of experience in communication and advocacy Experience in media or journalism Proficiency in Microsoft Office and bilingual communication Strong writing and organizational skills Fluency in Arabic and English ​Requisition ID: 8375 Grade: ISA-NOB Country: Egypt Duty Station: Cairo Category: National Consultant Type of Job Posting: Internal and External Employment Type: NonStaff-Regular Contract Duration: 6 months Application deadline: 04-Jan-2027, 11:59 PM (Vienna, Austria time) Vacancy Announcement TEMPORARY APPOINTMENT OF PROJECT PERSONNEL Only nationals or permanent residents of the country of the duty station are considered eligible. UNIDO is fully committed to achieving and maintaining workforce gender parity and to fostering an open, accessible, inclusive and respectful workplace that values diversity, equal opportunity and a healthy work-life balance. UNIDO, therefore, welcomes and encourages applicatio",
+   "snippet": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (16 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planni",
+   "details": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (16 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planning, monitoring, and reporting, as well as communication and outreach activities to enhance project visibility. The consultant will coordinate stakeholder engagement and organize outreach events to promote sustainable industrial practices. The position requires collaboration with various stakeholders to facilitate informed decision-making and technology adoption. Candidate Requirements: Advanced university degree in communication or related field 3 years of experience in communication and advocacy Experience in media or journalism Proficiency in Microsoft Office and bilingual communication Strong writing and organizational skills Fluency in Arabic and English ​Requisition ID: 8375 Grade: ISA-NOB Country: Egypt Duty Station: Cairo Category: National Consultant Type of Job Posting: Internal and External Employment Type: NonStaff-Regular Contract Duration: 6 months Application deadline: 04-Jan-2027, 11:59 PM (Vienna, Austria time) Vacancy Announcement TEMPORARY APPOINTMENT OF PROJECT PERSONNEL Only nationals or permanent residents of the country of the duty station are considered eligible. UNIDO is fully committed to achieving and maintaining workforce gender parity and to fostering an open, accessible, inclusive and respectful workplace that values diversity, equal opportunity and a healthy work-life balance. UNIDO, therefore, welcomes and encourages applicatio",
    "first_seen": "2026-12-05T14:09:31Z"
   },
   {
@@ -1246,6 +1116,38 @@
    "snippet": "Communications Officer (PROSPECTS Partnership) UNHCR - United Nations High Commissioner for Refugees Remote | Geneva International P-3, International Professional - Internationally recruited position level Speaks Dutch; Flemish, English, French First degree (Bachelor level) or higher Application deadline: December 22, 2026 Closing soon Apply Summary by Impactpool The Communications Officer for the PROSPECTS Partnersh",
    "details": "Communications Officer (PROSPECTS Partnership) UNHCR - United Nations High Commissioner for Refugees Remote | Geneva International P-3, International Professional - Internationally recruited position level Speaks Dutch; Flemish, English, French First degree (Bachelor level) or higher Application deadline: December 22, 2026 Closing soon Apply Summary by Impactpool The Communications Officer for the PROSPECTS Partnership at UNHCR is responsible for leading strategic communications efforts to demonstrate the impact of humanitarian-development collaboration for refugees and host communities. This role involves developing and implementing communication strategies, creating compelling content, and engaging with key stakeholders to enhance donor visibility and engagement. The officer will work closely with various UNHCR divisions and partner agencies to ensure effective communication of results and lessons learned. The position requires strong writing, editing, and multimedia production skills, along with the ability to coordinate across organizational boundaries. Candidate Requirements: Undergraduate degree in relevant field 6 years relevant experience with Undergraduate degree Experience in journalism and/or communications Strong writing and editing skills Experience developing multimedia communications products Ability to build effective working relationships Knowledge of forced displacement and refugee protection Fluency in English Deadline for Applications December 22, 2026 Remote Yes Grade PR3 Staff Member / Affiliate Type Professional Reason Temporary > Temporary Assignment/ Appointment Hardship Level H (no hardship) Family Type Family Residential location (if applicable) Target Start Date 2027-01-04 Target End Date 2027-12-31 Standard Job Description Communications Off",
    "first_seen": "2026-12-16T15:53:57Z"
+  },
+  {
+   "id": "individualconsultantforthedevelopmentanddeliveryofaregionaltrainingprogrammeonnu",
+   "title": "Individual Consultant for the Development and Delivery of a Regional Training Programme on Nuclear Disarmament for Journalists and Communicators in Latin America and the Caribbean",
+   "org": "Office For Disarmament Affairs",
+   "source": "UN Careers",
+   "feed": "UN Careers",
+   "url": "https://careers.un.org/jobSearchDescription/290443?language=en",
+   "location": "Home-based",
+   "remote": true,
+   "egypt": false,
+   "intl": true,
+   "deadline": "2027-01-03T04:59:59Z",
+   "posted": "2026-12-18T05:00:00Z",
+   "score": 49,
+   "reasons": [
+    "Mentions translation",
+    "Remote / home-based",
+    "Asks 5+ years"
+   ],
+   "langs": [
+    "French"
+   ],
+   "role": false,
+   "facts": {
+    "years": 5,
+    "contract": "Consultancy"
+   },
+   "apply_email": "",
+   "snippet": "Result of Service The individual contractor will deliver a comprehensive and regionally grounded virtual training course for journalists and communicators from Latin America and the Caribbean, combining expert knowledge, participatory learning methodologies and practical communication tools. The assignment will enhance participants’ understanding of nuclear disarmament, non-proliferation and historical memory, streng",
+   "details": "Result of Service The individual contractor will deliver a comprehensive and regionally grounded virtual training course for journalists and communicators from Latin America and the Caribbean, combining expert knowledge, participatory learning methodologies and practical communication tools. The assignment will enhance participants’ understanding of nuclear disarmament, non-proliferation and historical memory, strengthen their capacity to communicate these issues to diverse audiences, foster collaboration among media professionals across the region, and generate recommendations and knowledge products to support future media engagement and disarmament education initiatives. Work Location Home-based Expected duration 01.02.2027-30.04.2027 Duties and Responsibilities Background The United Nations Regional Centre for Peace, Disarmament and Development in Latin America and the Caribbean (UNLIREC), a regional centre of the United Nations Office for Disarmament Affairs (UNODA), supports Member States in advancing peace, security, disarmament, and development throughout Latin America and the Caribbean. Through technical assistance, capacity-building, policy research, and regional cooperation initiatives, UNLIREC assists States in addressing a range of security challenges, including the illicit proliferation and misuse of firearms and ammunition, and the prevention of armed violence and crime. The Youth Leader Fund for a World Without Nuclear Weapons (YLF) is a multi-year programme of UNODA aimed at strengthening education and engagement on nuclear disarmament and non-proliferation among youth and other key stakeholders (more information about the programme is available here: https://www.disarmamenteducation.org/#/en/resources/projects/youth-leader-fund-for-a-world-without-nucle",
+   "first_seen": "2026-12-19T10:36:17Z"
   },
   {
    "id": "researchassociatefeedsysteminnovation",
@@ -1660,14 +1562,21 @@
   "frenchlanguagetranslatorsinterpreterremoteonlineriver": "2026-12-18T11:06:06Z",
   "freelancerfrenchreviewertranslatoreditorgrade1112mathsciencenelsoneducationltd": "2026-12-18T11:06:06Z",
   "internationalconsultantcommunicationsandwebsitefrenchtranslatoritcinternationalt": "2026-12-18T11:06:06Z",
-  "writereditorauthorshipworkgemreport": "2026-12-18T11:06:06Z"
+  "writereditorauthorshipworkgemreport": "2026-12-18T11:06:06Z",
+  "parttimearabicenglishinterpretertranslator": "2026-12-19T10:36:17Z",
+  "koreantranslatoreditorialreviewermathematicsk12q2amediaservicespriv": "2026-12-19T10:36:17Z",
+  "remotekoreanenglishinterpreterflexiblehourstonguepoint": "2026-12-19T10:36:17Z",
+  "projectassistantfaofoodandagricultur": "2026-12-19T10:36:17Z",
+  "juniorconsultantcommunication": "2026-12-19T10:36:17Z",
+  "unwomenjpoprogrammeanalystpeaceandsecurityhumanitarianaction": "2026-12-19T10:36:17Z",
+  "individualconsultantforthedevelopmentanddeliveryofaregionaltrainingprogrammeonnu": "2026-12-19T10:36:17Z"
  },
  "jsearch": {
   "month": "2026-12",
-  "used": 48,
-  "last_day": "2026-12-18"
+  "used": 51,
+  "last_day": "2026-12-19"
  },
- "quote_index": 44,
+ "quote_index": 45,
  "links": {
   "un-exams": {
    "state": "ok",
@@ -1767,19 +1676,19 @@
  },
  "health": {
   "Remotive": 0,
-  "RemoteOK": 0,
   "Jobicy": 0,
   "Working Nomads": 0,
+  "RemoteOK": 0,
   "Company boards": 0,
-  "Translation agencies": 0,
   "ReliefWeb": 0,
+  "Translation agencies": 0,
   "UNESCO": 0,
   "Green Climate Fund": 0,
-  "CLEAR Global": 0,
   "UN Careers": 0,
+  "CLEAR Global": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "UNHCR, WFP, IMF, Welocalize": 16,
+  "UNHCR, WFP, IMF, Welocalize": 17,
   "Google Jobs": 0,
   "Himalayas": 0,
   "Impactpool": 0
