@@ -1,10 +1,6 @@
 {
- "updated": "2026-12-29T13:25:41Z",
+ "updated": "2026-12-30T12:41:42Z",
  "sources": {
-  "Working Nomads": {
-   "ok": true,
-   "count": 34
-  },
   "Remotive": {
    "ok": true,
    "count": 10
@@ -13,33 +9,37 @@
    "ok": true,
    "count": 100
   },
-  "Company boards": {
-   "ok": true,
-   "count": 153
-  },
-  "Translation agencies": {
-   "ok": true,
-   "count": 174
-  },
-  "ReliefWeb": {
-   "ok": true,
-   "count": 1150
-  },
   "RemoteOK": {
    "ok": true,
    "count": 100
+  },
+  "Working Nomads": {
+   "ok": true,
+   "count": 35
+  },
+  "Translation agencies": {
+   "ok": true,
+   "count": 175
+  },
+  "Company boards": {
+   "ok": true,
+   "count": 155
+  },
+  "ReliefWeb": {
+   "ok": true,
+   "count": 1156
+  },
+  "Green Climate Fund": {
+   "ok": true,
+   "count": 1
   },
   "UNESCO": {
    "ok": true,
    "count": 1
   },
-  "Green Climate Fund": {
-   "ok": true,
-   "count": 2
-  },
   "Google Jobs": {
    "ok": true,
-   "count": 16
+   "count": 21
   },
   "CLEAR Global": {
    "ok": true,
@@ -47,15 +47,15 @@
   },
   "UN Careers": {
    "ok": true,
-   "count": 434
+   "count": 442
   },
   "UNDP": {
    "ok": true,
-   "count": 6
+   "count": 5
   },
   "ICRC": {
    "ok": true,
-   "count": 13
+   "count": 14
   },
   "UNHCR, WFP, IMF, Welocalize": {
    "ok": false,
@@ -67,7 +67,7 @@
   },
   "Impactpool": {
    "ok": true,
-   "count": 141
+   "count": 138
   }
  },
  "jobs": [
@@ -168,6 +168,35 @@
    "snippet": "We need a reliable Arabic-English interpreter and translator for short, on-call tasks: phone and video interpreting, and written translation of messages, short documents and listings. You work from home within the hours we agree.Hours: 2-3 hours a day, on call, about 10-15 hours a week. We message you ahead with the time slot.Pay: EGP 100 per hour, above the legal minimum hourly wage for part-time work. Paid weekly i",
    "details": "We need a reliable Arabic-English interpreter and translator for short, on-call tasks: phone and video interpreting, and written translation of messages, short documents and listings. You work from home within the hours we agree.Hours: 2-3 hours a day, on call, about 10-15 hours a week. We message you ahead with the time slot.Pay: EGP 100 per hour, above the legal minimum hourly wage for part-time work. Paid weekly in EGP, by bank transfer, wallet or InstaPay, whichever you prefer. Every hour worked is paid, including the trial.Paid trial: your first week is a paid trial at the same EGP 100 per hour. We both then decide whether to continue.Requirements: fluent Arabic and English, spoken and written; a quiet place, a phone, a headset and a stable internet connection; you answer on time and keep the agreed slot. Interpreting or translation experience is a plus, not required.Contract: a short written agreement in Arabic and English under Egyptian Labour Law 14/2025.How to apply: use Apply on this post, or send your name, phone number and a short note about your English. We call you for a short phone screen in Arabic and English, then offer the paid trial.مترجم فوري وتحريري (عربي ⇄ إنجليزي) بدوام جزئي عند الطلبنبحث عن مترجم فوري ومترجم تحريري موثوق بين العربية والإنجليزية لمهام قصيرة عند الطلب: ترجمة فورية عبر الهاتف والفيديو، وترجمة كتابية للرسائل والمستندات القصيرة والإعلانات. العمل من المنزل وفي مواعيد نتفق عليها مسبقاً.ساعات العمل: من ساعتين إلى ثلاث ساعات يومياً عند الطلب، أي حوالي ١٠ إلى ١٥ ساعة أسبوعياً. نرسل لك الموعد مسبقاً.الأجر: ١٠٠ جنيه مصري (EGP 100) في الساعة، وهو أعلى من الحد الأدنى القانوني لأجر ساعة العمل لبعض الوقت. يُدفع الأجر أسبوعياً بالجنيه المصري عن طريق التحويل البنكي أو المحفظة الإلكترونية أو إنستاباي حسب رغبتك. تحصل على أجر كل ساعة عمل، بما في ذلك ",
    "first_seen": "2026-12-19T10:36:17Z"
+  },
+  {
+   "id": "koreantranslatorconfidential",
+   "title": "Korean Translator",
+   "org": "Confidential",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://wuzzuf.net/jobs/p/rcv3fm7jh2f3-korean-translator-qalubia-egypt",
+   "location": "مسطرد، عرب الحصن، قسم ثان شبرا الخيمة, Egypt",
+   "remote": false,
+   "egypt": true,
+   "intl": false,
+   "deadline": null,
+   "posted": null,
+   "score": 100,
+   "reasons": [
+    "Translation / language role",
+    "Based in Egypt"
+   ],
+   "langs": [
+    "Arabic",
+    "Korean"
+   ],
+   "role": true,
+   "facts": {},
+   "apply_email": "",
+   "snippet": "Job Description • We are looking for a qualified Korean Translator to join our team. The successful candidate will be responsible for providing accurate translation and interpretation between Korean, Arabic, and English, ensuring smooth communication between Korean management and Egyptian employees. Job Requirements • Practical Experience of at least 2 years in the field of translation. • proficiency in translation b",
+   "details": "Job Description • We are looking for a qualified Korean Translator to join our team. The successful candidate will be responsible for providing accurate translation and interpretation between Korean, Arabic, and English, ensuring smooth communication between Korean management and Egyptian employees. Job Requirements • Practical Experience of at least 2 years in the field of translation. • proficiency in translation between Korean, Arabic or English. • Good Communication Skills And ability To Work in team.",
+   "first_seen": "2026-12-22T12:32:03Z"
   },
   {
    "id": "salesrepresentativetranslationlocalizationservicesalfabetointegratedso",
@@ -357,49 +386,18 @@
    "first_seen": "2026-12-09T18:46:41Z"
   },
   {
-   "id": "arabictranslatorsneededlanguagersinc",
-   "title": "Arabic Translators Needed.",
-   "org": "Languagers Inc.",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://www.indeed.com/viewjob?jk=ebb8d8572e416308",
-   "location": "Remote (check eligibility)",
-   "remote": true,
-   "egypt": false,
-   "intl": false,
-   "deadline": null,
-   "posted": "2026-12-16T00:00:00Z",
-   "score": 90,
-   "reasons": [
-    "Translation / language role",
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Arabic"
-   ],
-   "role": true,
-   "facts": {
-    "pair": "English → Arabic",
-    "contract": "Contract"
-   },
-   "apply_email": "",
-   "snippet": "Job Summary We are seeking passionate and detail-oriented Arabic Translators to join our dynamic language services team from anywhere in the world. In this role, you will play a vital part in bridging communication gaps by providing accurate and culturally sensitive translations across various domains, including legal, technical, and general content. Your expertise will ensure that messages are conveyed clearly and p",
-   "details": "Job Summary We are seeking passionate and detail-oriented Arabic Translators to join our dynamic language services team from anywhere in the world. In this role, you will play a vital part in bridging communication gaps by providing accurate and culturally sensitive translations across various domains, including legal, technical, and general content. Your expertise will ensure that messages are conveyed clearly and professionally, supporting our commitment to delivering high-quality translation and interpretation services. This paid position offers an exciting opportunity to work with diverse projects that challenge your linguistic skills and expand your professional experience. Responsibilities • Translate written materials from English into Arabic and vice versa, ensuring accuracy and cultural relevance • Proofread and edit translations to maintain high standards of quality and consistency • Utilize translation software such as SDL Trados Studio to streamline workflows and improve efficiency • Interpret spoken language in real-time during meetings, conferences, or legal proceedings with professionalism and clarity • Transcribe audio or video recordings accurately while preserving original meaning and context • Apply specialized knowledge of legal terminology for legal translation services, ensuring precise communication of legal concepts • Review and revise translations based on client feedback or project requirements to meet deadlines effectively Requirements • Multilingual proficiency with strong command of both Arabic and English languages, including writing, reading, speaking, and listening skills • Demonstrated experience in linguistic fields such as translation, interpretation, editing, or transcription • Familiarity with translation tools like SDL Trados Studio",
-   "first_seen": "2026-12-17T11:33:16Z"
-  },
-  {
-   "id": "translatorwitharabicfreelanceremotejobfern",
-   "title": "Translator with Arabic - freelance (Remote)",
+   "id": "freelancefrenchtranslatorentofr510hweekmfdjobfern",
+   "title": "Freelance French Translator (EN to FR) - 5-10h/week (m/f/d)",
    "org": "Jobfern",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://1812.7s.ct.ws/job/translator-with-arabic-freelance-remote",
+   "url": "https://1812.7s.ct.ws/job/freelance-french-translator-en-to-fr-5-10h-week-m-f-d-debc8129",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": "2026-12-26T00:00:00Z",
+   "posted": "2026-12-27T00:00:00Z",
    "score": 90,
    "reasons": [
     "Translation / language role",
@@ -407,30 +405,30 @@
     "Remote / home-based"
    ],
    "langs": [
-    "Arabic"
+    "French"
    ],
    "role": true,
    "facts": {
     "contract": "Freelance"
    },
    "apply_email": "",
-   "snippet": "This a Full Remote job, the offer is available from: United Arab Emirates reputed company is a leading provider of Localization Services to the international computer and software sectors with headquarters in Ireland and subsidiaries in Europe. We work with the world's most innovative companies. We help them to grow and expand in new markets providing experts and cultural awareness. reputed company is recruiting Free",
-   "details": "This a Full Remote job, the offer is available from: United Arab Emirates reputed company is a leading provider of Localization Services to the international computer and software sectors with headquarters in Ireland and subsidiaries in Europe. We work with the world's most innovative companies. We help them to grow and expand in new markets providing experts and cultural awareness. reputed company is recruiting Freelance translators with Arabic willing to provide translation and localization services in Marketing and IT sectors. For this role, you will be working as part of a dynamic team and in an international environment. Specific responsibilities include marketing and IT translations, linguistic review and QA, checking of terminology consistency through the management of TMs, glossaries and style guides to guarantee the quality of deliverables. Field of expertise: Marketing and IT translation This project is ongoing with a start date to be determined (approximately 1 week advanced notice will be given). Job Title: Translator with Arabic Location: Remote (Must be located in Dubai) Schedule: This work is based on project need. Hours can therefore vary and flexibility with a changing schedule is very important. Expect full days of work in a row several times per year. Start date: TBD Project Duration: Ongoing Employment Type: Freelance Must have valid work authorization in UAE (reputed company does not sponsor VISAs) Requirements Main requirements: • Native in target language with a degree in Applied Linguistics, Translation or equivalent experience • IT skilled with knowledge and experience of SDL Studio and CAT tools • Preferred experience as a translator specialized in translation and proofreading of the required field (marketing and IT) • Editorial and/or journali",
-   "first_seen": "2026-12-29T13:25:41Z"
+   "snippet": "This a Full Remote job, the offer is available from: Europe, European Union, EMEA, Austria Drink More Water, together we grow. Here at reputed company®, we make drinking more water fun, convenient and most importantly, full of flavour! Discover the world of innovative and eco-friendly hydration solutions with our fruity little cubes – Microdrinks – that save up to 98% plastic compared to drinks in 500ml plastic bottl",
+   "details": "This a Full Remote job, the offer is available from: Europe, European Union, EMEA, Austria Drink More Water, together we grow. Here at reputed company®, we make drinking more water fun, convenient and most importantly, full of flavour! Discover the world of innovative and eco-friendly hydration solutions with our fruity little cubes – Microdrinks – that save up to 98% plastic compared to drinks in 500ml plastic bottles and help score one for the planet. Our centrally-located headquarters offers a vibrant environment, featuring an on-site restaurant and gym, not to mention the opportunity to connect with prospective colleagues from all over the world. With a successful online presence, 60+ stores around the world, dedicated B2B partners and over 22,000+ retail and branded stores, we can’t wait to take this journey to the next level – with you! Join us on that journey and become part of our passionate and driven team now! We are seeking a talented freelance French Translator to join our team for 5 to 10 hours per week in a fully remote setup and support our hydration journey in France and Belgium. In this role, you'll be instrumental in bringing our brand’s unique voice to life, ensuring all customer-facing materials are accurately and engagingly translated for our French-speaking audience. As a freelance French Translator (m/f/d) at reputed company®, you will take charge of localizing our brand's voice for our French and Belgian online shop. Your work will focus on our direct-to-consumer marketing, mainly ads and landing pages. Your responsibilities at reputed company®: • You ensure accuracy and consistency of terminology and tone in all translated materials, aligning with reputed company’s brand voice. • You localize persuasive ad and landing page copy that encourages a",
+   "first_seen": "2026-12-30T12:41:42Z"
   },
   {
-   "id": "arabiclocalizationspecialistsaudiarabiadatavio",
-   "title": "Arabic Localization Specialist (Saudi Arabia)",
-   "org": "Datavio",
+   "id": "frenchtranslatorsinterpreteronlineriver",
+   "title": "French Translators/Interpreter",
+   "org": "Online River",
    "source": "Google Jobs",
    "feed": "Google Jobs",
-   "url": "https://www.jobleads.com/us/job/arabic-localization-specialist-saudi-arabia--united-states--e6b88a624cb9853e2044ee8d480393395",
+   "url": "https://haystackapp.io/jobs/72229305-5576-4221-b28a-a275765c2bf8",
    "location": "Remote (check eligibility)",
    "remote": true,
    "egypt": false,
    "intl": false,
    "deadline": null,
-   "posted": "2026-12-06T00:00:00Z",
+   "posted": "2026-12-25T00:00:00Z",
    "score": 90,
    "reasons": [
     "Translation / language role",
@@ -438,17 +436,16 @@
     "Remote / home-based"
    ],
    "langs": [
-    "Arabic"
+    "French"
    ],
    "role": true,
    "facts": {
-    "contract": "Full-time",
-    "pay": "$17.00 per hour"
+    "contract": "Part-time"
    },
    "apply_email": "",
-   "snippet": "We are currently looking for an Arabic Localization Specialist to join our global team. We are specifically seeking Standard Arabic speakers based in Saudi Arabia. What you will do The specialist will provide localization services for short commands and data sets, including verifying grammatical and pronunciation correctness, voice recording, adjusting data sets in software tools, and transcribing provided data. A ke",
-   "details": "We are currently looking for an Arabic Localization Specialist to join our global team. We are specifically seeking Standard Arabic speakers based in Saudi Arabia. What you will do The specialist will provide localization services for short commands and data sets, including verifying grammatical and pronunciation correctness, voice recording, adjusting data sets in software tools, and transcribing provided data. A key task is Prompt Tuning, which requires fluent speakers whose accent matches someone who grew up in the target country (Saudi Arabia), speaks the local language as a first language, and is familiar with how the language is spoken today. Requirements Must be a Standard Arabic speaker based in Saudi Arabia. A background in linguistics is required. Localization experience is a plus. Basic technical knowledge (e.g., Notepad++, UX, Python, HTML) is preferred Excellent listening skills Access to a Windows-based computer Willingness to participate in voice recordings for internal project testing (evaluation purposes only) Please also note that this role requires basic spoken English for communication, and the interview will be conducted in English. Please confirm you are comfortable with this. Conditions Weekly workload varies by project (e.g., 20 hours/week for several weeks, then 2 hours/week for another task) $17.00 per hour Full training will be provided, and the project team will guide you through the process Datavio does not publish its pay rates or the company behind the portal, so confirm the rate and payment terms before you start work.",
-   "first_seen": "2026-12-23T12:07:06Z"
+   "snippet": "The Interpreter is responsible for facilitating communication for the limited English Proficient (LEP) community and the practitioners that serve them in a variety of settings. This contract position is flexible and an opportunity to expand your interpreting business with access to many sessions/appointments per day. Providing accurate translation of documents involving law enforcement and legal subjects.Transcribe a",
+   "details": "The Interpreter is responsible for facilitating communication for the limited English Proficient (LEP) community and the practitioners that serve them in a variety of settings. This contract position is flexible and an opportunity to expand your interpreting business with access to many sessions/appointments per day. Providing accurate translation of documents involving law enforcement and legal subjects.Transcribe audio files and translate them into target language and communicate fluently in English orally and in writing.Translate in accordance with designated style and quality standards. Key Responsibilities Translation: • Can accurately translate reports/texts in electronic and hardcopy formats that not only contain facts but also some abstract language showing an ability to capture intended implications and many nuances. • Can generally capture geopolitical, regional, ethnic, and cultural elements in text. Word choice and expression generally adhere to target language (TL) norms and means of expression specific to subject field(s) and are strong enough to allow translator to operate successively in that field. Interpretation: • Able to interpret accurately. Normally consecutive interpretation is needed, but on rare occasions simultaneous interpretation may be requested. • Has good understanding of one or more regional dialects. Transcription: • Reviews audio or internet materials, transcribes with high degree of accuracy and expression. • Must possess excellent English-language written communication skills for preparing reports. • Has good understanding of one or more regional dialects. Gisting/Summarizing: • Is able to identify and accurately summarize factual points as well as abstract concepts. • Can triage documentation to isolate pertinent and nuanced info. • ",
+   "first_seen": "2026-12-30T12:41:42Z"
   },
   {
    "id": "interpretercjeucourtofjusticeof",
@@ -657,8 +654,8 @@
     "years": 2
    },
    "apply_email": "",
-   "snippet": "UN Women: Programme Coordination Analyst, Women’s Economic Empowerment - Local post for Nationals of Egypt - Cairo, Egypt - NPSA9 UN WOMEN - United Nations Entity for Gender Equality and the Empowerment of Women Cairo National NPSA-9, National Personnel Services Agreement level Speaks Arabic, English, French Advanced degree (Masters level) or higher Application deadline: January 03, 2027 (5 days) Apply Summary by Imp",
-   "details": "UN Women: Programme Coordination Analyst, Women’s Economic Empowerment - Local post for Nationals of Egypt - Cairo, Egypt - NPSA9 UN WOMEN - United Nations Entity for Gender Equality and the Empowerment of Women Cairo National NPSA-9, National Personnel Services Agreement level Speaks Arabic, English, French Advanced degree (Masters level) or higher Application deadline: January 03, 2027 (5 days) Apply Summary by Impactpool The Programme Coordination Analyst will support the Surging Women’s Employment Flagship Initiative (SWEI) in Egypt by managing the implementation of the SWEI-Spanish Fund Programme. The role involves coordinating day-to-day activities, tracking progress against workplans, and ensuring effective financial and operational management. The analyst will monitor output indicators, prepare donor reports, and facilitate communication among implementing partners and stakeholders. Additionally, the position contributes to resource mobilization and the documentation of best practices to advance women's economic empowerment. The incumbent will work closely with the technical lead to ensure alignment with UN Women’s strategic priorities. Candidate Requirements: Master’s degree in social sciences, development, public administration, gender studies, or business administration Minimum 2 years of experience in project management, coordination, monitoring, and reporting Fluency in Arabic and English Proficiency in MS Office and web-based management systems Experience in stakeholder coordination and partnership management Knowledge of Results Based Management Project management certification is desirable Background: UN Women exists to advance women’s rights, gender equality and the empowerment of all women and girls. As the lead United Nations entity on gender equality",
+   "snippet": "UN Women: Programme Coordination Analyst, Women’s Economic Empowerment - Local post for Nationals of Egypt - Cairo, Egypt - NPSA9 UN WOMEN - United Nations Entity for Gender Equality and the Empowerment of Women Cairo National NPSA-9, National Personnel Services Agreement level Speaks Arabic, English, French Advanced degree (Masters level) or higher Application deadline: January 03, 2027 Closing soon Apply Summary by",
+   "details": "UN Women: Programme Coordination Analyst, Women’s Economic Empowerment - Local post for Nationals of Egypt - Cairo, Egypt - NPSA9 UN WOMEN - United Nations Entity for Gender Equality and the Empowerment of Women Cairo National NPSA-9, National Personnel Services Agreement level Speaks Arabic, English, French Advanced degree (Masters level) or higher Application deadline: January 03, 2027 Closing soon Apply Summary by Impactpool The Programme Coordination Analyst will support the Surging Women’s Employment Flagship Initiative (SWEI) in Egypt by managing the implementation of the SWEI-Spanish Fund Programme. The role involves coordinating day-to-day activities, tracking progress against workplans, and ensuring effective financial and operational management. The analyst will monitor output indicators, prepare donor reports, and facilitate communication among implementing partners and stakeholders. Additionally, the position contributes to resource mobilization and the documentation of best practices to advance women's economic empowerment. The incumbent will work closely with the technical lead to ensure alignment with UN Women’s strategic priorities. Candidate Requirements: Master’s degree in social sciences, development, public administration, gender studies, or business administration Minimum 2 years of experience in project management, coordination, monitoring, and reporting Fluency in Arabic and English Proficiency in MS Office and web-based management systems Experience in stakeholder coordination and partnership management Knowledge of Results Based Management Project management certification is desirable Background: UN Women exists to advance women’s rights, gender equality and the empowerment of all women and girls. As the lead United Nations entity on gender equa",
    "first_seen": "2026-12-23T12:07:06Z"
   },
   {
@@ -723,37 +720,6 @@
    "first_seen": "2026-11-03T22:17:21Z"
   },
   {
-   "id": "projectassistantfaofoodandagricultur",
-   "title": "Project Assistant",
-   "org": "FAO - Food and Agriculture Organization of the United Nations",
-   "source": "Impactpool",
-   "feed": "Impactpool",
-   "url": "https://www.impactpool.org/jobs/1254659",
-   "location": "Egypt",
-   "remote": false,
-   "egypt": true,
-   "intl": true,
-   "deadline": "2026-12-30T00:00:00Z",
-   "posted": null,
-   "score": 62,
-   "reasons": [
-    "Mentions translation",
-    "Based in Egypt"
-   ],
-   "langs": [
-    "Arabic"
-   ],
-   "role": false,
-   "facts": {
-    "years": 1,
-    "contract": "Consultancy"
-   },
-   "apply_email": "",
-   "snippet": "Project Assistant FAO - Food and Agriculture Organization of the United Nations Egypt International Consultant - Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 30, 2026 Closing soon Apply Summary by Impactpool The Project Assistant will support the FAO Egypt program by assisting in project management, administrative tasks, and coordination act",
-   "details": "Project Assistant FAO - Food and Agriculture Organization of the United Nations Egypt International Consultant - Contractors Agreement level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: December 30, 2026 Closing soon Apply Summary by Impactpool The Project Assistant will support the FAO Egypt program by assisting in project management, administrative tasks, and coordination activities. This role involves tracking project progress, organizing events, and maintaining accurate records. The assistant will also contribute to monitoring and evaluation efforts, ensuring compliance with reporting requirements. The position requires collaboration with various stakeholders and support for resource mobilization efforts. Candidate Requirements: University degree in relevant field At least one year of relevant experience Working knowledge of English and Arabic National of Egypt or resident with valid work permit Knowledge of project management and the project cycle Proficiency in office software IMPORTANT NOTICE: Please note that Closure Date and Time displayed above are based on date and time settings of your personal device FAO is committed to achieving workforce diversity in terms of gender, nationality, background and culture Qualified female applicants, qualified nationals of non-and under-represented Members and person with disabilities are encouraged to apply Everyone who works for FAO is required to adhere to the highest standards of integrity and professional conduct, and to uphold FAO's values FAO, as a Specialized Agency of the United Nations, has a zero-tolerance policy for conduct that is incompatible with its status, objectives and mandate, including sexual exploitation and abuse, sexual harassment, abuse of authority and discrim",
-   "first_seen": "2026-12-19T10:36:17Z"
-  },
-  {
    "id": "nationalprojectcoordinatornoa",
    "title": "National Project Coordinator - NOA",
    "org": "ILO - International Labour Organization",
@@ -782,36 +748,6 @@
    "snippet": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 Closing soon Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principl",
    "details": "National Project Coordinator - NOA ILO - International Labour Organization Cairo National NO-A, National Professional Officer - Locally recruited position level Speaks Arabic, English First degree (Bachelor level) or higher Application deadline: January 02, 2027 Closing soon Apply Summary by Impactpool The National Project Coordinator will oversee the implementation of projects aimed at promoting fundamental principles and rights at work in Egypt's cotton and tomato supply chains. This role involves close collaboration with various stakeholders, including government entities, employers, and workers' organizations. The coordinator will be responsible for project planning, monitoring, and reporting, ensuring that project outputs are delivered on time and within budget. The position requires strong analytical skills and the ability to communicate effectively in both Arabic and English. Candidate Requirements: First level university degree in relevant field At least 2 years of project management experience Experience with ILO or UN system preferred Knowledge of corporate social responsibility and human rights Excellent Arabic and good English skills Strong analytical and communication skills Proficient in Microsoft Office applications National Project Coordinator - NOA Grade: NOA Vacancy no.: CAIRO/DC/NO/2026/06 Publication date: 4 December 2026 Application dea dline (midnight Cairo local time): 2 January 2027 Job ID: 13965 Department: RO-Africa Organization Unit: DWT/CO-Cairo Location: Cairo Contract type: Fixed Term Contract duration: 12 months Under article 4.2, paragraph (e) of the Staff Regulations, the filling of vacancies in development cooperation projects does not fall under Annex I of the Staff Regulations and is made by direct selection by the Director-General. I",
    "first_seen": "2026-12-05T14:09:31Z"
-  },
-  {
-   "id": "volunteerlegalcaseworkerihaverights",
-   "title": "Volunteer legal caseworker",
-   "org": "I Have Rights",
-   "source": "ReliefWeb",
-   "feed": "ReliefWeb",
-   "url": "https://reliefweb.int/node/3955831",
-   "location": "Greece",
-   "remote": true,
-   "egypt": false,
-   "intl": true,
-   "deadline": "2027-01-14T00:00:00Z",
-   "posted": "2023-04-26T08:26:14Z",
-   "score": 60,
-   "reasons": [
-    "Remote / home-based"
-   ],
-   "langs": [
-    "Arabic",
-    "French"
-   ],
-   "role": false,
-   "facts": {
-    "contract": "Volunteer"
-   },
-   "apply_email": "",
-   "snippet": "Job tittle: Case Worker Location: Vathy, Samos, Greece (all applicants must be eligible to reside in Greece) Position type: Full-Time Minimum period: 4 months, preferred: 6 months Salary: Unpaid (Our organization relies on volunteers. However, if your financial situation would prevent you from applying, we can discuss this in the interview and find solutions, e.g. application to ERASMUS grants. We strongly encourage ",
-   "details": "Job tittle: Case Worker Location: Vathy, Samos, Greece (all applicants must be eligible to reside in Greece) Position type: Full-Time Minimum period: 4 months, preferred: 6 months Salary: Unpaid (Our organization relies on volunteers. However, if your financial situation would prevent you from applying, we can discuss this in the interview and find solutions, e.g. application to ERASMUS grants. We strongly encourage all applications.) **Project Description** I Have Rights provides legal information to asylum seekers on the island of Samos, prepares applicants for their asylum interviews, holds legal information workshops, appeals procedures for rejected applicants and accompanies applicants to interviews. As a political organisation, I Have Rights speaks out about the situation on Samos and actively advocates for policy and practice reforms that are responsible for human rights violations in both Samos and Europe. The organisation on Samos consists of a project coordinator, a Greek lawyer, two to three volunteer case workers and one volunteer responsible for communications and advocacy. The remote team consists of the board and various volunteers of the Task Forces. The organisation aims towards flat hierarchies; the structures are still evolving, and we would like to welcome you to play an active role in shaping the project. I Have Rights is committed to safeguarding the well-being of everyone we work with. Team members are expected to uphold our policies, including our Code of Conduct, and adhere to the 'do no harm' principle in all their actions. You can find our policies [here](https://ihaverights.eu/about-us/#_vision-purpose-values). Detailed information on the project can be found at: Role & Responsibilities [www.ihaverights.eu](https://ihaverights.eu/) **Role & R",
-   "first_seen": "2026-11-20T13:56:15Z"
   },
   {
    "id": "seniortranslatorbtech",
@@ -846,32 +782,6 @@
    "first_seen": "2026-12-27T11:40:38Z"
   },
   {
-   "id": "localizationsupportspecialistfuturegrouplanguages",
-   "title": "Localization Support Specialist",
-   "org": "Future Group Language Solutions",
-   "source": "Google Jobs",
-   "feed": "Google Jobs",
-   "url": "https://eg.linkedin.com/jobs/view/localization-support-specialist-at-future-group-language-solutions-4495610613",
-   "location": "القاهرة",
-   "remote": false,
-   "egypt": true,
-   "intl": false,
-   "deadline": null,
-   "posted": null,
-   "score": 60,
-   "reasons": [
-    "Translation / language role",
-    "Based in Egypt"
-   ],
-   "langs": [],
-   "role": true,
-   "facts": {},
-   "apply_email": "",
-   "snippet": "Job Summary We are looking for an energetic entry-level candidate to join our technical team. You will receive hands-on training to handle file preparations, fix technical issues, and support project managers with day-to-day localization tasks. Key Responsibilities Provide prompt technical support and guidance to project managers, translators, vendors, and clients via email or calls. Analyze incoming project files to",
-   "details": "Job Summary We are looking for an energetic entry-level candidate to join our technical team. You will receive hands-on training to handle file preparations, fix technical issues, and support project managers with day-to-day localization tasks. Key Responsibilities Provide prompt technical support and guidance to project managers, translators, vendors, and clients via email or calls. Analyze incoming project files to help project managers estimate scope, effort, and technical requirements for project quotes. Prepare software, web applications, and structured files for smooth processing in translation tools. Extract, clean, and format source text using VBA macros and simple scripts to automate repetitive tasks. Troubleshoot and fix technical file errors, broken tags, and formatting bugs during and post-translation. Perform technical quality checks on final localized deliverables and manage translation assets. Write clear technical guides for translators and document solutions for common file issues. Job Requirements Experience: 0 – 1 year Bachelor's degree in Computer Science or a related technical field. Proven experience or solid hands-on knowledge of Microsoft Office Macros (VBA) is a must. Basic knowledge of structured file formats like HTML, XML, or JSON. Understanding of basic programming concepts and scripting (such as Python or PowerShell) is a plus. General awareness of Content Management Systems (CMS) is a plus. Good written and spoken English skills. Strong problem-solving mindset, high attention to detail, and a quick ability to learn new tools. Ability to multitask, manage time effectively, and work well within a team. Why Join Us? • Gain practical experience in localization engineering and technical automation. • Receive hands-on training and guidance from ",
-   "first_seen": "2026-11-30T16:45:00Z"
-  },
-  {
    "id": "juniorconsultantcommunication",
    "title": "Junior Consultant - Communication",
    "org": "UNESCO - United Nations Educational, Scientific and Cultural Organization",
@@ -898,8 +808,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "uis.hr@unesco.org",
-   "snippet": "Junior Consultant - Communication UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Montreal Level 1 - Junior level Speaks English, French Advanced degree (Masters level) or higher Application deadline: January 05, 2027 (7 days) Apply Summary by Impactpool The UNESCO Institute for Statistics (UIS) is seeking a Junior Consultant to enhance the visibility and impact of its data, publica",
-   "details": "Junior Consultant - Communication UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Montreal Level 1 - Junior level Speaks English, French Advanced degree (Masters level) or higher Application deadline: January 05, 2027 (7 days) Apply Summary by Impactpool The UNESCO Institute for Statistics (UIS) is seeking a Junior Consultant to enhance the visibility and impact of its data, publications, and events. The consultant will be responsible for developing bilingual editorial content, communication toolkits, and advocacy materials throughout an 11-month contract. Key tasks include drafting and editing press releases, success stories, and campaign materials for major events like the UIS-CED 2027 conference. The role requires translating complex statistical information into accessible content for diverse audiences. This is a remote position that demands high attention to detail and the ability to meet strict deadlines. Candidate Requirements: Master’s degree in communication, political science, social science, or international relations Minimum 2 years of professional experience in writing and editing Experience communicating statistical or research data to non-specialists Experience with international organizations Bilingual proficiency in English and French Strong writing, editing, and synthesis skills Proficiency in office productivity tools Ability to work independently and in multicultural teams Junior Consultant - Communication JOB DETAILS Type of contract : Consultant Contract Level : Level 1 - Junior Hiring Unit : Institute for Statistics (UIS) Duty Station : Montreal Work location : Remote Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnight UTC−5 Time) : 05/01/2027 UNESCO Core Values: Co",
+   "snippet": "Junior Consultant - Communication UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Montreal Level 1 - Junior level Speaks English, French Advanced degree (Masters level) or higher Application deadline: January 05, 2027 (6 days) Apply Summary by Impactpool The UNESCO Institute for Statistics (UIS) is seeking a Junior Consultant to enhance the visibility and impact of its data, publica",
+   "details": "Junior Consultant - Communication UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Montreal Level 1 - Junior level Speaks English, French Advanced degree (Masters level) or higher Application deadline: January 05, 2027 (6 days) Apply Summary by Impactpool The UNESCO Institute for Statistics (UIS) is seeking a Junior Consultant to enhance the visibility and impact of its data, publications, and events. The consultant will be responsible for developing bilingual editorial content, communication toolkits, and advocacy materials throughout an 11-month contract. Key tasks include drafting and editing press releases, success stories, and campaign materials for major events like the UIS-CED 2027 conference. The role requires translating complex statistical information into accessible content for diverse audiences. This is a remote position that demands high attention to detail and the ability to meet strict deadlines. Candidate Requirements: Master’s degree in communication, political science, social science, or international relations Minimum 2 years of professional experience in writing and editing Experience communicating statistical or research data to non-specialists Experience with international organizations Bilingual proficiency in English and French Strong writing, editing, and synthesis skills Proficiency in office productivity tools Ability to work independently and in multicultural teams Junior Consultant - Communication JOB DETAILS Type of contract : Consultant Contract Level : Level 1 - Junior Hiring Unit : Institute for Statistics (UIS) Duty Station : Montreal Work location : Remote Duration of contract : 11 months Hiring open to : External candidates Application deadline (Midnight UTC−5 Time) : 05/01/2027 UNESCO Core Values: Co",
    "first_seen": "2026-12-19T10:36:17Z"
   },
   {
@@ -988,6 +898,35 @@
    "first_seen": "2026-12-09T18:46:41Z"
   },
   {
+   "id": "translationeasternshorecommunit",
+   "title": "Translation",
+   "org": "Eastern Shore Community Services Board",
+   "source": "Google Jobs",
+   "feed": "Google Jobs",
+   "url": "https://www.catchafire.org/volunteer/178292/eastern-shore-community-services-board--translation/",
+   "location": "Remote (check eligibility)",
+   "remote": true,
+   "egypt": false,
+   "intl": false,
+   "deadline": null,
+   "posted": "2026-12-09T00:00:00Z",
+   "score": 55,
+   "reasons": [
+    "Translation / language role",
+    "Check country eligibility",
+    "Remote / home-based"
+   ],
+   "langs": [],
+   "role": true,
+   "facts": {
+    "contract": "Volunteer"
+   },
+   "apply_email": "",
+   "snippet": "Help Eastern Shore Community Services Board reach volunteers, beneficiaries, and supporters who speak a different language by translating their communications materials.",
+   "details": "Help Eastern Shore Community Services Board reach volunteers, beneficiaries, and supporters who speak a different language by translating their communications materials.",
+   "first_seen": "2026-12-30T12:41:42Z"
+  },
+  {
    "id": "casecoordinationcaseworker",
    "title": "Case Coordination Caseworker",
    "org": "IRC - International Rescue Committee",
@@ -1074,8 +1013,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "Writer-Editor - Authorship work - GEM REPORT UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Multiple locations Level 2 - Middle level Speaks English First degree (Bachelor level) or higher Application deadline: January 04, 2027 (6 days) Apply Summary by Impactpool The Writer-Editor for the GEM Report will be responsible for editing and rewriting various reports and related material",
-   "details": "Writer-Editor - Authorship work - GEM REPORT UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Multiple locations Level 2 - Middle level Speaks English First degree (Bachelor level) or higher Application deadline: January 04, 2027 (6 days) Apply Summary by Impactpool The Writer-Editor for the GEM Report will be responsible for editing and rewriting various reports and related materials to ensure clarity and accessibility for a diverse readership. This role involves collaborating with researchers and communications teams to identify key policy messages and ensure they are effectively communicated. The consultant will also perform standard editorial tasks, ensuring adherence to style guides and accuracy in references. The position is remote and spans a contract duration of 10 months. Candidate Requirements: Bachelor’s degree in communications, journalism, or similar At least 10 years of experience in journalism and editing Experience with UN or academic reports Attention to detail and familiarity with journalism trends Knowledge of AI tools for writing and editing Ability to multitask and meet tight deadlines Excellent writing and communication skills in English Writer-Editor - Authorship work - GEM REPORT JOB DETAILS Type of contract : Consultant Contract Level : Level 2 - Middle Hiring Unit : Education Sector (ED) Duty Station : Multiple Work location : Remote Duration of contract : 10 months Hiring open to : External candidates Application deadline (Midnight UTC+1 Time) : 04/01/2027 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism OVERVIEW The Global Education Monitoring (GEM) Report is an editorially independent, evidence-based annual report hosted and published by UNESCO. Establishe",
+   "snippet": "Writer-Editor - Authorship work - GEM REPORT UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Multiple locations Level 2 - Middle level Speaks English First degree (Bachelor level) or higher Application deadline: January 04, 2027 (5 days) Apply Summary by Impactpool The Writer-Editor for the GEM Report will be responsible for editing and rewriting various reports and related material",
+   "details": "Writer-Editor - Authorship work - GEM REPORT UNESCO - United Nations Educational, Scientific and Cultural Organization Remote | Multiple locations Level 2 - Middle level Speaks English First degree (Bachelor level) or higher Application deadline: January 04, 2027 (5 days) Apply Summary by Impactpool The Writer-Editor for the GEM Report will be responsible for editing and rewriting various reports and related materials to ensure clarity and accessibility for a diverse readership. This role involves collaborating with researchers and communications teams to identify key policy messages and ensure they are effectively communicated. The consultant will also perform standard editorial tasks, ensuring adherence to style guides and accuracy in references. The position is remote and spans a contract duration of 10 months. Candidate Requirements: Bachelor’s degree in communications, journalism, or similar At least 10 years of experience in journalism and editing Experience with UN or academic reports Attention to detail and familiarity with journalism trends Knowledge of AI tools for writing and editing Ability to multitask and meet tight deadlines Excellent writing and communication skills in English Writer-Editor - Authorship work - GEM REPORT JOB DETAILS Type of contract : Consultant Contract Level : Level 2 - Middle Hiring Unit : Education Sector (ED) Duty Station : Multiple Work location : Remote Duration of contract : 10 months Hiring open to : External candidates Application deadline (Midnight UTC+1 Time) : 04/01/2027 UNESCO Core Values: Commitment to the Organization, Integrity, Respect for Diversity, Professionalism OVERVIEW The Global Education Monitoring (GEM) Report is an editorially independent, evidence-based annual report hosted and published by UNESCO. Establishe",
    "first_seen": "2026-12-18T11:06:06Z"
   },
   {
@@ -1104,8 +1043,8 @@
     "contract": "Consultancy"
    },
    "apply_email": "",
-   "snippet": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (6 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project plannin",
-   "details": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (6 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planning, monitoring, and reporting, as well as communication and outreach activities to enhance project visibility. The consultant will coordinate stakeholder engagement and organize outreach events to promote sustainable industrial practices. The position requires collaboration with various stakeholders to facilitate informed decision-making and technology adoption. Candidate Requirements: Advanced university degree in communication or related field 3 years of experience in communication and advocacy Experience in media or journalism Proficiency in Microsoft Office and bilingual communication Strong writing and organizational skills Fluency in Arabic and English ​Requisition ID: 8375 Grade: ISA-NOB Country: Egypt Duty Station: Cairo Category: National Consultant Type of Job Posting: Internal and External Employment Type: NonStaff-Regular Contract Duration: 6 months Application deadline: 04-Jan-2027, 11:59 PM (Vienna, Austria time) Vacancy Announcement TEMPORARY APPOINTMENT OF PROJECT PERSONNEL Only nationals or permanent residents of the country of the duty station are considered eligible. UNIDO is fully committed to achieving and maintaining workforce gender parity and to fostering an open, accessible, inclusive and respectful workplace that values diversity, equal opportunity and a healthy work-life balance. UNIDO, therefore, welcomes and encourages application",
+   "snippet": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (5 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project plannin",
+   "details": "National Communication Consultant UNIDO - United Nations Industrial Development Organization Cairo National ISA-NOB level Speaks Arabic, English Advanced degree (Masters level) or higher Application deadline: January 04, 2027 (5 days) Apply Summary by Impactpool The National Communication Consultant will support the UNIDO's Climate Innovation and Montreal Protocol Division in Egypt. This role involves project planning, monitoring, and reporting, as well as communication and outreach activities to enhance project visibility. The consultant will coordinate stakeholder engagement and organize outreach events to promote sustainable industrial practices. The position requires collaboration with various stakeholders to facilitate informed decision-making and technology adoption. Candidate Requirements: Advanced university degree in communication or related field 3 years of experience in communication and advocacy Experience in media or journalism Proficiency in Microsoft Office and bilingual communication Strong writing and organizational skills Fluency in Arabic and English ​Requisition ID: 8375 Grade: ISA-NOB Country: Egypt Duty Station: Cairo Category: National Consultant Type of Job Posting: Internal and External Employment Type: NonStaff-Regular Contract Duration: 6 months Application deadline: 04-Jan-2027, 11:59 PM (Vienna, Austria time) Vacancy Announcement TEMPORARY APPOINTMENT OF PROJECT PERSONNEL Only nationals or permanent residents of the country of the duty station are considered eligible. UNIDO is fully committed to achieving and maintaining workforce gender parity and to fostering an open, accessible, inclusive and respectful workplace that values diversity, equal opportunity and a healthy work-life balance. UNIDO, therefore, welcomes and encourages application",
    "first_seen": "2026-12-05T14:09:31Z"
   },
   {
@@ -1564,14 +1503,17 @@
   "seniortranslatorbtech": "2026-12-27T11:40:38Z",
   "freelanceenglishtokoreansubtitletranslatorjobfern": "2026-12-28T14:01:46Z",
   "remotekoreanmedicallifesciencestranslatorjobgether": "2026-12-28T14:01:46Z",
-  "translatorwitharabicfreelanceremotejobfern": "2026-12-29T13:25:41Z"
+  "translatorwitharabicfreelanceremotejobfern": "2026-12-29T13:25:41Z",
+  "freelancefrenchtranslatorentofr510hweekmfdjobfern": "2026-12-30T12:41:42Z",
+  "frenchtranslatorsinterpreteronlineriver": "2026-12-30T12:41:42Z",
+  "translationeasternshorecommunit": "2026-12-30T12:41:42Z"
  },
  "jsearch": {
   "month": "2026-12",
-  "used": 81,
-  "last_day": "2026-12-29"
+  "used": 84,
+  "last_day": "2026-12-30"
  },
- "quote_index": 55,
+ "quote_index": 56,
  "links": {
   "un-exams": {
    "state": "ok",
@@ -1644,8 +1586,8 @@
    "fails": 0
   },
   "gengo": {
-   "state": "ok",
-   "code": 200,
+   "state": "unknown",
+   "code": 504,
    "fails": 0
   },
   "translated": {
@@ -1670,21 +1612,21 @@
   }
  },
  "health": {
-  "Working Nomads": 0,
   "Remotive": 0,
   "Jobicy": 0,
-  "Company boards": 0,
-  "Translation agencies": 0,
-  "ReliefWeb": 0,
   "RemoteOK": 0,
-  "UNESCO": 0,
+  "Working Nomads": 0,
+  "Translation agencies": 0,
+  "Company boards": 0,
+  "ReliefWeb": 0,
   "Green Climate Fund": 0,
+  "UNESCO": 0,
   "Google Jobs": 0,
   "CLEAR Global": 0,
   "UN Careers": 0,
   "UNDP": 0,
   "ICRC": 0,
-  "UNHCR, WFP, IMF, Welocalize": 4,
+  "UNHCR, WFP, IMF, Welocalize": 5,
   "Himalayas": 0,
   "Impactpool": 0
  }
